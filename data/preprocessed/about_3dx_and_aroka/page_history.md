@@ -11,6 +11,8 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Hearthwell]] | 2026-11-28 | Culture |
+| [[Pyres]] | 2026-11-28 | Culture |
 | [[Seasons]] | 2026-11-27 | Nature, Phenomena |
 | [[Three Suns]] | 2026-11-27 | Nature, Phenomena |
 | [[Calendars]] | 2026-11-26 | History |

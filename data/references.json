@@ -90,6 +90,8 @@
       "characters/ione",
       "characters/jonesie",
       "characters/kagbar",
+      "culture/hearthwell",
+      "culture/pyres",
       "history/ages/age_of_divinity",
       "history/ages/age_of_healing",
       "history/ages/age_of_ice",
@@ -849,6 +851,24 @@
       "characters/jonesie"
     ]
   },
+  "culture/hearthwell": {
+    "out": [
+      "nature/phenomena/layers_of_aroka",
+      "nature/phenomena/the_void"
+    ],
+    "in": [
+      "about_3dx_and_aroka/page_history"
+    ]
+  },
+  "culture/pyres": {
+    "out": [
+      "nature/phenomena/the_void",
+      "nature/phenomena/three_suns"
+    ],
+    "in": [
+      "about_3dx_and_aroka/page_history"
+    ]
+  },
   "history/ages/age_of_divinity": {
     "out": [
       "history/ages/age_of_healing",
@@ -1236,7 +1256,8 @@
       "nature/phenomena/voidfall"
     ],
     "in": [
-      "about_3dx_and_aroka/page_history"
+      "about_3dx_and_aroka/page_history",
+      "culture/hearthwell"
     ]
   },
   "nature/phenomena/seasons": {
@@ -1281,6 +1302,8 @@
     "in": [
       "about_3dx_and_aroka/page_history",
       "campaigns/echoes_of_the_empire/eote_02_survival_101",
+      "culture/hearthwell",
+      "culture/pyres",
       "history/ages/age_of_healing",
       "history/calendars",
       "nature/phenomena/layers_of_aroka",
@@ -1297,6 +1320,7 @@
       "about_3dx_and_aroka/page_history",
       "campaigns/echoes_of_the_empire/eote_02_survival_101",
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
+      "culture/pyres",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation",
       "history/calendars",
@@ -1491,9 +1515,9 @@
   "world_of_aroka": {
     "out": [
       "3dx_dice_system/3dx_dice_system",
+      "culture/hearthwell",
+      "culture/pyres",
       "history/calendars",
-      "locations/islands/okanu",
-      "locations/regions/eastern_echoes",
       "locations/regions/ruined_lands",
       "locations/regions/sandsea",
       "locations/seas/shadowed_sea",

@@ -322,6 +322,20 @@
       "isFolder": false,
       "url": "/pages/characters/kagbar/"
     },
+    "culture/hearthwell": {
+      "title": "Hearthwell",
+      "slug": "hearthwell",
+      "folderPath": "culture",
+      "isFolder": false,
+      "url": "/pages/culture/hearthwell/"
+    },
+    "culture/pyres": {
+      "title": "Pyres",
+      "slug": "pyres",
+      "folderPath": "culture",
+      "isFolder": false,
+      "url": "/pages/culture/pyres/"
+    },
     "history/ages/age_of_divinity": {
       "title": "Age of Divinity",
       "slug": "age_of_divinity",
@@ -710,6 +724,7 @@
         "about_3dx_and_aroka",
         "campaigns",
         "characters",
+        "culture",
         "history",
         "locations",
         "nature",
@@ -805,6 +820,14 @@
         "characters/ione",
         "characters/jonesie",
         "characters/kagbar"
+      ]
+    },
+    "culture": {
+      "title": "Culture",
+      "hubpage": null,
+      "children": [
+        "culture/hearthwell",
+        "culture/pyres"
       ]
     },
     "history": {

@@ -26,6 +26,8 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/culture/hearthwell/" class="internal-link">Hearthwell</a> | 2026-11-28 | Culture |
+| <a href="/pages/culture/pyres/" class="internal-link">Pyres</a> | 2026-11-28 | Culture |
 | <a href="/pages/nature/phenomena/seasons/" class="internal-link">Seasons</a> | 2026-11-27 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/three_suns/" class="internal-link">Three Suns</a> | 2026-11-27 | Nature, Phenomena |
 | <a href="/pages/history/calendars/" class="internal-link">Calendars</a> | 2026-11-26 | History |
@@ -37,8 +39,6 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 | <a href="/pages/locations/seas/shadowed_sea/" class="internal-link">Shadowed Sea</a> | 2026-11-05 | Locations, Seas |
 | <a href="/pages/locations/regions/ruined_lands/" class="internal-link">Ruined Lands</a> | 2026-11-04 | Locations, Regions |
 | <a href="/pages/locations/regions/sandsea/" class="internal-link">Sandsea</a> | 2026-11-04 | Locations, Regions |
-| <a href="/pages/locations/regions/eastern_echoes/" class="internal-link">Eastern Echoes</a> | 2026-11-03 | Locations, Regions |
-| <a href="/pages/locations/islands/okanu/" class="internal-link">Okanu</a> | 2026-11-02 | Locations, Islands |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 
