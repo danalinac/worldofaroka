@@ -5,7 +5,6 @@
     ],
     "in": [
       "about_3dx_and_aroka/about_3dx_and_aroka",
-      "about_3dx_and_aroka/my_inspirations",
       "about_3dx_and_aroka/on_ai_use",
       "about_3dx_and_aroka/page_history",
       "about_3dx_and_aroka/support_the_project",
@@ -16,15 +15,6 @@
     ]
   },
   "about_3dx_and_aroka/about_3dx_and_aroka": {
-    "out": [
-      "3dx_dice_system/3dx_dice_system",
-      "world_of_aroka"
-    ],
-    "in": [
-      "about_3dx_and_aroka/page_history"
-    ]
-  },
-  "about_3dx_and_aroka/my_inspirations": {
     "out": [
       "3dx_dice_system/3dx_dice_system",
       "world_of_aroka"
@@ -46,7 +36,6 @@
     "out": [
       "3dx_dice_system/3dx_dice_system",
       "about_3dx_and_aroka/about_3dx_and_aroka",
-      "about_3dx_and_aroka/my_inspirations",
       "about_3dx_and_aroka/on_ai_use",
       "about_3dx_and_aroka/page_history",
       "about_3dx_and_aroka/support_the_project",
@@ -1534,7 +1523,6 @@
     "in": [
       "3dx_dice_system/3dx_dice_system",
       "about_3dx_and_aroka/about_3dx_and_aroka",
-      "about_3dx_and_aroka/my_inspirations",
       "about_3dx_and_aroka/on_ai_use",
       "about_3dx_and_aroka/page_history",
       "about_3dx_and_aroka/support_the_project",

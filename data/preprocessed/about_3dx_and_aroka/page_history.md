@@ -65,7 +65,6 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[Doom Knights]] | 2026-09-27 | Technology |
 | [[3dX Dice System]] | 2026-09-20 | [[3dX Dice System]] |
 | [[About 3dX and Aroka]] | 2026-09-17 | [[About 3dX and Aroka]] |
-| [[My Inspirations]] | 2026-09-17 | [[About 3dX and Aroka]] |
 | [[On AI Use]] | 2026-09-17 | [[About 3dX and Aroka]] |
 | [[Page History]] | 2026-09-17 | [[About 3dX and Aroka]] |
 | [[Support the Project]] | 2026-09-17 | [[About 3dX and Aroka]] |
