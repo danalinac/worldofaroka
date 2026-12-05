@@ -65,7 +65,6 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/technology/doom_knights/" class="internal-link">Doom Knights</a> | 2026-09-27 | Technology |
 | <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> | 2026-09-20 | <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> |
 | <a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a> | 2026-09-17 | <a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a> |
-| <a href="/pages/about_3dx_and_aroka/on_ai_use/" class="internal-link">On AI Use</a> | 2026-09-17 | <a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a> |
 | <a href="/pages/about_3dx_and_aroka/page_history/" class="internal-link">Page History</a> | 2026-09-17 | <a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a> |
 | <a href="/pages/about_3dx_and_aroka/support_the_project/" class="internal-link">Support the Project</a> | 2026-09-17 | <a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a> |
 | <a href="/pages/campaigns/light_of_truth/light_of_truth/" class="internal-link">Light of Truth</a> | 2026-09-12 | Campaigns, <a href="/pages/campaigns/light_of_truth/light_of_truth/" class="internal-link">Light of Truth</a> |

@@ -5,7 +5,6 @@
     ],
     "in": [
       "about_3dx_and_aroka/about_3dx_and_aroka",
-      "about_3dx_and_aroka/on_ai_use",
       "about_3dx_and_aroka/page_history",
       "about_3dx_and_aroka/support_the_project",
       "campaigns/echoes_of_the_empire/echoes_of_the_empire",
@@ -23,20 +22,10 @@
       "about_3dx_and_aroka/page_history"
     ]
   },
-  "about_3dx_and_aroka/on_ai_use": {
-    "out": [
-      "3dx_dice_system/3dx_dice_system",
-      "world_of_aroka"
-    ],
-    "in": [
-      "about_3dx_and_aroka/page_history"
-    ]
-  },
   "about_3dx_and_aroka/page_history": {
     "out": [
       "3dx_dice_system/3dx_dice_system",
       "about_3dx_and_aroka/about_3dx_and_aroka",
-      "about_3dx_and_aroka/on_ai_use",
       "about_3dx_and_aroka/page_history",
       "about_3dx_and_aroka/support_the_project",
       "campaigns/echoes_of_the_empire/echoes_of_the_empire",
@@ -1523,7 +1512,6 @@
     "in": [
       "3dx_dice_system/3dx_dice_system",
       "about_3dx_and_aroka/about_3dx_and_aroka",
-      "about_3dx_and_aroka/on_ai_use",
       "about_3dx_and_aroka/page_history",
       "about_3dx_and_aroka/support_the_project",
       "campaigns/echoes_of_the_empire/echoes_of_the_empire",
