@@ -3,7 +3,7 @@
 
 ---
 
-#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2004.%20Befriending%20the%20Last%20Hope">MOTFW 04. Befriending the Last Hope</a>
+#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2004.%20Befriending%20the%20Last%20Hope">MOTFW 04. Befriending <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">the Last Hope</a></a>
 
 
 ---
@@ -16,7 +16,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>Fungal-Folk, The Last Hope, Scorpion-Kind</span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>Fungal-Folk, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">The Last Hope</a>, Scorpion-Kind</span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Ahgythah, Ton</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Jack, Perry, Serqet</span></div>
   </div>

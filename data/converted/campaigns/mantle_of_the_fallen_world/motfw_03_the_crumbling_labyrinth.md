@@ -42,7 +42,7 @@ Despite many opportunities to turn down countless corridors, they kept going str
 
 Cautiously, the party descended a flight of stone stairs to what used to be a Road that once crossed with region. They could see through the holes in the earth that these was an immense cavern beneath this region that look to be filled with similar ruins as if a city had once existed both above and beneath the mountains here. If it weren't for the architecture, which indicated the ruins to be from the <a href="/pages/history/ages/age_of_ice/" class="internal-link">Age of Ice</a>, they would have believed they had come upon the Lost City of Pallium, but these ruins were no where near advanced or old enough to belong to the legend. 
 
-Overhead, they spotted large winged creatures circling and decided to find a way underground. They quickly found a place where the mixture of earth and rubble formed steep but navigable ramp into the cavern below, so they descended. Once beneath they earth, they realized that a labyrinth of crumbling earth and stone lay before them. This region, often called the Crumbling Labyrinth, seemed to be the remains of a once great city likely build during the <a href="/pages/history/ages/age_of_ice/" class="internal-link">Age of Ice</a> and now overrun with Deep-Folk, Sect, and other subterranean monsters. They could hear distance crumbling and Roaring, but at least they didn't need to worry About being swooped down on by winged predators, hopefully.
+Overhead, they spotted large winged creatures circling and decided to find a way underground. They quickly found a place where the mixture of earth and rubble formed steep but navigable ramp into the cavern below, so they descended. Once beneath they earth, they realized that a labyrinth of crumbling earth and stone lay before them. This region, often called the Crumbling Labyrinth, seemed to be the remains of a once great city likely build during the <a href="/pages/history/ages/age_of_ice/" class="internal-link">Age of Ice</a> and now overrun with Deep-Folk, Sect, and other subterranean monsters. They could hear distance crumbling and Roaring, but at least they did not need to worry About being swooped down on by winged predators, hopefully.
 
 Navigating the Labyrinth proved tricky, but the party used a tall tower with multicolored lights place around its middle terrace in the distance as a guide, slowing winding their way closer to it. As night fell, they came across the ruins of a small, subterranean village and took refuge in one of the more intact structures. 
 
@@ -50,7 +50,7 @@ During the night, they were ambushed by a Mouse-Kin, and Rat-Kin, and two Sect. 
 
 ---
 
-#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope/" class="internal-link">MOTFW  04. Befriending the Last Hope</a>
+#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope/" class="internal-link">MOTFW  04. Befriending <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">the Last Hope</a></a>
 
 ---
 

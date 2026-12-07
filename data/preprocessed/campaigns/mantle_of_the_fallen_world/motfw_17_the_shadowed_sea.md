@@ -15,7 +15,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, the Last Hope</span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">the Last Hope</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Captured Mercenary</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Jack, Perry, Tyche</span></div>
   </div>
@@ -34,7 +34,7 @@
 
 The party took their Tortoise-Kin captive to a nearby cave and interrogated him. They learned that he was a mercenary that had worked for the [[Knights of the Scroll]] for some time, recovering ancient artifacts and eliminating those with dangerous knowledge. He urged the party to surrender [[The Decanter]] as it was far more dangerous than they could imagine. If they refused, he informed them that the [[Knights of the Scroll]] would send a larger force, but not before they sent a Slayer to eliminate the party, secure [[The Decanter]], and deliver it to them upon their arrival. Jack, angered that an entire organization was after him and would send a legendary Slayer after him, used the Magic of [[The Decanter]] to extract their captive's soul, killing him. The party, believing they could have gotten more information out of him, proceeded to attack Jack, dealing a number of non-lethal injuries in their frustration.
 
-Once the rest of the party had beaten up Jack enough to subside their frustration, returned to Lex-Gate Valley. The Elders have already been summoned and they were greatly concerned with the conflict and use of Magic just outside their gates. In response, they were now having all the [[Anthropes]] and [[Dryn]] from Sanctum would reside outside the gates until another arrangement could be negotiated. They also required the party to leave the valley and never return. While not ideal, the party didn't want to cause any more problems for the survivors from Sanctum, so they agreed. They packed up their gear and spent the night in the entrance of the Caverns.
+Once the rest of the party had beaten up Jack enough to subside their frustration, returned to Lex-Gate Valley. The Elders have already been summoned and they were greatly concerned with the conflict and use of Magic just outside their gates. In response, they were now having all the [[Anthropes]] and [[Dryn]] from Sanctum would reside outside the gates until another arrangement could be negotiated. They also required the party to leave the valley and never return. While not ideal, the party did not want to cause any more problems for the survivors from Sanctum, so they agreed. They packed up their gear and spent the night in the entrance of the Caverns.
 
 ##### AOR 542-5-04 to 06
 

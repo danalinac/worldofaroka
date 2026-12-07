@@ -26,6 +26,8 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/culture/walk_of_fate/" class="internal-link">Walk of Fate</a> | 2026-12-07 | Culture |
+| <a href="/pages/organizations/the_last_hope/" class="internal-link">The Last Hope</a> | 2026-12-07 | Organizations |
 | <a href="/pages/culture/hearthwell/" class="internal-link">Hearthwell</a> | 2026-11-28 | Culture |
 | <a href="/pages/culture/pyres/" class="internal-link">Pyres</a> | 2026-11-28 | Culture |
 | <a href="/pages/nature/phenomena/seasons/" class="internal-link">Seasons</a> | 2026-11-27 | Nature, Phenomena |
@@ -37,8 +39,6 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 | <a href="/pages/organizations/consortium/" class="internal-link">Consortium</a> | 2026-11-09 | Organizations |
 | <a href="/pages/nature/phenomena/shard/" class="internal-link">Shard</a> | 2026-11-06 | Nature, Phenomena |
 | <a href="/pages/locations/seas/shadowed_sea/" class="internal-link">Shadowed Sea</a> | 2026-11-05 | Locations, Seas |
-| <a href="/pages/locations/regions/ruined_lands/" class="internal-link">Ruined Lands</a> | 2026-11-04 | Locations, Regions |
-| <a href="/pages/locations/regions/sandsea/" class="internal-link">Sandsea</a> | 2026-11-04 | Locations, Regions |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

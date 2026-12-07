@@ -15,7 +15,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Last Hope, Suckers</span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value><a href="/pages/organizations/the_last_hope/" class="internal-link">The Last Hope</a>, Suckers</span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Ahedyn Prisoner (Athyna), The Hermit</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Jack, Perry</span></div>
   </div>
@@ -32,7 +32,7 @@
 
 ##### AOR 542-4-70
 
-When the first rays of sunlight graced the Crumbling City, the Last Hope launched their attack on the central pillar. The Hermit used its Magic to protect the army from the air, allowing them to focus on battling only on foot. With the siege underway, the party rushed to the blocked entrance they had selected the previous day, quickly cleared away enough rubble to gain entry, and slipped inside.
+When the first rays of sunlight graced the Crumbling City, <a href="/pages/organizations/the_last_hope/" class="internal-link">the Last Hope</a> launched their attack on the central pillar. The Hermit used its Magic to protect the army from the air, allowing them to focus on battling only on foot. With the siege underway, the party rushed to the blocked entrance they had selected the previous day, quickly cleared away enough rubble to gain entry, and slipped inside.
 
 Cautiously, the party explored the maze-like interior of the pillar, encountering long-abandoned chambers and ancient traps. Eventually, they located a spiral staircase leading up to the second level. This new level was much more open, seeming to have been a gathering hall with a stagnant stone fountain at its center and the remains of long deteriorated wooden furniture. The staircase to the third level was easy to find, but the party detected Suckers descending it, so they hid and waited to ambush the patrol. The fight was over nearly as quickly as it had started and the party hurried up the stairs.
 
@@ -42,7 +42,7 @@ In one cage, the party found a small figure curled up in its back corner. It app
 
 Before the party could investigate the rest of the jail room, the main door slammed shut and all the cages swung open. Realizing they had fallen into a trap, the party rushed into the Ahedyn's cage and closed the door behind them. The monsters tore at each other ravenously until only one remained. Rushing out of their own cage and attacking together, the party quickly took down the last monster, though they were still trapped in the jail room.
 
-With the Ahedyn's wounds treated as well as they could given the amount of time they had, Ahgythah and Parry pounded on the head door to the jail room, eventually knocking it off of its hinges. A group a suckers were waiting for them on the other side, but clearly had not anticipated the fighting prowess of the party and were quickly dealt with. One managed to escape and disappeared into the maze. Tracking the drops of blood left behind by the fleeing sucker, the party was able to locate a wide stone staircase leading up to a set of large metal doors. Moments later, the Hermit and the warriors of the Last Hope that were still in good enough condition to fight arrived. Ahgythah and the other healers treated as many wounds as they could and prepared to the assault on the throne room.
+With the Ahedyn's wounds treated as well as they could given the amount of time they had, Ahgythah and Parry pounded on the head door to the jail room, eventually knocking it off of its hinges. A group a suckers were waiting for them on the other side, but clearly had not anticipated the fighting prowess of the party and were quickly dealt with. One managed to escape and disappeared into the maze. Tracking the drops of blood left behind by the fleeing sucker, the party was able to locate a wide stone staircase leading up to a set of large metal doors. Moments later, the Hermit and the warriors of <a href="/pages/organizations/the_last_hope/" class="internal-link">the Last Hope</a> that were still in good enough condition to fight arrived. Ahgythah and the other healers treated as many wounds as they could and prepared to the assault on the throne room.
 
 
 ---

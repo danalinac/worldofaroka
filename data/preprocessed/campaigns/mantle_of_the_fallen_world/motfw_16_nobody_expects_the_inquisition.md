@@ -15,7 +15,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, the <a href="obsidian://open?vault=Obsidian&file=Organizations%2FKnights%20of%20the%20Scroll">Knights of the Scroll</a> Inquisitors, the Last Hope, Mercenaries</span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, the <a href="obsidian://open?vault=Obsidian&file=Organizations%2FKnights%20of%20the%20Scroll">Knights of the Scroll</a> Inquisitors, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">the Last Hope</a>, Mercenaries</span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Myrah, Serqet</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Jack, Perry</span></div>
   </div>

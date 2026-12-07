@@ -38,7 +38,7 @@ As promised, the Guide returned after a few hours. They began by removing their 
 
 The Guide implored the party to help the people of Pallium defeat the [[Var-Yn]]. They feared that a new war was coming and they needed to go on the offense and convert as many life forms as they could to robotic forms to survive the coming conflict. To do so, the party would need to defeat one of Pallium's robotic war machines that had been captured by a colony of Crab-Kin and retrieve its power core. 
 
-While unsure of the Pallians' plan to convert all organic life to mechanical life, they felt they didn't have Other options, so they agreed to help. They took the Guide's boat through the Whispering Caverns until they reached a cavern with a strange structure rising from the water. Faint candlelight emanated from numerous holes in its exterior, allowing the party to make out the silhouette of several Crab-Kin guards standing watch. Since the Guide did not need light to see, they brought the boat in close as silently as possible, giving the party the opportunity to eliminate the guard with ranged attacks.
+While unsure of the Pallians' plan to convert all organic life to mechanical life, they felt they did not have Other options, so they agreed to help. They took the Guide's boat through the Whispering Caverns until they reached a cavern with a strange structure rising from the water. Faint candlelight emanated from numerous holes in its exterior, allowing the party to make out the silhouette of several Crab-Kin guards standing watch. Since the Guide did not need light to see, they brought the boat in close as silently as possible, giving the party the opportunity to eliminate the guard with ranged attacks.
 
 Once inside the structure, the Guide left them in order to plead their case to the Other Pallians and gain their cooperation. The party discovered that the Crab-Kin were sleeping with the exception of a handful of guards, so they began to sneak around, silently eliminating as many as they could before one of the larger ones awoke and raised the alarm. In the dark light, the party had not noticed the hulking form of a robotic crab standing atop a raised platform in the middle of the structure's central room. The metallic monstrosity began to whirr to life as the party tried cutting through the now awake Crab-Kin. 
 
@@ -48,7 +48,7 @@ As the party extracted the power core from the robotic crab and salvaged whateve
 
 The [[Var-Yn]] explained that it was there to retrieve the power core as its essence could be used to free its ancient brother frozen beneath a lake above. It also explained that the [[Var-Yn]] wished to protect the world from forces that would want to conquer it. In order to do so, they would need to claim the Technologies of Pallium for themselves. 
 
-Though the party was still unsure of the [[Var-Yn|Var-Yn's]] true intentions, their goals didn't involve turning everyone into robots, so the party decided to side with the [[Var-Yn]] and agreed to either delay or incapacitate the Guide so that they could maintain the element of surprise. They had reached the final fork in the Road and had made their choice.
+Though the party was still unsure of the [[Var-Yn|Var-Yn's]] true intentions, their goals did not involve turning everyone into robots, so the party decided to side with the [[Var-Yn]] and agreed to either delay or incapacitate the Guide so that they could maintain the element of surprise. They had reached the final fork in the Road and had made their choice.
 
 ---
 

@@ -15,7 +15,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Last Hope</span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value><a href="/pages/organizations/the_last_hope/" class="internal-link">The Last Hope</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Arxst, Rasat, Serqet, Ton</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Jack, Perry</span></div>
   </div>
@@ -42,7 +42,7 @@ The party tried to divide the blood as evenly as they could between them, but Ja
 
 ##### AOR 542-4-87
 
-The following morning, the party hurried back to Sanctum, bringing with them the news of the Reapers residing within the Pillar and that this was likely a threat that even Sanctum, as fortified as it was, may not be able to survive. This caused panic as the members of the Last Hope argued over whether they should focus on reinforcing their defenses, attempt to flee the Labyrinth, or escort Ton and her new, bigger, and better explosive into the pillar to bring it down and cut of the Reapers’ entry point. The party did their best to persuade as many as possible to fight, winning over a sizable force.
+The following morning, the party hurried back to Sanctum, bringing with them the news of the Reapers residing within the Pillar and that this was likely a threat that even Sanctum, as fortified as it was, may not be able to survive. This caused panic as the members of <a href="/pages/organizations/the_last_hope/" class="internal-link">the Last Hope</a> argued over whether they should focus on reinforcing their defenses, attempt to flee the Labyrinth, or escort Ton and her new, bigger, and better explosive into the pillar to bring it down and cut of the Reapers’ entry point. The party did their best to persuade as many as possible to fight, winning over a sizable force.
 
 ##### AOR 542-4-88
 

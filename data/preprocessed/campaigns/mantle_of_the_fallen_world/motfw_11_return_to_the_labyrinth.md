@@ -15,7 +15,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, The Last Hope</span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">The Last Hope</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Cas Twyn, Rasat</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Jack, Perry</span></div>
   </div>

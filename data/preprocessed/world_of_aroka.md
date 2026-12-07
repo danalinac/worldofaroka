@@ -26,6 +26,8 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Walk of Fate]] | 2026-12-07 | Culture |
+| [[The Last Hope]] | 2026-12-07 | Organizations |
 | [[Hearthwell]] | 2026-11-28 | Culture |
 | [[Pyres]] | 2026-11-28 | Culture |
 | [[Seasons]] | 2026-11-27 | Nature, Phenomena |
@@ -37,8 +39,6 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 | [[Consortium]] | 2026-11-09 | Organizations |
 | [[Shard]] | 2026-11-06 | Nature, Phenomena |
 | [[Shadowed Sea]] | 2026-11-05 | Locations, Seas |
-| [[Ruined Lands]] | 2026-11-04 | Locations, Regions |
-| [[Sandsea]] | 2026-11-04 | Locations, Regions |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

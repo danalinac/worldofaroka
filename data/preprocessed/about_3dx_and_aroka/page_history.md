@@ -11,6 +11,8 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Walk of Fate]] | 2026-12-07 | Culture |
+| [[The Last Hope]] | 2026-12-07 | Organizations |
 | [[Hearthwell]] | 2026-11-28 | Culture |
 | [[Pyres]] | 2026-11-28 | Culture |
 | [[Seasons]] | 2026-11-27 | Nature, Phenomena |
@@ -86,7 +88,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[MOTFW 15. The Lex-Gate Caverns]] | 2026-09-03 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 09. The Battle of Blood]] | 2026-08-25 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 10. Lex-Gate Valley]] | 2026-08-25 | Campaigns, [[Mantle of the Fallen World]] |
-| [[MOTFW 04. Befriending the Last Hope]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
+| [[MOTFW 04. Befriending [[The Last Hope|the Last Hope]]]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 05. The Fungal Forest]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 06. Webs and Shadows]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 07. Dark City, Dark magic]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |

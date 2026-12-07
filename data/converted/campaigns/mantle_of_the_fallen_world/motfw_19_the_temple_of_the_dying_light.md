@@ -38,7 +38,7 @@ After a few hours, they arrived at the Temple of the Dying Light. The tiered cat
 
 The Church was responsible for keeping the artificial sun of the Sea of Lights shining. They kept it's mechanisms secret, but it was common knowledge that it was powered by technological power cells charged at the Temple, shipped to the Tower of Light, then returned to the Temple when depleted. To charge the power cells, they had created machines that allowed individuals to bike, lift, pull, push, or run to generate power. Many had come to the Temple to pay tribute to The Light, spending days, months, even years toiling for the Church. In return, the Church would provide them food, shelter, and water for as long as they toiled. The party would pay their debt to the Church with a day's worth of toil each.
 
-Ahgythah, Chappel, and Perry did well toiling for the Church while Athyna, Devyn, and Tyche tried, but didn't actually end up contributing much. Fortunately, the Church only considered effort instead of results.
+Ahgythah, Chappel, and Perry did well toiling for the Church while Athyna, Devyn, and Tyche tried, but did not actually end up contributing much. Fortunately, the Church only considered effort instead of results.
 
 ##### AOR 542-5-12
 

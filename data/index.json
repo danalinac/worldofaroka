@@ -322,6 +322,13 @@
       "isFolder": false,
       "url": "/pages/culture/pyres/"
     },
+    "culture/walk_of_fate": {
+      "title": "Walk of Fate",
+      "slug": "walk_of_fate",
+      "folderPath": "culture",
+      "isFolder": false,
+      "url": "/pages/culture/walk_of_fate/"
+    },
     "history/ages/age_of_divinity": {
       "title": "Age of Divinity",
       "slug": "age_of_divinity",
@@ -602,6 +609,13 @@
       "isFolder": false,
       "url": "/pages/organizations/scyonic_imperium/"
     },
+    "organizations/the_last_hope": {
+      "title": "The Last Hope",
+      "slug": "the_last_hope",
+      "folderPath": "organizations",
+      "isFolder": false,
+      "url": "/pages/organizations/the_last_hope/"
+    },
     "technology/blastbow": {
       "title": "Blastbow",
       "slug": "blastbow",
@@ -811,7 +825,8 @@
       "hubpage": null,
       "children": [
         "culture/hearthwell",
-        "culture/pyres"
+        "culture/pyres",
+        "culture/walk_of_fate"
       ]
     },
     "history": {
@@ -938,7 +953,8 @@
       "children": [
         "organizations/consortium",
         "organizations/knights_of_the_scroll",
-        "organizations/scyonic_imperium"
+        "organizations/scyonic_imperium",
+        "organizations/the_last_hope"
       ]
     },
     "technology": {

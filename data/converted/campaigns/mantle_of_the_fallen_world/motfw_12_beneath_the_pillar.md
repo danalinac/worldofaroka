@@ -15,7 +15,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Last Hope</span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value><a href="/pages/organizations/the_last_hope/" class="internal-link">The Last Hope</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Rasat, Serqet, Ton</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Jack, Perry</span></div>
   </div>

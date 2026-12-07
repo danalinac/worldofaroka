@@ -16,7 +16,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Last Hope, <a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FCreatures%2FWeaver">Weavers</a></span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">The Last Hope</a>, <a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FCreatures%2FWeaver">Weavers</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Arxst, Ton</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Jack, Perry</span></div>
   </div>
