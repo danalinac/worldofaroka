@@ -15,7 +15,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">the Last Hope</a></span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, the <a href="obsidian://open?vault=Obsidian&file=Organizations%2FLast%20Hope">Last Hope</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Cas Twyn</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Jack, Perry</span></div>
   </div>
@@ -32,9 +32,9 @@
 
 ##### AOR 542-4-89 to 93 
 
-Following the Destruction of the pillar, the party accompanied those that survived back to Sanctum where they spent four days recovering from their injuries. During this time, they discussed the future of [[The Last Hope|the Last Hope]]. The Destruction of the pillar had Destabilized the entirety of the Crumbling City. The sounds of crumbled earth echoed throughout the Labyrinth nearly nonstop as both the ceiling and floor of the region around where the pillar once stood broke away and disappeared into the ever-growing chasms below. How far this Destruction would spread was unknown, but it was clear that the Labyrinth was far more dangerous than it had ever been before, even with it being devoid of the Deep-Folk Sect, and others monsters that once dominated it.
+Following the Destruction of the pillar, the party accompanied those that survived back to Sanctum where they spent four days recovering from their injuries. During this time, they discussed the future of the [[Last Hope]]. The Destruction of the pillar had Destabilized the entirety of the Crumbling City. The sounds of crumbled earth echoed throughout the Labyrinth nearly nonstop as both the ceiling and floor of the region around where the pillar once stood broke away and disappeared into the ever-growing chasms below. How far this Destruction would spread was unknown, but it was clear that the Labyrinth was far more dangerous than it had ever been before, even with it being devoid of the Deep-Folk Sect, and others monsters that once dominated it.
 
-While a small group within Sanctum wished to remain there and try their luck, most believed that departing the Labyrinth was the best course of action. The party had already agreed to fulfill their contract with the [[Dryn]] of Lex-Gate Valley by returning Cas Twyn and what remained of her escort to their home. Ton also desired to return with them, seeing the Gate as a new opportunity to expand her knowledge and test her skills. An additional twenty members of [[The Last Hope|the Last Hope]] elected to travel with them, understanding that the [[Dryn]] of Lex-Gate would likely treat them as outsiders for quite some time. The remainder of the population began to make plans for leaving the Labyrinth through one of the many possible exits, hoping to escape the Lost Mountains entirely.
+While a small group within Sanctum wished to remain there and try their luck, most believed that departing the Labyrinth was the best course of action. The party had already agreed to fulfill their contract with the [[Dryn]] of Lex-Gate Valley by returning Cas Twyn and what remained of her escort to their home. Ton also desired to return with them, seeing the Gate as a new opportunity to expand her knowledge and test her skills. An additional twenty members of the [[Last Hope]] elected to travel with them, understanding that the [[Dryn]] of Lex-Gate would likely treat them as outsiders for quite some time. The remainder of the population began to make plans for leaving the Labyrinth through one of the many possible exits, hoping to escape the Lost Mountains entirely.
 
 ##### AOR 542-4-94
 

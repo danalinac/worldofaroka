@@ -26,8 +26,11 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Braided Tribes]] | 2026-12-08 | Organizations |
+| [[Eternal Library]] | 2026-12-08 | Organizations |
+| [[Fountain of Purity]] | 2026-12-08 | Organizations |
 | [[Walk of Fate]] | 2026-12-07 | Culture |
-| [[The Last Hope]] | 2026-12-07 | Organizations |
+| [[Last Hope]] | 2026-12-07 | Organizations |
 | [[Hearthwell]] | 2026-11-28 | Culture |
 | [[Pyres]] | 2026-11-28 | Culture |
 | [[Seasons]] | 2026-11-27 | Nature, Phenomena |
@@ -36,9 +39,6 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 | [[Knights of the Scroll]] | 2026-11-14 | Organizations |
 | [[Scyonic Imperium]] | 2026-11-11 | Organizations |
 | [[Voidfall]] | 2026-11-09 | Nature, Phenomena |
-| [[Consortium]] | 2026-11-09 | Organizations |
-| [[Shard]] | 2026-11-06 | Nature, Phenomena |
-| [[Shadowed Sea]] | 2026-11-05 | Locations, Seas |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

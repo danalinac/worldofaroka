@@ -12,7 +12,7 @@
   </div>
   <div class=infobox-section>
     <h6>Key Players</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>Children of Lex, Church of the Dying Light, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FKnights%20of%20the%20Scroll">Knights of the Scroll</a>, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">the Last Hope</a>, the Pallian Survivors, the Secret Quill, Sucker Outcasts, Reapers, the <a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FSapients%2FVar-Yn">Var-Yn</a></span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>Children of Lex, Church of the Dying Light, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FKnights%20of%20the%20Scroll">Knights of the Scroll</a>, the <a href="obsidian://open?vault=Obsidian&file=Organizations%2FLast%20Hope">Last Hope</a>, the Pallian Survivors, the Secret Quill, Sucker Outcasts, Reapers, the <a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FSapients%2FVar-Yn">Var-Yn</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Arch Vela, Arxst, Atalos, Cas Twyn, the Guide, the Hermit, Naloi, the Necromancer, O'Ard, Rasat, the Slayer, Ton</span></div>
     <div class=infobox-row><span class=label>PCs: </span><span class=value>Ahgytha, Athyna, Chapel, Jack, Perry, Serqet, Tyche</span></div>
   </div>
@@ -52,20 +52,20 @@ As factions clashed and long‑dormant powers awakened, the group faced choices 
 | [[MOTFW 20. On the Edge of Darkness]] | AOR 542-5-13 | Edge of Light, Temple of the Dying Lights | Church of the Dying Light, Lightguard |
 | [[MOTFW 19. The Temple of the Dying Light]] | AOR 542-5-11 | Isle of Lights, Temple of the Dying Lights | Church of the Dying Light, Fortune Pursuit |
 | [[MOTFW 18. The Isle of Lights]] | AOR 542-5-09 | Isle of Lights, Shadowed Shores | Fortune Pursuit, Gruffwind Raiders |
-| [[MOTFW 17. The [[Shadowed Sea]]]] | AOR 542-5-03 | Shadowed Shores | The Children of Lex, [[The Last Hope|the Last Hope]] |
-| [[MOTFW 16. Nobody Expects the Inquisition]] | AOR 542-5-01 | Lex-Gate Valley Gate | The Children of Lex, the [[Knights of the Scroll]] Inquisitors, [[The Last Hope|the Last Hope]], Mercenaries |
+| [[MOTFW 17. The [[Shadowed Sea]]]] | AOR 542-5-03 | Shadowed Shores | The Children of Lex, the [[Last Hope]] |
+| [[MOTFW 16. Nobody Expects the Inquisition]] | AOR 542-5-01 | Lex-Gate Valley Gate | The Children of Lex, the [[Knights of the Scroll]] Inquisitors, the [[Last Hope]], Mercenaries |
 | [[MOTFW 15. The Lex-Gate Caverns]] | AOR 542-4-97 | [[Scourge]] Camp | The Children of Lex |
-| [[MOTFW 14. Return to Lex-Gate Valley]] | AOR 542-4-89 | The Pillar | The Children of Lex, [[The Last Hope|the Last Hope]] |
-| [[MOTFW 13. The Reapers]] | AOR 542-4-86 | The Pillar | [[The Last Hope]] |
-| [[MOTFW 12. Beneath the Pillar]] | AOR 542-4-84 | The Pillar | [[The Last Hope]] |
-| [[MOTFW 11. Return to the Labyrinth]] | AOR 542-4-80 | The Last Gate | The Children of Lex, [[The Last Hope]] |
-| [[MOTFW 10. Lex-Gate Valley]] | AOR 542-4-71 | The Last Gate, Lex-Gate, the Memory Stone, Sanctum | The Children of Lex, [[The Last Hope]] |
-| [[MOTFW 09. The Battle of Blood]] | AOR 542-4-70 | The Pillar | [[The Last Hope]], Suckers |
-| [[MOTFW 08. Siege on the Pillar]] | AOR 542-4-70 | The Pillar | [[The Last Hope]], Suckers |
-| [[MOTFW 07. Dark City, Dark magic]] | AOR 542-4-64 | The Last Gate | [[The Last Hope]], Suckers |
-| [[MOTFW 06. Webs and Shadows]] | AOR 542-4-61 | Beetle-Kind Fortress, Sanctum, [[Weaver]] Nest | [[The Last Hope]], [[Weaver|Weavers]] |
-| [[MOTFW 05. The Fungal Forest]] | AOR 542-4-53 | The Fungal Forest, Sanctum, Scorpion-Kind Fortress | Fungal-Folk, [[The Last Hope]], Scorpion-Kind |
-| [[MOTFW 04. Befriending [[The Last Hope|the Last Hope]]]] | AOR 542-4-50 | Beetle-Kind Fortress, the Crumbling Well, Sanctum | Beetle-Kind, [[The Last Hope]] |
+| [[MOTFW 14. Return to Lex-Gate Valley]] | AOR 542-4-89 | The Pillar | The Children of Lex, the [[Last Hope]] |
+| [[MOTFW 13. The Reapers]] | AOR 542-4-86 | The Pillar | The [[Last Hope]] |
+| [[MOTFW 12. Beneath the Pillar]] | AOR 542-4-84 | The Pillar | The [[Last Hope]] |
+| [[MOTFW 11. Return to the Labyrinth]] | AOR 542-4-80 | The Last Gate | The Children of Lex, The [[Last Hope]] |
+| [[MOTFW 10. Lex-Gate Valley]] | AOR 542-4-71 | The Last Gate, Lex-Gate, the Memory Stone, Sanctum | The Children of Lex, The [[Last Hope]] |
+| [[MOTFW 09. The Battle of Blood]] | AOR 542-4-70 | The Pillar | The [[Last Hope]], Suckers |
+| [[MOTFW 08. Siege on the Pillar]] | AOR 542-4-70 | The Pillar | The [[Last Hope]], Suckers |
+| [[MOTFW 07. Dark City, Dark magic]] | AOR 542-4-64 | The Last Gate | The [[Last Hope]], Suckers |
+| [[MOTFW 06. Webs and Shadows]] | AOR 542-4-61 | Beetle-Kind Fortress, Sanctum, [[Weaver]] Nest | The [[Last Hope]], [[Weaver|Weavers]] |
+| [[MOTFW 05. The Fungal Forest]] | AOR 542-4-53 | The Fungal Forest, Sanctum, Scorpion-Kind Fortress | Fungal-Folk, The [[Last Hope]], Scorpion-Kind |
+| [[MOTFW 04. Befriending the [[Last Hope]]]] | AOR 542-4-50 | Beetle-Kind Fortress, the Crumbling Well, Sanctum | Beetle-Kind, The [[Last Hope]] |
 | [[MOTFW 03. The Crumbling Labyrinth]] | AOR 542-4-29 | Ruined Village, Underground Ruins | Labyrinth Bandits |
 | [[MOTFW 02. Into the Lost Mountains]] | AOR 542-4-43 | Destroyed Village, Frozen Cliffs, Kendathyl Wharf | Crevasse Merchants, Refugees |
 | [[MOTFW 01. Welcome to the Wharf]] | AOR 542-4-39 | Kendathyl Wharf, the Lower Swamps | Kendathyl Guards, Kendathyl Nobles, [[Knights of the Scroll]] |

@@ -588,12 +588,33 @@
       "isFolder": false,
       "url": "/pages/nature/phenomena/voidfall/"
     },
+    "organizations/braided_tribes": {
+      "title": "Braided Tribes",
+      "slug": "braided_tribes",
+      "folderPath": "organizations",
+      "isFolder": false,
+      "url": "/pages/organizations/braided_tribes/"
+    },
     "organizations/consortium": {
       "title": "Consortium",
       "slug": "consortium",
       "folderPath": "organizations",
       "isFolder": false,
       "url": "/pages/organizations/consortium/"
+    },
+    "organizations/eternal_library": {
+      "title": "Eternal Library",
+      "slug": "eternal_library",
+      "folderPath": "organizations",
+      "isFolder": false,
+      "url": "/pages/organizations/eternal_library/"
+    },
+    "organizations/fountain_of_purity": {
+      "title": "Fountain of Purity",
+      "slug": "fountain_of_purity",
+      "folderPath": "organizations",
+      "isFolder": false,
+      "url": "/pages/organizations/fountain_of_purity/"
     },
     "organizations/knights_of_the_scroll": {
       "title": "Knights of the Scroll",
@@ -602,19 +623,19 @@
       "isFolder": false,
       "url": "/pages/organizations/knights_of_the_scroll/"
     },
+    "organizations/last_hope": {
+      "title": "Last Hope",
+      "slug": "last_hope",
+      "folderPath": "organizations",
+      "isFolder": false,
+      "url": "/pages/organizations/last_hope/"
+    },
     "organizations/scyonic_imperium": {
       "title": "Scyonic Imperium",
       "slug": "scyonic_imperium",
       "folderPath": "organizations",
       "isFolder": false,
       "url": "/pages/organizations/scyonic_imperium/"
-    },
-    "organizations/the_last_hope": {
-      "title": "The Last Hope",
-      "slug": "the_last_hope",
-      "folderPath": "organizations",
-      "isFolder": false,
-      "url": "/pages/organizations/the_last_hope/"
     },
     "technology/blastbow": {
       "title": "Blastbow",
@@ -951,10 +972,13 @@
       "title": "Organizations",
       "hubpage": null,
       "children": [
+        "organizations/braided_tribes",
         "organizations/consortium",
+        "organizations/eternal_library",
+        "organizations/fountain_of_purity",
         "organizations/knights_of_the_scroll",
-        "organizations/scyonic_imperium",
-        "organizations/the_last_hope"
+        "organizations/last_hope",
+        "organizations/scyonic_imperium"
       ]
     },
     "technology": {

@@ -12,7 +12,7 @@
   </div>
   <div class=infobox-section>
     <h6>Key Players</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>Morydal's Braided Tribes, Cogys' Eternal Library, Ohedyn's Fountain of Purity, Torchbearers, Tryvyum Trade <a href="obsidian://open?vault=Obsidian&file=Organizations%2FConsortium">Consortium</a> (TTC), TTC Coalition, TTC Consort</span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>Morydal's <a href="obsidian://open?vault=Obsidian&file=Organizations%2FBraided%20Tribes">Braided Tribes</a>, Cogys' <a href="obsidian://open?vault=Obsidian&file=Organizations%2FEternal%20Library">Eternal Library</a>, Ohedyn's <a href="obsidian://open?vault=Obsidian&file=Organizations%2FFountain%20of%20Purity">Fountain of Purity</a>, Torchbearers, Tryvyum Trade <a href="obsidian://open?vault=Obsidian&file=Organizations%2FConsortium">Consortium</a> (TTC), TTC Coalition, TTC Consort</span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value></span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value>Jax, Merys, Rowan</span></div>
   </div>

@@ -1,4 +1,4 @@
-# Knights of the Scroll
+# The Knights of the Scroll
 
 ---
 

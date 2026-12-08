@@ -26,8 +26,11 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/organizations/braided_tribes/" class="internal-link">Braided Tribes</a> | 2026-12-08 | Organizations |
+| <a href="/pages/organizations/eternal_library/" class="internal-link">Eternal Library</a> | 2026-12-08 | Organizations |
+| <a href="/pages/organizations/fountain_of_purity/" class="internal-link">Fountain of Purity</a> | 2026-12-08 | Organizations |
 | <a href="/pages/culture/walk_of_fate/" class="internal-link">Walk of Fate</a> | 2026-12-07 | Culture |
-| <a href="/pages/organizations/the_last_hope/" class="internal-link">The Last Hope</a> | 2026-12-07 | Organizations |
+| <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> | 2026-12-07 | Organizations |
 | <a href="/pages/culture/hearthwell/" class="internal-link">Hearthwell</a> | 2026-11-28 | Culture |
 | <a href="/pages/culture/pyres/" class="internal-link">Pyres</a> | 2026-11-28 | Culture |
 | <a href="/pages/nature/phenomena/seasons/" class="internal-link">Seasons</a> | 2026-11-27 | Nature, Phenomena |
@@ -36,9 +39,6 @@ If you have any comments or questions, please don't hesitate to contact me at 3d
 | <a href="/pages/organizations/knights_of_the_scroll/" class="internal-link">Knights of the Scroll</a> | 2026-11-14 | Organizations |
 | <a href="/pages/organizations/scyonic_imperium/" class="internal-link">Scyonic Imperium</a> | 2026-11-11 | Organizations |
 | <a href="/pages/nature/phenomena/voidfall/" class="internal-link">Voidfall</a> | 2026-11-09 | Nature, Phenomena |
-| <a href="/pages/organizations/consortium/" class="internal-link">Consortium</a> | 2026-11-09 | Organizations |
-| <a href="/pages/nature/phenomena/shard/" class="internal-link">Shard</a> | 2026-11-06 | Nature, Phenomena |
-| <a href="/pages/locations/seas/shadowed_sea/" class="internal-link">Shadowed Sea</a> | 2026-11-05 | Locations, Seas |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

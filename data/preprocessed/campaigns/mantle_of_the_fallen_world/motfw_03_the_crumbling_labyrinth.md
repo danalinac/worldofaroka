@@ -50,7 +50,7 @@ During the night, they were ambushed by a Mouse-Kin, and Rat-Kin, and two Sect. 
 
 ---
 
-#### Next Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2004.%20Befriending%20the%20Last%20Hope">MOTFW  04. Befriending <a href="obsidian://open?vault=Obsidian&file=Organizations%2FThe%20Last%20Hope">the Last Hope</a></a>
+#### Next Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2004.%20Befriending%20the%20Last%20Hope">MOTFW  04. Befriending the <a href="obsidian://open?vault=Obsidian&file=Organizations%2FLast%20Hope">Last Hope</a></a>
 
 ---
 

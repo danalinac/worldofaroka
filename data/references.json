@@ -108,10 +108,13 @@
       "nature/phenomena/the_void",
       "nature/phenomena/three_suns",
       "nature/phenomena/voidfall",
+      "organizations/braided_tribes",
       "organizations/consortium",
+      "organizations/eternal_library",
+      "organizations/fountain_of_purity",
       "organizations/knights_of_the_scroll",
+      "organizations/last_hope",
       "organizations/scyonic_imperium",
-      "organizations/the_last_hope",
       "technology/blastbow",
       "technology/bowsling",
       "technology/doom_knights",
@@ -274,7 +277,10 @@
       "3dx_dice_system/3dx_dice_system",
       "locations/islands/okanu",
       "locations/regions/sandsea",
+      "organizations/braided_tribes",
       "organizations/consortium",
+      "organizations/eternal_library",
+      "organizations/fountain_of_purity",
       "world_of_aroka"
     ],
     "in": [
@@ -320,7 +326,7 @@
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/gaunt",
       "organizations/knights_of_the_scroll",
-      "organizations/the_last_hope",
+      "organizations/last_hope",
       "world_of_aroka"
     ],
     "in": [
@@ -352,7 +358,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city": {
@@ -412,7 +418,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
       "history/ages/age_of_ice",
       "nature/fauna/creatures/ripper",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -429,7 +435,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -443,7 +449,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -458,7 +464,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
       "nature/fauna/creatures/weaver",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -473,7 +479,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
       "nature/fauna/creatures/weaver",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -488,7 +494,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
       "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
       "nature/fauna/sapients/dryn",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -502,7 +508,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -518,7 +524,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/three_suns",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -533,7 +539,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
       "nature/fauna/sapients/dryn",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -548,7 +554,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
       "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
       "nature/phenomena/voidfall",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -563,7 +569,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "nature/fauna/sapients/dryn",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -579,7 +585,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -610,7 +616,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
       "locations/seas/shadowed_sea",
       "organizations/knights_of_the_scroll",
-      "organizations/the_last_hope",
+      "organizations/last_hope",
       "technology/the_decanter"
     ],
     "in": [
@@ -629,7 +635,7 @@
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
       "organizations/knights_of_the_scroll",
-      "organizations/the_last_hope",
+      "organizations/last_hope",
       "technology/the_decanter"
     ],
     "in": [
@@ -925,8 +931,8 @@
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/shard",
       "nature/phenomena/voidfall",
+      "organizations/last_hope",
       "organizations/scyonic_imperium",
-      "organizations/the_last_hope",
       "technology/doom_knights"
     ]
   },
@@ -950,7 +956,7 @@
       "nature/fauna/sapients/var_yn",
       "organizations/consortium",
       "organizations/knights_of_the_scroll",
-      "organizations/the_last_hope",
+      "organizations/last_hope",
       "technology/doom_knights"
     ]
   },
@@ -1046,6 +1052,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
       "nature/fauna/creatures/skimmer",
+      "organizations/braided_tribes",
       "technology/ridgecloak",
       "technology/skyfarer",
       "technology/the_decanter"
@@ -1180,8 +1187,8 @@
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/scourge",
       "nature/fauna/sapients/var_yn",
-      "organizations/scyonic_imperium",
-      "organizations/the_last_hope"
+      "organizations/last_hope",
+      "organizations/scyonic_imperium"
     ]
   },
   "nature/fauna/sapients/scourge": {
@@ -1201,6 +1208,7 @@
       "nature/fauna/sapients/altyrs",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
+      "organizations/fountain_of_purity",
       "organizations/scyonic_imperium",
       "technology/scoutskin"
     ]
@@ -1222,7 +1230,7 @@
       "campaigns/remnants_of_hope/remnants_of_hope",
       "history/ages/age_of_reclamation",
       "nature/fauna/sapients/altyrs",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
     ]
   },
   "nature/flora/chokevine": {
@@ -1242,7 +1250,8 @@
       "locations/islands/okanu"
     ],
     "in": [
-      "about_3dx_and_aroka/page_history"
+      "about_3dx_and_aroka/page_history",
+      "organizations/fountain_of_purity"
     ]
   },
   "nature/phenomena/gaunt": {
@@ -1281,7 +1290,8 @@
   },
   "nature/phenomena/shadows_of_the_ancients": {
     "out": [
-      "organizations/consortium"
+      "organizations/consortium",
+      "organizations/eternal_library"
     ],
     "in": [
       "about_3dx_and_aroka/page_history"
@@ -1294,6 +1304,7 @@
     "in": [
       "about_3dx_and_aroka/page_history",
       "nature/fauna/sapients/var_yn",
+      "organizations/braided_tribes",
       "organizations/consortium",
       "technology/seafarer"
     ]
@@ -1354,7 +1365,19 @@
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/seasons",
       "nature/phenomena/three_suns",
-      "organizations/the_last_hope"
+      "organizations/last_hope"
+    ]
+  },
+  "organizations/braided_tribes": {
+    "out": [
+      "locations/regions/sandsea",
+      "nature/phenomena/shard",
+      "organizations/consortium"
+    ],
+    "in": [
+      "about_3dx_and_aroka/page_history",
+      "campaigns/light_of_truth/light_of_truth",
+      "organizations/consortium"
     ]
   },
   "organizations/consortium": {
@@ -1362,6 +1385,9 @@
       "history/ages/age_of_reclamation",
       "locations/islands/okanu",
       "nature/phenomena/shard",
+      "organizations/braided_tribes",
+      "organizations/eternal_library",
+      "organizations/fountain_of_purity",
       "technology/seafarer"
     ],
     "in": [
@@ -1369,7 +1395,35 @@
       "campaigns/light_of_truth/light_of_truth",
       "locations/islands/okanu",
       "nature/phenomena/shadows_of_the_ancients",
+      "organizations/braided_tribes",
+      "organizations/eternal_library",
+      "organizations/fountain_of_purity",
       "technology/seafarer"
+    ]
+  },
+  "organizations/eternal_library": {
+    "out": [
+      "organizations/consortium",
+      "technology/seafarer",
+      "technology/veil_sight_device"
+    ],
+    "in": [
+      "about_3dx_and_aroka/page_history",
+      "campaigns/light_of_truth/light_of_truth",
+      "nature/phenomena/shadows_of_the_ancients",
+      "organizations/consortium"
+    ]
+  },
+  "organizations/fountain_of_purity": {
+    "out": [
+      "nature/fauna/sapients/scourge",
+      "nature/flora/treehome",
+      "organizations/consortium"
+    ],
+    "in": [
+      "about_3dx_and_aroka/page_history",
+      "campaigns/light_of_truth/light_of_truth",
+      "organizations/consortium"
     ]
   },
   "organizations/knights_of_the_scroll": {
@@ -1385,30 +1439,14 @@
       "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea"
     ]
   },
-  "organizations/scyonic_imperium": {
-    "out": [
-      "history/ages/age_of_divinity",
-      "history/ages/age_of_ice",
-      "locations/regions/eastern_echoes",
-      "nature/fauna/sapients/anthropes",
-      "nature/fauna/sapients/dryn",
-      "nature/fauna/sapients/scourge"
-    ],
-    "in": [
-      "about_3dx_and_aroka/page_history",
-      "characters/kagbar",
-      "locations/regions/eastern_echoes"
-    ]
-  },
-  "organizations/the_last_hope": {
+  "organizations/last_hope": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
-      "nature/phenomena/voidfall",
-      "organizations/the_last_hope"
+      "nature/phenomena/voidfall"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -1426,8 +1464,22 @@
       "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
-      "organizations/the_last_hope"
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea"
+    ]
+  },
+  "organizations/scyonic_imperium": {
+    "out": [
+      "history/ages/age_of_divinity",
+      "history/ages/age_of_ice",
+      "locations/regions/eastern_echoes",
+      "nature/fauna/sapients/anthropes",
+      "nature/fauna/sapients/dryn",
+      "nature/fauna/sapients/scourge"
+    ],
+    "in": [
+      "about_3dx_and_aroka/page_history",
+      "characters/kagbar",
+      "locations/regions/eastern_echoes"
     ]
   },
   "technology/blastbow": {
@@ -1499,6 +1551,7 @@
       "locations/islands/okanu",
       "locations/seas/shadowed_sea",
       "organizations/consortium",
+      "organizations/eternal_library",
       "technology/blastbow",
       "technology/oceanfarer",
       "technology/waveroot"
@@ -1539,7 +1592,8 @@
   "technology/veil_sight_device": {
     "out": [],
     "in": [
-      "about_3dx_and_aroka/page_history"
+      "about_3dx_and_aroka/page_history",
+      "organizations/eternal_library"
     ]
   },
   "technology/waveroot": {
@@ -1559,17 +1613,17 @@
       "culture/pyres",
       "culture/walk_of_fate",
       "history/calendars",
-      "locations/seas/shadowed_sea",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/seasons",
-      "nature/phenomena/shard",
       "nature/phenomena/three_suns",
       "nature/phenomena/voidfall",
-      "organizations/consortium",
+      "organizations/braided_tribes",
+      "organizations/eternal_library",
+      "organizations/fountain_of_purity",
       "organizations/knights_of_the_scroll",
-      "organizations/scyonic_imperium",
-      "organizations/the_last_hope"
+      "organizations/last_hope",
+      "organizations/scyonic_imperium"
     ],
     "in": [
       "3dx_dice_system/3dx_dice_system",
