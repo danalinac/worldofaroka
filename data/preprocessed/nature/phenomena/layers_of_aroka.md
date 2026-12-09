@@ -12,7 +12,7 @@ While cultures throughout the ages have classified various aspects of the world 
 
 ### The Peaks
 
-The Peaks are the highest mountains in the region, most often relegated to mountain tops that have year-round snow. However, in areas that don't experience much snowfall apart from during and immediately after the [[Voidfall]] even on their tallest mountains, they may lower the requirement to simply high enough in elevation to cause breathing difficulties to those unacclimated.
+The Peaks are the highest mountains in the region, most often relegated to mountain tops that have year-round snow. However, in areas that do not experience much snowfall apart from during and immediately after the [[Voidfall]] even on their tallest mountains, they may lower the requirement to simply high enough in elevation to cause breathing difficulties to those unacclimated.
 
 The Heights
 

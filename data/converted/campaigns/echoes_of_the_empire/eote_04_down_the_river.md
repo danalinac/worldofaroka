@@ -42,7 +42,7 @@ The party spent the next couple days traveling back to the town of Short Beginni
 
 Upon arriving at Short Beginnings, they discovered that the whole settlement was in a state of unrest. A highly-anticipated shipment of supplies had failed to arrive. Without the resources to send an expedition to investigate, many had begun to wonder if they would be able to remain there or would need to travel to a less remote settlement.
 
-However, seeing an opportunity to put their skills to use and get a payday, the party volunteered to travel down the Dynisin River and discover what had happened, ideally recovering as many supplies as they could and bring them to Short Beginnings. This was especially beneficial to the party as they couldn't even cash in their bounty for clearing the Fishing Pit nor could Ryna complete her project for <a href="/pages/characters/kagbar/" class="internal-link">Kagbar</a> since the resources she needed to finish it had been on the missing shipment.
+However, seeing an opportunity to put their skills to use and get a payday, the party volunteered to travel down the Dynisin River and discover what had happened, ideally recovering as many supplies as they could and bring them to Short Beginnings. This was especially beneficial to the party as they could not even cash in their bounty for clearing the Fishing Pit nor could Ryna complete her project for <a href="/pages/characters/kagbar/" class="internal-link">Kagbar</a> since the resources she needed to finish it had been on the missing shipment.
 
 ###### AOR 542-5-98 to 6-00
 
