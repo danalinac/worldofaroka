@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-11 to 12</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-61 to 62</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-08-17</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-5-11
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-61
 
 As soon as the artificial sun lit up, the party made their way down to the docks and boarded the Fortune Pursuit, one of the larger vessels of the Sea of Lights crewed exclusively by Cat-Kin. Due to Jack's injuries from the past few days, he elected remain at Tyche's home to recover along with Augustus and Helianth. The journey was uneventful. The party spent the time helping crew the vessel, watching out for potential threats, dredging for useful Flora or Fauna, and gambling. Ahgythah actually made a significant profit by gambling with the crew and using Tyche's loaded dice. Fortunately, Ahgythah was too intimidating for the crew to question her luck.
 
@@ -40,7 +40,7 @@ The Church was responsible for keeping the artificial sun of the Sea of Lights s
 
 Ahgythah, Chappel, and Perry did well toiling for the Church while Athyna, Devyn, and Tyche tried, but did not actually end up contributing much. Fortunately, the Church only considered effort instead of results.
 
-##### AOR 542-5-12
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-62
 
 The following day, the party fulfilled their debt to the church. Considering their path forward, they asked the representatives of the Church when another vessel would come. He informed them that the next vessel, the Gnawtide Brothers, would arrive the following morning. Unfortunately, that was the same vessel that had cast him into the sea, so he really doubted he would make it back to the Isle of Lights alive. They would have to either sneak him aboard or somehow convince them not to kill him.
 

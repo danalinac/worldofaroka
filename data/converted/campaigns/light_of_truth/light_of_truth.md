@@ -7,7 +7,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>Around AOR 542</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value>Around <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>Late 2022 to Early 2023</span></div>
   </div>
   <div class=infobox-section>

@@ -7,7 +7,7 @@
 <div class="infobox">
 	<div class="infobox-section">
 	    <h6>Biography</h6>
-	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value">AOR 525-2-30</span></div>
+	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 525-2-30</span></div>
 	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">Lakeshore Village</span></div>
 	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value">Beyond the Veil</span></div>
 	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond the Veil</span></div>

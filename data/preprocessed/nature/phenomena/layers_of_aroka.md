@@ -8,13 +8,13 @@ While cultures throughout the ages have classified various aspects of the world 
 
 ### <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FThe%20Void">The Void</a>
 
-[[The Void]] is typically defined as higher than any flying creature can reach. It is where the [[Three Suns|Three suns]] and Mera dwell. Of note, there are no stars in the night sky of Aroka. The only lights are the [[Three Suns|three suns]] and Aroka's moon prior to the First Firefall. This is the realm of the unknown forces of existence and the mysteries of the cosmos. In most beliefs, [[The Void|the Void]] is where the dark and evil creatures descend from to plague Aroka and where the souls of those that live lives of evil and harm go after death.
+[[The Void]] is typically defined as higher than any flying creature can reach. It is where the [[Three Suns|Three suns]] and [[The Void|Mera]] dwell. Of note, there are no stars in the night sky of Aroka. The only lights are the [[Three Suns|three suns]] and Aroka's moon prior to the First Firefall. This is the realm of the unknown forces of existence and the mysteries of the cosmos. In most beliefs, [[The Void|the Void]] is where the dark and evil creatures descend from to plague Aroka and where the souls of those that live lives of evil and harm go after death.
 
 ### The Peaks
 
 The Peaks are the highest mountains in the region, most often relegated to mountain tops that have year-round snow. However, in areas that do not experience much snowfall apart from during and immediately after the [[Voidfall]] even on their tallest mountains, they may lower the requirement to simply high enough in elevation to cause breathing difficulties to those unacclimated.
 
-The Heights
+### The Heights
 
 Areas between the Peaks and the Level usually fall into the category of heights, consisting of hills and smaller mountain ranges.
 
@@ -24,7 +24,7 @@ The Level is whatever is considered the baseline elevation for the region. If ne
 
 ### The Shallows
 
-The Shallows refers to both underground and underwater regions. For the former, there isn't an official depth that separates the Shallows from the Depths, but if it would take less than a day's worth of travel before encountering sunlight again, one is considered to be in the Shallows.
+The Shallows refers to both underground and underwater regions. For the former, there is not an official depth that separates the Shallows [[MOTFW 13. From the Depths|from the Depths]], but if it would take less than a day's worth of travel before encountering sunlight again, one is considered to be in the Shallows.
 
 For water, the Shallows is limited to how deep sunlight can reach on a bright day and with normal visibility for that body of water.
 

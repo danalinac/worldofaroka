@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-84 to 86</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-29 to 31</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-04-20</span></div>
   </div>
   <div class=infobox-section>
@@ -30,15 +30,15 @@
 
 
 
-##### AOR 542-4-84 
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-29 
 
 Athyna shared her vision from the Hermit with the party as best she could considering how recently she had started learning to speak Common. This took the form of song lyrics she had picked up from listening to the songs stuck in the head of her companions, which made her message difficult to decipher for all but Perry, who understood her perfectly. Fortunately, Serqet and Ton had been working on a second explosive to bring down the Pillar, but they wanted to be more careful concerning its placement to ensure this one was successful. Serqet volunteered to go with the party into the dungeon beneath the Pillar to determine where to place the explosives and if Athyna’s vision was accurate. This worked out well as Je’Olt, who had been brought to the brink of death multiple times since joining the party, decided to stay in Sanctum and take a break from adventuring. The party attempted to convince additional warriors of Sanctum to join them on their scouting mission and were able to convince six to join them.
 
-##### AOR 542-4-85
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-30
 
 The following morning, the party set out and made it most of the way to the pillar before setting up camp in the city ruins. That night, there was little activity except for near the end of the night when Jack detected a large creature lurking near the main entrance to the Pillar. He threw a torch in its direction, and it retreated back into the darkness.
 
-##### AOR 542-4-86
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-31
 
 The following morning, the party entered the Pillar and quickly found where part of the floor had collapsed into the dungeon below. Descending into its depths, they began exploring the maze-like corridors. Jack was able to detect multiple life forces deeper in the dungeon and a strange presence that was reminiscent of both Athyna and the Hermit. After some dead ends and detouring corridors, they found themselves in a large room with a long deteriorating table in its center. To the north was a set of double-wide stairs leading up into a smaller chamber with a large pile of rubble at its center. The strange presence Jack detected emanated from within this pile, so they set to work uncovering whatever was buried in it.
 
@@ -54,11 +54,11 @@ Concerned with how many injuries they had sustained, the party cautiously contin
 
 With two dead and most of the remainder of the party barely clinging to life, the party considered abandoning their quest, but they chose to push on just a bit further to find the pit Athyna had seen in her vision. Fortunately, they had already explored most of the dungeon and had identified that it was symmetrical around the large central chamber, so they were quickly able to figure out where to look next. As predicted, they found a room with a large pit that burrowed down deep into the earth. They very sight of it and the scratch marks covering the floors and walls of the rooms filled the party with dread. Having found what they had been searching for, they chose to leave, and quickly.
 
-As they turned their backs on the pit, they heard shrieks echoing from the depths and the sound of claws scratching against stone; and the sounds were getting louder. Without a moment to lose, the party ignored their injuries and sprinted towards the exit. They could hear whatever was pursuing them growing closer as they climbed out onto the main floor of the Pillar and continued sprinting towards the main exit. Just as the party was sure they wound need to turn and fight, they rushed out into the dim sunlight of the Crumbling City and whatever had been chasing them halted their pursuit. It seemed the party was safe, for now, but these creatures’ aversion to light made it obvious what they were. They were called by many names, none of them good, but the most common name for them was the Reapers. They were bizarre creatures of flesh and metal that dwelt in the depths of the world where no light reached, rising to the surface during the [[Voidfall|Voidfalls]] to prey on anything and everything. As long as the suns shown, the party was safe, which meant they only had a handful of hours before darkness descended on the Labyrinth and the Reapers would be unleashed. They needed to find a place to hide in order to survive the night because a fight, even if uninjured and with reinforcements, would likely end in their demise as the Reapers were known for being incredibly dangerous as individuals and they never attacked without overwhelming numbers. The Hermit’s vision had been right: they needed to bring the Pillar down in order to seal up that pit into the depths or Sanctum, and anything else dwelling in the Labyrinth, would be devoured.
+As they turned their backs on the pit, they heard shrieks echoing [[Layers of Aroka|the Depths]]|[[Layers of Aroka|the Depths]]|[[MOTFW 13. From [[Layers of Aroka|the Depths]]|from [[Layers of Aroka|the depths]]]]]]]] and the sound of claws scratching against stone; and the sounds were getting louder. Without a moment to lose, the party ignored their injuries and sprinted towards the exit. They could hear whatever was pursuing them growing closer as they climbed out onto the main floor of the Pillar and continued sprinting towards the main exit. Just as the party was sure they wound need to turn and fight, they rushed out into the dim sunlight of the Crumbling City and whatever had been chasing them halted their pursuit. It seemed the party was safe, for now, but these creatures’ aversion to light made it obvious what they were. They were called by many names, none of them good, but the most common name for them was the Reapers. They were bizarre creatures of flesh and metal that dwelt in [[Layers of Aroka|the depths]] of the world where no light reached, rising to the surface during the [[Voidfall|Voidfalls]] to prey on anything and everything. As long as the suns shown, the party was safe, which meant they only had a handful of hours before darkness descended on the Labyrinth and the Reapers would be unleashed. They needed to find a place to hide in order to survive the night because a fight, even if uninjured and with reinforcements, would likely end in their demise as the Reapers were known for being incredibly dangerous as individuals and they never attacked without overwhelming numbers. The Hermit’s vision had been right: they needed to bring the Pillar down in order to seal up that pit into [[Layers of Aroka|the depths]] or Sanctum, and anything else dwelling in the Labyrinth, would be devoured.
 
 ---
 
-#### Next Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20The%20Reapers">MOTFW  13. The Reapers</a>
+#### Next Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20From%20the%20Depths">MOTFW  13. <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20From%20the%20Depths">From <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FLayers%20of%20Aroka">the Depths</a></a></a>
 
 
 ---

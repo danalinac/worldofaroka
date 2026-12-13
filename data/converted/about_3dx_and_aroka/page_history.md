@@ -11,6 +11,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/history/ages/age_of_reclamation/battles_of_the_crumbling_city/" class="internal-link">Battles of the Crumbling City</a> | 2026-12-13 | History, Ages, <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a> |
 | <a href="/pages/organizations/braided_tribes/" class="internal-link">Braided Tribes</a> | 2026-12-08 | Organizations |
 | <a href="/pages/organizations/eternal_library/" class="internal-link">Eternal Library</a> | 2026-12-08 | Organizations |
 | <a href="/pages/organizations/fountain_of_purity/" class="internal-link">Fountain of Purity</a> | 2026-12-08 | Organizations |
@@ -37,7 +38,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/history/ages/age_of_divinity/" class="internal-link">Age of Divinity</a> | 2026-10-31 | History, Ages |
 | <a href="/pages/history/ages/age_of_healing/" class="internal-link">Age of Healing</a> | 2026-10-31 | History, Ages |
 | <a href="/pages/history/ages/age_of_ice/" class="internal-link">Age of Ice</a> | 2026-10-31 | History, Ages |
-| <a href="/pages/history/ages/age_of_reclamation/" class="internal-link">Age of Reclamation</a> | 2026-10-31 | History, Ages |
+| <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a> | 2026-10-31 | History, Ages, <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a> |
 | <a href="/pages/history/ages/age_of_tribulation/" class="internal-link">Age of Tribulation</a> | 2026-10-31 | History, Ages |
 | <a href="/pages/history/ages/age_of_war/" class="internal-link">Age of War</a> | 2026-10-31 | History, Ages |
 | <a href="/pages/technology/blastbow/" class="internal-link">Blastbow</a> | 2026-10-19 | Technology |
@@ -86,7 +87,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness/" class="internal-link">MOTFW 20. On the Edge of Darkness</a> | 2026-09-04 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth/" class="internal-link">MOTFW 11. Return to the Labyrinth</a> | 2026-09-03 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar/" class="internal-link">MOTFW 12. Beneath the Pillar</a> | 2026-09-03 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
-| <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers/" class="internal-link">MOTFW 13. The Reapers</a> | 2026-09-03 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
+| <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths/" class="internal-link">MOTFW 13. From the Depths</a> | 2026-09-03 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley/" class="internal-link">MOTFW 14. Return to Lex-Gate Valley</a> | 2026-09-03 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns/" class="internal-link">MOTFW 15. The Lex-Gate Caverns</a> | 2026-09-03 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood/" class="internal-link">MOTFW 09. The Battle of Blood</a> | 2026-08-25 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |

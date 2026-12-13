@@ -2,7 +2,7 @@
 ### <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMantle%20of%20the%20Fallen%20World">Mantle of the Fallen World</a> Session 10
 ---
 
-#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2009.%20The%20Battle%20of%20Blood">MOTFW 09. The Battle of Blood</a>
+#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2009.%20The%20Battle%20of%20Blood">MOTFW 09. The <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2009.%20The%20Battle%20of%20Blood">Battle of Blood</a></a>
 
 
 ---
@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-71 to 79</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-16 to 24</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-03-16</span></div>
   </div>
   <div class=infobox-section>
@@ -30,17 +30,17 @@
 
 
 
-##### AOR 542-4-71 to 76
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-16 to 21
 
 Exhausted and wounded from the battle, the party returned to Sanctum to recover. For six days, aided by the skilled healers of the [[Last Hope]], they read their books and waited for their bodies and spirits to return to fighting condition. During this time, Serqet and Ton worked on developing an explosive that would Destroy the column and the abominations within and the Hermit explored its recesses, seeing if anything of value could be recovered or anything of harm could be Destroyed.
 
 The party also took this opportunity to get to know the mute Ahedyn they had rescued. She seemed unable to speak the language of anyone at Sanctum but could communicate by projecting her emotions and thoughts into the minds of others. While not perfect, it did allow her to communicate with the party, garnering trust in them to the point where she agreed to journey with them. After much deliberation, the party settled on calling her Athyna as she could not recall the name she once had. Augustus, Helianthonese, Je'Olt, and a Kit-Kin named Devyn also agreed to join them on their quest.
 
-##### AOR 542-4-77
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-22
 
 Once recovered enough to continue their journey, the party traveled to the Hermit’s home at the end of the bridge leading out of the Crumbling City. There, the Hermit fulfilled its agreement with the party to train them in a skill of their choosing in return for helping eradicate the infestation. It also told them that their best hope for reaching the Lost City of Pallium was to follow in the path of the Var’Yn as they had proven themselves to be adept navigators and mighty warriors, though it did urge them to move swiftly as any obstacle cleared by the Var’Yn would likely be replaced by a greater one, as these were the circumstances that had allowed the Sucker hive to grow as large as it had.
 
-##### AOR 542-4-78
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-23
 
 Equipped with new skills and fully recovered, the party crossed the bridge and stepped into the open air for the first time in many days. They found themselves in a valley surrounded by snowcapped mountains. The melting snow resulted in many creeks and even rivers streaking down the mountainsides, forming a reservoir in its basin. While most of the members of the party could swim, there were a couple that could not. This proved not to be an issue as the river flowing out of the reservoir had several large rocks sticking up above the rushing water. Helianth had difficulty hopping across and nearly fell in but was able to make it across with some help from Ahgythah. Athyna also did not know how to swim but leapt from rock to rock with ease.
 
@@ -50,7 +50,7 @@ Cold and dejected, the party trudged through the rain in search of a cave. Thank
 
 The night was uneventful for the most part, but Perry, who stood the last watch, spotted something lurking between the boulders below the cave. He only caught glimpses of it when the lightning flashed overhead, but it was clear something was watching them. Choosing to go on the offense, Perry lit a torch and walked to the mouth of the cave, stopping just before the wall of water pouring over its entrance. When the next flash of lightning illuminated the valley, the creature was nowhere to be seen.
 
-##### AOR 542-4-79
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-24
 
 As the first of the [[Three Suns|three suns]] rose, the party packed up their gear and made their way back to the gate. Though the rain had ceased, the ground was still muddy and slippery. Upon reaching the gate, the party was able to see that the guards consisted entirely of [[Dryn]]. They were allowed inside on the condition that they surrendered their weapons while meeting with their captain. Helianth and Augustus wished to maintain their weapons, so they remained outside the gate.
 

@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-16 to 19</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-67 to 69</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-11-23</span></div>
   </div>
   <div class=infobox-section>
@@ -30,13 +30,13 @@
 
 
 
-##### AOR 542-5-17
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-67
 
 After resting a developing a new attack strategy, the party return to the pincers' cave, sticking closer together and using ranged attacks whenever possible to keep the Sect at bay. This attempt was much more successful, quickly cutting down their opposition. They may have reduced the creatures' numbers more than intended, but they had still technically accomplished their mission.
 
 The party returned to the Echoing Isle and reported to the Secret Quill. This gained them some trust and new information. Though they were not willing to divulge all of their secrets, they Quill did share with the party that the survivors of Pallium had been gathering resources throughout the [[Shadowed Sea]]. They did not know for what purpose, but it had resulted in the fuel & food shortages experienced in the Isle of Lights. 
 
-##### AOR 542-5-18 to 19
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-68 to 69
 
 Unsure what to do with this new information, the party tended to their wounds and rested, preparing for what lay ahead.
 

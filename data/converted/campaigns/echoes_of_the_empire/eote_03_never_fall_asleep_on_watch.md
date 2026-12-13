@@ -11,7 +11,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542‑5‑80 to AOR 542-5-87</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542‑5‑80 to <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-87</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2026‑03‑01</span></div>
   </div>
   <div class=infobox-section>
@@ -32,7 +32,7 @@
 
 
 
-##### AOR 542-5-88
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-88
 
 Fully recovered and ready to take on the Shell-Snapper, the party partially descended the narrow carven staircase into the fishing hole. Jonesy pushed ahead with one of his followers to drop the meat they had taken from the Bird-Bear and dropped it on the beach. This drew the attention of the Shell-Snapper, but it remained in the water. <a href="/pages/characters/ione/" class="internal-link">Ione</a> and Jonesy used their combined powers of Inception and Illusion magic to make the meat look more appealing and to stoke it's hunger. This increased it's interest, but it was still wary. In a final effort to get it out of the water, Kabar stepped onto the beach and <a href="/pages/characters/ione/" class="internal-link">Ione</a> created an illusion that would make the Shell-Snapper see Kabar as another Shell-Snapper. With it's territory now threatened, the Shell-Snapper charged onto the beach and attacked. The combined efforts of the party, especially Jonsey's Inception magic to instill lethargy and sleepiness into the beast, allowed them to subdue it with minimal injuries. However, their struggle was far from over. 
 
@@ -42,7 +42,7 @@ After one of the Rip-Rollers was killed and the second had fled, the party set a
 
 Not wanting to repeat their past mistakes, the party moved their two unconscious companions up to a ledge halfway up the steps out of the fishing hole and tied them in place. The final watch of the night managed to not fall asleep, but with so many interruptions and half the party on the brink of death, no one gained any benefit of their rest when morning came.
 
-##### AOR 542-5-89 to 95
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-89 to 95
 
 The party moved out of the fishing hole and found a nearby cave they could hold up in. They spent the next five days resting and recovering in preparation for their trip back to Short Beginnings, hoping the bounty for clearing the fishing hole would be enough to make the venture worth it.
 

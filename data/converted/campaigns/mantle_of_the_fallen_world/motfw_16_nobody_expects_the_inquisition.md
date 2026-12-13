@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-01 to 03</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-46 to 53</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-07-13</span></div>
   </div>
   <div class=infobox-section>
@@ -30,15 +30,15 @@
 
 
 
-##### AOR 542-5-01 
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-46 
 
 After brief deliberation, the party elected to return to Lex-Gate Valley to bring back the news of the passing of the two Seekers. They encountered no more difficulties and made it back to the valley just before lightset.
 
-##### AOR 542-5-02
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-47 to 52
 
 Appreciative of the party's service to their community, the Lex-Gate Elders provided them supplies that would aid them in the next stage of their quest and informed the party that they could remain in the valley as long as they desired.
 
-##### AOR 542-5-03
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-53
 
 Around mid morning, the party was informed that there was a company of warriors that had made camp on the shore of the nearby lake. A messenger was sent to them and they requested an audience with Jack. Unsure of who these newcomers were and what they wanted with Jack, so the party made their way to the gate. Though it was difficult to tell at that distance, it seemed as if the newcomers were well armed. No banners were flown and color patterns or Other identifying elements. Cautiously, the party exited the gate and walked until they were halfway between the gate and the newcomers. 
 

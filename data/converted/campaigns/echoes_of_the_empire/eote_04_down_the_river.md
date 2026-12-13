@@ -13,7 +13,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542‑5‑95 to AOR 542-6-01</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542‑5‑95 to <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-6-01</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2026‑04‑19</span></div>
   </div>
   <div class=infobox-section>
@@ -34,21 +34,21 @@
 
 
 
-###### AOR 542-5-95 & 96
+###### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-95 & 96
 
 The party spent the next couple days traveling back to the town of Short Beginnings. The last watch on the first night fell asleep on watch, so they ended up sleeping in two hours longer than they wanted and were put behind schedule. Since they would not be able to make it to the town by nightfall, they chose to set up camp. Careful to ensure that they didnt fall asleep during the night again, they were able to keep the fire lit and avoid any unwanted visitors.
 
-###### AOR 542-5-97
+###### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-97
 
 Upon arriving at Short Beginnings, they discovered that the whole settlement was in a state of unrest. A highly-anticipated shipment of supplies had failed to arrive. Without the resources to send an expedition to investigate, many had begun to wonder if they would be able to remain there or would need to travel to a less remote settlement.
 
 However, seeing an opportunity to put their skills to use and get a payday, the party volunteered to travel down the Dynisin River and discover what had happened, ideally recovering as many supplies as they could and bring them to Short Beginnings. This was especially beneficial to the party as they could not even cash in their bounty for clearing the Fishing Pit nor could Ryna complete her project for <a href="/pages/characters/kagbar/" class="internal-link">Kagbar</a> since the resources she needed to finish it had been on the missing shipment.
 
-###### AOR 542-5-98 to 6-00
+###### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-98 to 6-00
 
 The party spent the next few days traveling down the Dynisin River, walking along its shores and looking for signs of the missing shipment. On the night of the new month, they were attacked by a group of Leaplashers that proved a formidable enemy, but ultimately fell to the party.
 
-###### AOR 542-6-01
+###### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-6-01
 
 The next day, the party found an place on the shore where it looked like a vessel had been dragged from the river. Following it, they discovered a medium riverboat hidden in the treeline. They also spotted multiple sets of footprints heading west. Whoever had hidden the boat had taken great care to try and hide their they tracks, but the party had spent enough time in the wilderness to know what to look for and followed the trail for several hours.
 

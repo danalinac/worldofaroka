@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-16</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-66</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-10-05</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-5-16
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-65
 
 After treating their wounds and resting, the party asked how they could earn the Quill's trust. They were informed that a nest of pincers deeper in the caverns was growing a bit too large. The Sects' presence helped deter unwanted creatures and peoples from wandering through the Whispering Caverns, but if their numbers began too great, they would start to attack members of the Quill. If the party could prune their numbers, the Quill would be willing to share some more information with them.
 

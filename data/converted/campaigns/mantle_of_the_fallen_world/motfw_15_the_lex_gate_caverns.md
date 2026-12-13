@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-97 to 5-00</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-42 to 45</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-06-08</span></div>
   </div>
   <div class=infobox-section>
@@ -30,15 +30,15 @@
 
 
 
-##### AOR 542-4-97 
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-42 
 
 Just prior to turning in for the night, the party was again visited by the young <a href="/pages/nature/fauna/sapients/dryn/" class="internal-link">Dryn</a> girl that had snuck into their bunkhouse previously. She was excited About their return and asked if they had made the map that she could use to lead her and the Other separatists to Sanctum and, hopefully, out of the Lost Mountains. The party informed her that they had made a map, but it was no longer accurate and that the Crumbling Labyrinth was now more dangerous than ever. They advised her to accept her life in the valley as leaving would likely result in the death of her and her friends. She did not take this well and stormed off angrily. Worried that she may try and retaliate, the party informed the guards About her in hopes that she would be kept out of trouble and not have an opportunity to get them in trouble either. The guards appreciated their report, seeming to know who the girl was and what her intentions were.
 
-##### AOR 542-4-98
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-43
 
 The following day was spent resting and relaxing. Serqet worked with Ton to repair the broken wand and Jack went to speak with the village elders About their future plans. The village honored their end of the bargain, granting the party a map of the caverns, but did not think they owed them any more equipment or support as several of the people had perished within the Labyrinth while traveling with the party and they had brought a group of outsiders to their village, creating tension and uncertainty that would likely be long-lived. However, if the party wished to be of further service, a deal could be arranged. Namely, they requested that the party venture into the caverns and return with at least one of the maps from a pair of Seekers that were supposed to return several days ago. They hoped that the two were still alive, but if not, recovering the maps would make their sacrifice worthwhile.
 
-##### AOR 542-4-99
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-44
 
 At first light, the party entered the caverns in search of the seekers. Not far inside, they encountered an elderly <a href="/pages/nature/fauna/sapients/dryn/" class="internal-link">Dryn</a> woman named Myrah. She claimed to be a retired Seeker and wanted to personally accompany the party in search of the two that had failed to return. The party agreed and they ventured further into the cold darkness. It did not take the party long to reach the end of the mapped portion of the caverns. Carefully exploring each branching passageway, they eventually found evidence of a camp, though it was several days old. Additionally, they identified a mushroom that grew from certain walls that possessed calming and numbing properties, a fact many of the party members experienced personally. They also found a portion of the ceiling that glowed with a blue energy. Once the rock was cleared away, they found cables and pipes that were of similar make to the Gate, suggesting that they were somewhere beneath it. They marked this location as one of interest for future expeditions.
 
@@ -46,7 +46,7 @@ An unsettling discovery was made while exploring passages that they believed to 
 
 Towards the end of the adventuring day, the party spotted a faint blue glow emanating from a side passage. Investigating, they found a space with clear bluish water covering the majority of the floor. Several of the party members stepped forward to investigate, but quickly found their feet stuck in deceptively sticky mud beneath the water's surface. Just as they did, a dozen small beings emerged from crevices and holes in the cavern wall and ambushed the party. They had critically underestimated the party and were quickly dealt with, but the party took note of their cleverness and decided to proceed with more caution. The beings seemed to be miniature <a href="/pages/nature/fauna/sapients/dryn/" class="internal-link">Dryn</a>, though it seemed as if they had lived underground for nearly as long as the Lex-Gate Valley <a href="/pages/nature/fauna/sapients/dryn/" class="internal-link">Dryn</a> had lived above ground. Knowing that they were not alone, the party backtracked to a dead-end tunnel that they could set up a defense in and made camp for the night, or at least what they guess was night. The night passed uneventfully except for a handful of instances where it seemed as if they were being watched from just beyond the firelight.
 
-##### AOR 542-5-00
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-45
 
 The following day the party continued their search, uncovered more signs of activity and also the den of a large unidentified creature. Eventually, they encountered a wooden barricade that they were easily able to smash through, granting them access to a very recently abandoned camp. Most of the goods had been Destroyed, but the party was able to salvage some cloth for bandages, food, and wood for torches. They also found a trail of blood leading down one of the passages. Following it, they came to a fork in the path with a blood trail going down both tunnels. Following the left one and then the right, they found the bodies of the two Seekers, though neither had any of their signature equipment or, more importantly, their maps.
 

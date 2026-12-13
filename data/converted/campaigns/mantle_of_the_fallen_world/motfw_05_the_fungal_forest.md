@@ -11,7 +11,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-53 to 60</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-98 to 4-05</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2024‑12-8</span></div>
   </div>
   <div class=infobox-section>
@@ -31,19 +31,19 @@
 
 
 
-##### AOR 542-4-53 to  56*
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-98 to  4-01
 
 The party spent these four days recovering from their injuries at the hands of Sanctum's chief healer, Ahgythah, a Sheep-Kin old enough to remember the world before the First Firefall.
 
-##### AOR 542-4-57
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-02
 
 The party set out for the Fungal Forest with Ton and twelve warriors from Sanctum. A river separated the forest from the rest of the Labyrinth with the only safe passing point being a crumbling fort built around an equally crumbling bridge. Wary of what may have taken up residence in the structure, the party snuck inside and discovered that a colony of scorpion-like Sect was sleeping within. Not wishing to fight unless they had to, the party search for another way to cross the river but were unable to find one. Reluctantly, they snuck back into the fort and launched a sneak attack, killing several before they even woke. The fight was brief, but many injuries were sustained by the party and their allies with one of the warriors from Sanctum perishing. The party decided to hold up in the fort to heal from their wounds before continuing to the Fungal Forest.
 
-##### AOR 542-4-58 & 59
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-03 & 04
 
 The next two days were spent recovering from their wounds.
 
-##### AOR 542-4-60
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-05
 
 Once recovered enough to continue, the party resumed their journey to the Fungal Forest. It took only an hour to reach the edge of the gloomy and glowing forest. Tendrils of turquoise fog flowed across the ground and strange creatures called from towering mushrooms. Once inside, they quickly located most of the ingredients Ton would need to craft the explosive, but the key ingredient, a purple crystalline fungus, still eluded them. 
 

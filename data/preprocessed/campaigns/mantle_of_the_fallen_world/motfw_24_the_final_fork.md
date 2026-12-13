@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-20</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-70</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-12-07</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-5-20
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-70
 
 The party awoke with the cavern shaking around them. It had been a long time since they had felt earthquakes and they weren't thrilled at the thought of experiencing more of them while underground. However, the cavern remained intact. Looking around, they noticed that the Guide and their boat was nowhere to be seen. The Secret Quill guards that had been watching over them reported that the Guide had left while the party slept, but assured the guards that he would return later in the morning.
 

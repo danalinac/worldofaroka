@@ -6,7 +6,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542‑5‑76 to AOR 542-5-80</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542‑5‑76 to <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-80</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2026‑01‑25</span></div>
   </div>
   <div class=infobox-section>
@@ -27,7 +27,7 @@
 
 
 
-##### AOR 542-5-76
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-76
 
 The last sun sank behind the horizon, leaving an orange glow that was all that kept the forest from plunging into complete darkness. With no time to lose, <a href="/pages/characters/kagbar/" class="internal-link">Kagbar</a> snuck through the underbrush and silently scaled the mound of earth into which the bandits had dug their hideout. A Hyena-Kin lookout scanned the dimming landscape, unaware of the Cat-Kin stalking him. Once in position, <a href="/pages/characters/kagbar/" class="internal-link">Kagbar</a> glanced to his left and spotted a patch of white fur clearly visible among the grasses even in the fading light. <a href="/pages/characters/ione/" class="internal-link">Ione</a> was in position behind the Otter-Kin lookout.
 
@@ -51,11 +51,11 @@ After traveling east by torchlight for about an hour, the party set up camp in a
 
 That night, as each stood watch while the others slept, the ghostly Echoes paced between the trees. Some walked in groups, others walked alone, and, on occasion, a couple would glide over the ground as if sitting in an invisible carriage, all taking no heed to the world around and passing through earth, stone, and trees as if they weren't there. Any that drew too near their campfire faded in its light, though the heat of the fire never seemed to reach quite as far when they approached. Each party member that stood watch took extra care to ensure the fire burned bright to keep the phantoms at bay.
 
-##### AOR 542-5-77
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-77
 
 As the first sun peeked over the horizon, the party woke and prepared for the journey back to town. The forest of the Wild West was dense with undergrowth and they had to carefully navigate abrupt drops and hidden sinkholes, but they weaved across the terrain with familiarity, successfully avoiding many unfortunate tumbles. On occasion, they would see signs of a predator in the area, but continued ahead, sticking close each other and staying alert. They spent the night beneath the canopy, noticing a significant reduction in Echo sightings throughout the night.
 
-##### AOR 542-5-78
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-78
 
 With the second sun centered in the sky on the following day, the party stepped out from beneath the canopy and finished their journey. The dilapidated sign hung beside the gate. The faded outline of the two symbols that meant, "New Beginnings" could still be seen, though the symbol for "New" had faded and run to the point where it looked more like the symbol for "Short". A single Cat-Kin guard stood just inside the gate, waving at the party as they approached. He said he was glad to see them return and asked if they had cleared out the bandits. They showed him the identifying flesh they had collected from the bandits, such as the tails of the Lizard-Kin and Otter-Kin, tongue of the Frog-Kin, horns of the Ox-Kin with their roots, and hand of the <a href="/pages/nature/fauna/sapients/scourge/" class="internal-link">Scourge</a>, and claimed they had finished off all the bandits. The guard was impressed and wished he could have gone with them, but their numbers were too few to spare a guard from their post for even a day.
 
@@ -85,7 +85,7 @@ Once both their drinks were finished, <a href="/pages/characters/kagbar/" class=
 
 Shortly afterward, the party downed the last of their drinks and retired to their room. <a href="/pages/characters/boris/" class="internal-link">Boris</a> slept sitting up with his back pressed against the door, <a href="/pages/characters/ione/" class="internal-link">Ione</a> slept on the wooden floor with her cloak as a blanket and her pack as a pillow, <a href="/pages/characters/jonesie/" class="internal-link">Jonesie</a> lay down on the corner with his head held high and the Raccoon-Folk formed divots in his wool that they snuggle into, and <a href="/pages/characters/kagbar/" class="internal-link">Kagbar</a> took the bed with his feet hanging off the edge.
 
-##### AOR 542-5-79
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-79
 
 The party was abruptly awoken by pounding on their door. Cautiously, they opened it to reveal a scowling Garrun. He jabbed his finger in <a href="/pages/characters/kagbar/" class="internal-link">Kagbar's</a> direction and opened his mouth, but froze when he spotted <a href="/pages/characters/ione/" class="internal-link">Ione</a> peeking out from behind the bed. She tried to duck out of view, but it was too late. Triumphantly, he shouted that he knew she was a part of their group and demanded she return the coin she had stolen along with a steep fine for the troubles of him and the victims. She had already spent most of the coin, so the rest of the party needed to chip in. He also asked where the Bear-Kin he had seen the night before was, to which the party only responded with confusion.
 
@@ -99,7 +99,7 @@ While <a href="/pages/characters/kagbar/" class="internal-link">Kagbar</a> did n
 
 By evening, the party had gathered the supplies they needed to venture back out into their wilderness at the expense of their coin purses. Their last Tik was spent to retain their room for the night.
 
-##### AOR 542-5-80
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-5-80
 
 With their purses empty, the party set asked the guards where the most recent word of <a href="/pages/nature/fauna/sapients/scourge/" class="internal-link">Scourge</a> activity had been reported, and followed their directions into the northwest, venturing forth in search of fame or fate once again.
 

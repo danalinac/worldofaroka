@@ -14,7 +14,7 @@ To explore Aroka is to stand at the edge of the unknown. Every expedition uncove
 
 #### About
 
-This site is the culmination of over twenty years of me making stuff and hope that others can get even half as much enjoyment engaging with my creations as I have had and continue to have creating them. What I have published thus far is just scratching the surface of what I've created and I am doing my best to split my time between fleshing out the world, continuing to develop the [[3dX Dice System]] (currently being overhauled), and enhancing the website. I am very excited to be sharing this with the world and would love to hear from you if something catches your eye (including if something doesn't appear right; I am still learning how to design these pages in a way that ensures everything displays properly for everyone, so please let me know if something doesn't look right so I can fix it!).
+This site is the culmination of over twenty years of me making stuff and hope that others can get even half as much enjoyment engaging with my creations as I have had and continue to have creating them. What I have published thus far is just scratching the surface of what I have created and I am doing my best to split my time between fleshing out the world, continuing to develop the [[3dX Dice System]] (currently being overhauled), and enhancing the website. I am very excited to be sharing this with the world and would love to hear from you if something catches your eye (including if something doesn't appear right; I am still learning how to design these pages in a way that ensures everything displays properly for everyone, so please let me know if something doesn't look right so I can fix it!).
 
 If you have any comments or questions, please do not hesitate to contact me at 3dXDice@gmail.com. Thank you, and I hope you enjoy exploring the World of Aroka!
 
@@ -26,6 +26,7 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Battles of the Crumbling City]] | 2026-12-13 | History, Ages, [[Age of Reclamation]] |
 | [[Braided Tribes]] | 2026-12-08 | Organizations |
 | [[Eternal Library]] | 2026-12-08 | Organizations |
 | [[Fountain of Purity]] | 2026-12-08 | Organizations |
@@ -38,7 +39,6 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 | [[Calendars]] | 2026-11-26 | History |
 | [[Knights of the Scroll]] | 2026-11-14 | Organizations |
 | [[Scyonic Imperium]] | 2026-11-11 | Organizations |
-| [[Voidfall]] | 2026-11-09 | Nature, Phenomena |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

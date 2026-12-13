@@ -11,7 +11,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-61 to 63</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-06 to 08</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-01-05</span></div>
   </div>
   <div class=infobox-section>
@@ -31,11 +31,11 @@
 
 
 
-##### AOR 542-4-61 & 62
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-06 & 07
 
 The party spend two days recovering from their venture to the Fungal Forest. Seeing their propensity for violence as well as their ability to take numerous wounds without faltering, Ahgythah chose to join the party, seeing it as an opportunity to further hone her healing skills as well as have a chance to escape the Labyrinth.
 
-##### AOR 542-4-63
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-08
 
 Once recovered, the party set out with Arxst, Ton, and fifteen warriors of Sanctum to the former Beetle-Kind Fortress. They met no resistance on the way and placed Ton's new explosive in the mouth of the collapsed tunnel. Standing well clear, Ton detonated the explosive, shaking the foundation of the fortress and echoing throughout the Labyrinth. When the dust settle and the ringing in their eyes faded, the party proceeded forward, ready to take on the second half of the Battle-Kind.
 
@@ -45,7 +45,7 @@ Just as the <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link
 
 ---
 
-#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic/" class="internal-link">MOTFW  07. Dark City, Dark Magic</a>
+#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic/" class="internal-link">MOTFW  07. <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2007.%20Dark%20City%2C%20Dark%20magic">Dark City, Dark Magic</a></a>
 
 
 ---

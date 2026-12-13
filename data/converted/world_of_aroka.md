@@ -14,7 +14,7 @@ To explore Aroka is to stand at the edge of the unknown. Every expedition uncove
 
 #### About
 
-This site is the culmination of over twenty years of me making stuff and hope that others can get even half as much enjoyment engaging with my creations as I have had and continue to have creating them. What I have published thus far is just scratching the surface of what I've created and I am doing my best to split my time between fleshing out the world, continuing to develop the <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> (currently being overhauled), and enhancing the website. I am very excited to be sharing this with the world and would love to hear from you if something catches your eye (including if something doesn't appear right; I am still learning how to design these pages in a way that ensures everything displays properly for everyone, so please let me know if something doesn't look right so I can fix it!).
+This site is the culmination of over twenty years of me making stuff and hope that others can get even half as much enjoyment engaging with my creations as I have had and continue to have creating them. What I have published thus far is just scratching the surface of what I have created and I am doing my best to split my time between fleshing out the world, continuing to develop the <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> (currently being overhauled), and enhancing the website. I am very excited to be sharing this with the world and would love to hear from you if something catches your eye (including if something doesn't appear right; I am still learning how to design these pages in a way that ensures everything displays properly for everyone, so please let me know if something doesn't look right so I can fix it!).
 
 If you have any comments or questions, please do not hesitate to contact me at 3dXDice@gmail.com. Thank you, and I hope you enjoy exploring the World of Aroka!
 
@@ -26,6 +26,7 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/history/ages/age_of_reclamation/battles_of_the_crumbling_city/" class="internal-link">Battles of the Crumbling City</a> | 2026-12-13 | History, Ages, <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a> |
 | <a href="/pages/organizations/braided_tribes/" class="internal-link">Braided Tribes</a> | 2026-12-08 | Organizations |
 | <a href="/pages/organizations/eternal_library/" class="internal-link">Eternal Library</a> | 2026-12-08 | Organizations |
 | <a href="/pages/organizations/fountain_of_purity/" class="internal-link">Fountain of Purity</a> | 2026-12-08 | Organizations |
@@ -38,7 +39,6 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 | <a href="/pages/history/calendars/" class="internal-link">Calendars</a> | 2026-11-26 | History |
 | <a href="/pages/organizations/knights_of_the_scroll/" class="internal-link">Knights of the Scroll</a> | 2026-11-14 | Organizations |
 | <a href="/pages/organizations/scyonic_imperium/" class="internal-link">Scyonic Imperium</a> | 2026-11-11 | Organizations |
-| <a href="/pages/nature/phenomena/voidfall/" class="internal-link">Voidfall</a> | 2026-11-09 | Nature, Phenomena |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

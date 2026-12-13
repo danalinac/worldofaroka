@@ -4,7 +4,7 @@
 
 
 
-While the sound of running water or waves lapping against rock and shore is not an uncommon one in the depths of Aroka's continents, the creaking of hulls and barking of crews is one that would lead most to believe the darkness had finally driven them mad. However, if these travelers were beneath the Lost Mountains, they had likely discovered the Shadowed Sea.
+While the sound of running water or waves lapping against rock and shore is not an uncommon one in [[Layers of Aroka|the depths]] of Aroka's continents, the creaking of hulls and barking of crews is one that would lead most to believe the darkness had finally driven them mad. However, if these travelers were beneath the Lost Mountains, they had likely discovered the Shadowed Sea.
 
 While the details of how a stable population of [[Seafarer|seafarers]] ended up so far beneath the earth vary widely, many speculate that they were once a part of the technologically advanced civilization that dominated the regions that now make up the shattered lands of northeast Sona and northwest Nova. Those that spend enough time on its shores and waters will hear strange beings and creatures lumbering along its western shores and gliding beneath its waters, with many speculating that some of that civilization's power still resides in a lost city or stronghold. The truth of this is difficult to assess as anyone seeking answers rarely finds them or ends up lost themselves.
 

@@ -11,7 +11,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-50 to 52</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-95 to 97</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2024‑10-27</span></div>
   </div>
   <div class=infobox-section>
@@ -31,7 +31,7 @@
 
 
 
-##### AOR 542-4-50
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-95
 
 After an uneasy night, the party continued on their journey through the Labyrinth towards the tower. Towards the evening, they exited the maze and found themselves in a large, circular area with the tower at its center that had been cleared of rubble. The tower rose from the barren earth like an earthen spire, rising through a hole in the cavern ceiling far above. In addition to the multi-colored lights that lined one of its middle terraces, The Light or fires and torches emanated form its many windows.
 
@@ -43,7 +43,7 @@ The strangers remained on guard but introduced themselves. The Fox-Kin was Atalo
 
 Safe and warm within the walls of Sanctum, the party decided to see what they could learn About the Labyrinth and plan their way forward. Naloi offered to escort them to the room they kept their map of the region in and explain the History of the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a>. Years ago, she found herself among the first to be trapped within the Labyrinth have traveled with a company seeking Pallium long before the new path into the Lost Mountains was discovered. The region was far more dangerous then, being overrun by Deep-Folk, Sect, and other monsters that did not welcome intruders to their territories. She was the only one of her company to survive and sought out other survivors. As they grew, they took on the name of <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a>, migrating through the Labyrinth to avoid being caught and overpowered by their numerous enemies. 
 
-They lived like this until the new path into the Lost Mountains was discovered and traffic through the region significantly increased. Initially, this was thought to be a blessing as more warriors could clear out their enemies within the Labyrinth, but all it did was bring more adversaries from the depths to counter what they perceived was an invasion. The survivors of the numerous skirmishes joined with the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> until they were too large to hide amongst the ruins and had to stand their ground. They were on the verge of eradication when a company of mighty warriors entered the Labyrinth and slew all enemies in their path. They were <a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a> and in numbers that none among the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> had ever heard of before. They called themselves the Rising Heirs and gave the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> the choice between serving them or being Destroyed. This was an easy choice.
+They lived like this until the new path into the Lost Mountains was discovered and traffic through the region significantly increased. Initially, this was thought to be a blessing as more warriors could clear out their enemies within the Labyrinth, but all it did was bring more adversaries <a href="/pages/nature/phenomena/layers_of_aroka/" class="internal-link">the Depths</a>|<a href="/pages/nature/phenomena/layers_of_aroka/" class="internal-link">the Depths</a>|the Depths|from <a href="/pages/nature/phenomena/layers_of_aroka/" class="internal-link">the depths</a>]]]]]] to counter what they perceived was an invasion. The survivors of the numerous skirmishes joined with the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> until they were too large to hide amongst the ruins and had to stand their ground. They were on the verge of eradication when a company of mighty warriors entered the Labyrinth and slew all enemies in their path. They were <a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a> and in numbers that none among the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> had ever heard of before. They called themselves the Rising Heirs and gave the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> the choice between serving them or being Destroyed. This was an easy choice.
 
 Naloi negotiated an agreement with their leader, Kal'Ah. The Rising Heirs would help the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> take the tower that the Deep-Folk used as their main base of operations and the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> would help them find a way out of the Labyrinth and deeper into the mountains. This was acceptable to the <a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a> and they took the tower with ease, wiping out the Deep-Folk within. The tower was renamed Sanctum and had served as the home of the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> ever since. With a place to call home, the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> was able to quickly find a path out of the Labyrinth and deeper into the mountains. Pleased with the results, Kal'Ah offered anyone that wished to continue with them to Pallium. Some agreed and departed with them, but most no longer wished to find Pallium and would only leave the Labyrinth if it would release them into the outside world.
 
@@ -53,7 +53,7 @@ The party asked what it would take to get the <a href="/pages/organizations/last
 
 Eager to prove their worth to their new hosts, the party retired for the night so they could set out for the Well at dawn.
 
-##### AOR 542-4-51
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-96
 
 The following morning, the party set out for the Well. In only took an hour to reach the crumbling structure. It's remains suggested that it had once been a tall structure with mechanisms to draw water out from the subterranean river beneath. Now, only two stories of the structure remained with everything else either lying on the ground surrounding it or likely sitting at the bottom of the river beneath it. Initial inspections did not reveal signs of any creatures in or near the water, so Perry dove into the well, very quickly realizing that there were larger creatures hiding just beneath the surface and hurriedly exciting the water.
 
@@ -63,7 +63,7 @@ A few hours later, the party returned to Sanctum with enough food to last them a
 
 Wanting to press on with their quest, especially with the <a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a> having such as head start towards Pallium, the party began making preparations to clear out the Beetle-Kind colony. It took some convincing, but they were able to sway enough warriors of the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> to join them to make victory a near certainty.
 
-##### AOR 542-4-52
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-97
 
 The following morning, the party set out with twelve volunteer warriors from Sanctum. AppRoaching the Beetle-Folk colony stealthily, they were able scout of the fortress they had made a home in and conjured a plan to have one group attack through the main hall while another used side passages to flank them. Initially, the plan worked perfectly with the majority of the Beetle-Kind being caught between the two halves of the attacking force. However, more Beetle-Kind emerged from the tunnel that led to the other part of the Labyrinth, suggesting that this was just half the colony. Using whatever advantages they could, including funneling their opponents through narrow arches and doorways, the party and their allies weighed their options. While not ideal, they decided that closing the passage would allow them to take care of this half of the colony and finish off the other half once they were ready to do so. 
 

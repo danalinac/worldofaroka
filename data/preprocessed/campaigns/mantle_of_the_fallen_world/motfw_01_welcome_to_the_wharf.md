@@ -11,7 +11,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-39 to 42</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-84 to 87</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2024‑09‑08</span></div>
   </div>
   <div class=infobox-section>
@@ -32,7 +32,7 @@
 
 
 
-##### AOR 542-4-40
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-85
 
 Realizing that nearly all adventuring equipment was being sold at a premium, the party decided to earn some coin to cover the cost of the equipment they would need. Thus far, they had not needed cold weather gear, but the Lost Mountains were still blanketed in snow and the earthen Shallows were not known for their warmth. Additionally, armor, bandages, firewood, rations, and torches would need to be purchased in bulk just to cover the first leg of the journey. If possible, a pack animal, ideally one not adverse to mountainous and underground terrain, would increase what they could carry.
 
@@ -40,7 +40,7 @@ To accomplish this, they ventured into the forests to hunt, hoping to sell or tr
 
 That night, they set up camp not far from the leapers' den, hoping to catch the thief return to their stash. However, it quickly became apparent that there was something else in the forest that had taken an interest in them. Just beyond the reach of the firelight, they could barely make out a ghoulish face watching them. When they went to investigate, it would withdraw, staying just on the beyond the edge of their torchlight. Uncertain of what to do, they stayed at their camp, taking turns keep an eye on it while the others slept. When morning came, it was gone.
 
-##### AOR 542-4-41
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-86
 
 The following morning, they attempted to find traces of the thing that had stalked them without success. Intrigued by this, they began their trip back to the Wharf to see what the locals knew. On their way, they happened to spot an Otter-Kin slinking through the tall grass towards the leapers' den. They lied in wait and ambushed him, finding a satchel full of trinkets similar to the ones they had recovered yesterday. It seemed they had caught their thief after all. Attempts to determine if he was working alone or in the employ of someone proved futile, so they turned him over to the guard and cleared their names, though they did not receive even the dignity of an apology for being falsely accused the previous day. With that business settled, they set out to see what they could learn About the thing in the night. Many few locals that were willing to take the time to speak with them shared as legend of a guardian of the forests and swamps they called the Warden. Encounters with it were rare and the stories Varied enough that most were suspect to feats of imagination or outright falsehood. 
 
@@ -54,7 +54,7 @@ Reaching their camp site from the night before, they settled in for the night, r
 
 Before they could glimpse any more of it, it was once again in the shadows and seemed more alert and wary than before. Perry, emboldened by having at least glimpsed the thing, approached it directly and was rewarded with a quick slash from one of its arms. The attack did not deal enough damage to threaten his life, but it was enough to allow Perry to reconsider antagonizing it further. Unsure of if they had pushed it too far and were now in danger, they remained close to their campfire, lit additional torches around their perimeter, and never took their eyes off the Warden before dawn approach and it slunk away into the darkness.
 
-##### AOR 542-4-42
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-87
 
 The following morning, they returned to the Wharf, deciding that the mysteries of the Warden were not worth delaying their search for Pallium. The gathered what supplies they could from the forest and purchased the rest from the merchants, including a pack lizard to carry their extra equipment and provisions, and spent the remainder of the day resting in preparation for the long, uncomfortable, and dangerous journey ahead.
 

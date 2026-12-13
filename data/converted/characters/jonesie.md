@@ -6,7 +6,7 @@
 <div class="infobox">
 	<div class="infobox-section">
 	    <h6>Biography</h6>
-	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value">AOR 526-4-38</span></div>
+	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 526-4-38</span></div>
 	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">Lakeshore Village</span></div>
 	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value"> Beyond the Veil</span></div>
 	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond the Veil</span></div>

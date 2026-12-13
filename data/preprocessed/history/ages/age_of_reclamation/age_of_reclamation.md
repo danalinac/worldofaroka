@@ -8,7 +8,7 @@ The end of the [[Age of Ice]] is marked by an event called the Second Firefall, 
 
 While no longer frozen, the world was no less perilous and survival was hard-earned. Shortly into the Age of Reclamation, a strange event began to occur near the beginning of winter. For a brief moment, the [[Three Suns|three suns]] flicker out in near unison, blanketing the world in cold and darkness. Initially, this was a mere peculiarity, but, year over year, the duration of the [[Voidfall]] grew longer. 
 
-These events soon revealed a much more terrifying threat beyond the darkness and lack of warmth. When they grew long enough to last longer than half a day, monsters usually confined to the depths and had been the bane of the peoples that had sought refuge beneath the earth, emerged, ravaging the surface and bringing about the end of many fledgling communities.
+These events soon revealed a much more terrifying threat beyond the darkness and lack of warmth. When they grew long enough to last longer than half a day, monsters usually confined to [[Layers of Aroka|the depths]] and had been the bane of the peoples that had sought refuge beneath the earth, emerged, ravaging the surface and bringing about the end of many fledgling communities.
 
 
 ---

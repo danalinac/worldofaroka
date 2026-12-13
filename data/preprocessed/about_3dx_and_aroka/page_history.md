@@ -11,6 +11,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Battles of the Crumbling City]] | 2026-12-13 | History, Ages, [[Age of Reclamation]] |
 | [[Braided Tribes]] | 2026-12-08 | Organizations |
 | [[Eternal Library]] | 2026-12-08 | Organizations |
 | [[Fountain of Purity]] | 2026-12-08 | Organizations |
@@ -37,7 +38,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[Age of Divinity]] | 2026-10-31 | History, Ages |
 | [[Age of Healing]] | 2026-10-31 | History, Ages |
 | [[Age of Ice]] | 2026-10-31 | History, Ages |
-| [[Age of Reclamation]] | 2026-10-31 | History, Ages |
+| [[Age of Reclamation]] | 2026-10-31 | History, Ages, [[Age of Reclamation]] |
 | [[Age of Tribulation]] | 2026-10-31 | History, Ages |
 | [[Age of War]] | 2026-10-31 | History, Ages |
 | [[Blastbow]] | 2026-10-19 | Technology |
@@ -86,7 +87,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[MOTFW 20. On the Edge of Darkness]] | 2026-09-04 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 11. Return to the Labyrinth]] | 2026-09-03 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 12. Beneath the Pillar]] | 2026-09-03 | Campaigns, [[Mantle of the Fallen World]] |
-| [[MOTFW 13. The Reapers]] | 2026-09-03 | Campaigns, [[Mantle of the Fallen World]] |
+| [[MOTFW 13. From the Depths]] | 2026-09-03 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 14. Return to Lex-Gate Valley]] | 2026-09-03 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 15. The Lex-Gate Caverns]] | 2026-09-03 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 09. The Battle of Blood]] | 2026-08-25 | Campaigns, [[Mantle of the Fallen World]] |

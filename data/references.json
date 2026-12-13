@@ -50,7 +50,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
@@ -74,7 +74,8 @@
       "history/ages/age_of_divinity",
       "history/ages/age_of_healing",
       "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
       "history/ages/age_of_tribulation",
       "history/ages/age_of_war",
       "history/calendars",
@@ -157,6 +158,7 @@
       "characters/jonesie",
       "characters/kagbar",
       "history/ages/age_of_divinity",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/eastern_echoes",
       "world_of_aroka"
     ],
@@ -178,6 +180,7 @@
       "characters/ione",
       "characters/jonesie",
       "characters/kagbar",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/eastern_echoes",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/scourge"
@@ -197,8 +200,10 @@
       "characters/ione",
       "characters/jonesie",
       "characters/kagbar",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/eastern_echoes",
       "nature/fauna/sapients/scourge",
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/the_void",
       "nature/phenomena/three_suns"
     ],
@@ -218,6 +223,7 @@
       "characters/ione",
       "characters/jonesie",
       "characters/kagbar",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/eastern_echoes"
     ],
     "in": [
@@ -236,6 +242,7 @@
       "characters/ione",
       "characters/jonesie",
       "characters/kagbar",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/eastern_echoes"
     ],
     "in": [
@@ -252,6 +259,7 @@
       "characters/jonesie",
       "characters/kagbar",
       "history/ages/age_of_divinity",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/eastern_echoes",
       "nature/fauna/sapients/scourge"
     ],
@@ -275,6 +283,7 @@
   "campaigns/light_of_truth/light_of_truth": {
     "out": [
       "3dx_dice_system/3dx_dice_system",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/islands/okanu",
       "locations/regions/sandsea",
       "organizations/braided_tribes",
@@ -303,7 +312,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
@@ -317,7 +326,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "history/ages/age_of_divinity",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea",
       "nature/fauna/creatures/ripper",
       "nature/fauna/creatures/weaver",
@@ -325,6 +334,7 @@
       "nature/fauna/sapients/scourge",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/gaunt",
+      "nature/phenomena/layers_of_aroka",
       "organizations/knights_of_the_scroll",
       "organizations/last_hope",
       "world_of_aroka"
@@ -344,7 +354,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
@@ -358,6 +368,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
       "organizations/last_hope"
     ]
   },
@@ -367,13 +378,14 @@
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/islands/okanu",
       "locations/regions/sandsea",
       "nature/phenomena/gaunt",
       "nature/phenomena/voidfall",
       "technology/seafarer",
-      "technology/skyfarer"
+      "technology/skyfarer",
+      "technology/the_decanter"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -386,6 +398,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/sandsea",
       "organizations/knights_of_the_scroll",
       "technology/the_decanter"
@@ -402,6 +415,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "technology/the_decanter"
     ],
     "in": [
@@ -417,6 +431,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
       "history/ages/age_of_ice",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/creatures/ripper",
       "organizations/last_hope"
     ],
@@ -433,8 +448,10 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
+      "nature/phenomena/layers_of_aroka",
       "organizations/last_hope"
     ],
     "in": [
@@ -449,6 +466,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "organizations/last_hope"
     ],
     "in": [
@@ -463,6 +481,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/creatures/weaver",
       "organizations/last_hope"
     ],
@@ -478,6 +497,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/creatures/weaver",
       "organizations/last_hope"
     ],
@@ -493,6 +513,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
       "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/dryn",
       "organizations/last_hope"
     ],
@@ -500,7 +521,8 @@
       "about_3dx_and_aroka/page_history",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
-      "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood"
+      "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood": {
@@ -508,13 +530,15 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
-      "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley"
+      "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley": {
@@ -522,6 +546,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/three_suns",
       "organizations/last_hope"
@@ -538,6 +563,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/dryn",
       "organizations/last_hope"
     ],
@@ -552,7 +578,9 @@
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/voidfall",
       "organizations/last_hope"
     ],
@@ -560,37 +588,43 @@
       "about_3dx_and_aroka/page_history",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers"
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city"
     ]
   },
-  "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers": {
+  "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/dryn",
+      "nature/phenomena/layers_of_aroka",
       "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley"
+      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
+      "nature/phenomena/layers_of_aroka"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
+      "nature/phenomena/layers_of_aroka",
       "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns"
     ]
   },
@@ -599,6 +633,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/scourge"
     ],
@@ -614,6 +649,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea",
       "organizations/knights_of_the_scroll",
       "organizations/last_hope",
@@ -631,6 +667,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
@@ -650,6 +687,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea"
     ],
     "in": [
@@ -664,6 +702,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea"
     ],
     "in": [
@@ -678,7 +717,9 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns",
-      "locations/seas/shadowed_sea"
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/seas/shadowed_sea",
+      "nature/phenomena/layers_of_aroka"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -693,6 +734,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
       "campaigns/mantle_of_the_fallen_world/motfw_22_outnumbered_and_out_legged",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea",
       "nature/fauna/creatures/ripper"
     ],
@@ -708,6 +750,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_23_revenge",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea"
     ],
     "in": [
@@ -722,6 +765,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_22_outnumbered_and_out_legged",
       "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea"
     ],
     "in": [
@@ -736,6 +780,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_23_revenge",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/var_yn"
     ],
@@ -750,6 +795,7 @@
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn"
@@ -764,11 +810,13 @@
     "out": [
       "3dx_dice_system/3dx_dice_system",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/ruined_lands",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/gaunt",
+      "nature/phenomena/layers_of_aroka",
       "world_of_aroka"
     ],
     "in": [
@@ -780,6 +828,7 @@
       "characters/ione",
       "characters/jonesie",
       "characters/kagbar",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/scourge"
     ],
     "in": [
@@ -799,7 +848,8 @@
     "out": [
       "characters/boris",
       "characters/jonesie",
-      "characters/kagbar"
+      "characters/kagbar",
+      "history/ages/age_of_reclamation/age_of_reclamation"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -817,7 +867,8 @@
     "out": [
       "characters/boris",
       "characters/ione",
-      "characters/kagbar"
+      "characters/kagbar",
+      "history/ages/age_of_reclamation/age_of_reclamation"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -837,6 +888,7 @@
       "characters/boris",
       "characters/ione",
       "characters/jonesie",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/eastern_echoes",
       "organizations/scyonic_imperium"
     ],
@@ -873,7 +925,7 @@
   },
   "culture/walk_of_fate": {
     "out": [
-      "history/ages/age_of_reclamation"
+      "history/ages/age_of_reclamation/age_of_reclamation"
     ],
     "in": [
       "about_3dx_and_aroka/page_history"
@@ -916,7 +968,8 @@
   "history/ages/age_of_ice": {
     "out": [
       "history/ages/age_of_divinity",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/three_suns"
     ],
     "in": [
@@ -924,7 +977,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
       "history/ages/age_of_divinity",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "history/calendars",
       "locations/regions/ruined_lands",
       "locations/seas/shadowed_sea",
@@ -936,20 +989,59 @@
       "technology/doom_knights"
     ]
   },
-  "history/ages/age_of_reclamation": {
+  "history/ages/age_of_reclamation/age_of_reclamation": {
     "out": [
       "history/ages/age_of_ice",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/three_suns",
       "nature/phenomena/voidfall"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
+      "campaigns/echoes_of_the_empire/echoes_of_the_empire",
+      "campaigns/echoes_of_the_empire/eote_01_short_beginnings",
+      "campaigns/echoes_of_the_empire/eote_02_survival_101",
+      "campaigns/echoes_of_the_empire/eote_03_never_fall_asleep_on_watch",
+      "campaigns/echoes_of_the_empire/eote_04_down_the_river",
+      "campaigns/echoes_of_the_empire/eote_05_strange_foes_and_friends",
+      "campaigns/light_of_truth/light_of_truth",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
+      "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
+      "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
+      "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
+      "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
+      "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
+      "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
+      "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
+      "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
+      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
+      "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
+      "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
+      "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
+      "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
+      "campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns",
+      "campaigns/mantle_of_the_fallen_world/motfw_22_outnumbered_and_out_legged",
+      "campaigns/mantle_of_the_fallen_world/motfw_23_revenge",
+      "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
+      "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
+      "campaigns/remnants_of_hope/remnants_of_hope",
+      "characters/boris",
+      "characters/ione",
+      "characters/jonesie",
+      "characters/kagbar",
       "culture/walk_of_fate",
       "history/ages/age_of_ice",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
       "history/calendars",
       "locations/islands/okanu",
       "locations/regions/ruined_lands",
@@ -957,7 +1049,23 @@
       "organizations/consortium",
       "organizations/knights_of_the_scroll",
       "organizations/last_hope",
-      "technology/doom_knights"
+      "technology/doom_knights",
+      "technology/the_decanter"
+    ]
+  },
+  "history/ages/age_of_reclamation/battles_of_the_crumbling_city": {
+    "out": [
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
+      "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
+      "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "nature/fauna/sapients/var_yn",
+      "nature/phenomena/layers_of_aroka",
+      "organizations/last_hope"
+    ],
+    "in": [
+      "about_3dx_and_aroka/page_history"
     ]
   },
   "history/ages/age_of_tribulation": {
@@ -984,7 +1092,8 @@
   "history/calendars": {
     "out": [
       "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/seasons",
       "nature/phenomena/the_void",
       "nature/phenomena/three_suns",
@@ -997,7 +1106,8 @@
   },
   "locations/islands/okanu": {
     "out": [
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "nature/phenomena/layers_of_aroka",
       "organizations/consortium",
       "technology/seafarer",
       "technology/waveroot"
@@ -1032,7 +1142,7 @@
   "locations/regions/ruined_lands": {
     "out": [
       "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/phenomena/gaunt"
     ],
     "in": [
@@ -1062,6 +1172,7 @@
     "out": [
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
+      "nature/phenomena/layers_of_aroka",
       "technology/seafarer"
     ],
     "in": [
@@ -1080,7 +1191,9 @@
     ]
   },
   "nature/fauna/creatures/bloodbreath": {
-    "out": [],
+    "out": [
+      "nature/phenomena/layers_of_aroka"
+    ],
     "in": [
       "about_3dx_and_aroka/page_history"
     ]
@@ -1176,13 +1289,13 @@
       "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/altyrs",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/scourge",
@@ -1216,7 +1329,7 @@
   "nature/fauna/sapients/var_yn": {
     "out": [
       "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/scourge",
       "nature/phenomena/shard"
@@ -1228,7 +1341,8 @@
       "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
       "nature/fauna/sapients/altyrs",
       "organizations/last_hope"
     ]
@@ -1269,17 +1383,40 @@
   },
   "nature/phenomena/layers_of_aroka": {
     "out": [
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "nature/phenomena/the_void",
       "nature/phenomena/three_suns",
       "nature/phenomena/voidfall"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
-      "culture/hearthwell"
+      "campaigns/echoes_of_the_empire/eote_02_survival_101",
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
+      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
+      "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
+      "campaigns/remnants_of_hope/remnants_of_hope",
+      "culture/hearthwell",
+      "history/ages/age_of_ice",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "history/calendars",
+      "locations/islands/okanu",
+      "locations/seas/shadowed_sea",
+      "nature/fauna/creatures/bloodbreath",
+      "nature/phenomena/seasons",
+      "nature/phenomena/voidfall",
+      "organizations/fountain_of_purity",
+      "organizations/last_hope",
+      "technology/oceanfarer",
+      "technology/seafarer"
     ]
   },
   "nature/phenomena/seasons": {
     "out": [
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/three_suns",
       "nature/phenomena/voidfall"
     ],
@@ -1342,7 +1479,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "culture/pyres",
       "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "history/calendars",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/seasons",
@@ -1353,6 +1490,7 @@
   "nature/phenomena/voidfall": {
     "out": [
       "history/ages/age_of_ice",
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/three_suns",
       "technology/skyfarer"
     ],
@@ -1360,7 +1498,7 @@
       "about_3dx_and_aroka/page_history",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "history/calendars",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/seasons",
@@ -1382,7 +1520,7 @@
   },
   "organizations/consortium": {
     "out": [
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/islands/okanu",
       "nature/phenomena/shard",
       "organizations/braided_tribes",
@@ -1418,6 +1556,7 @@
     "out": [
       "nature/fauna/sapients/scourge",
       "nature/flora/treehome",
+      "nature/phenomena/layers_of_aroka",
       "organizations/consortium"
     ],
     "in": [
@@ -1429,7 +1568,7 @@
   "organizations/knights_of_the_scroll": {
     "out": [
       "history/ages/age_of_divinity",
-      "history/ages/age_of_reclamation"
+      "history/ages/age_of_reclamation/age_of_reclamation"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
@@ -1443,9 +1582,10 @@
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/voidfall"
     ],
     "in": [
@@ -1461,10 +1601,11 @@
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea"
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city"
     ]
   },
   "organizations/scyonic_imperium": {
@@ -1500,7 +1641,7 @@
     "out": [
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation",
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "history/ages/age_of_war"
     ],
     "in": [
@@ -1515,6 +1656,7 @@
   },
   "technology/oceanfarer": {
     "out": [
+      "nature/phenomena/layers_of_aroka",
       "technology/seafarer"
     ],
     "in": [
@@ -1540,6 +1682,7 @@
   "technology/seafarer": {
     "out": [
       "locations/islands/okanu",
+      "nature/phenomena/layers_of_aroka",
       "nature/phenomena/shard",
       "organizations/consortium",
       "technology/waveroot",
@@ -1571,10 +1714,12 @@
   },
   "technology/the_decanter": {
     "out": [
+      "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/sandsea"
     ],
     "in": [
       "about_3dx_and_aroka/page_history",
+      "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
       "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
@@ -1612,6 +1757,8 @@
       "culture/hearthwell",
       "culture/pyres",
       "culture/walk_of_fate",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
       "history/calendars",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",

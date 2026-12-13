@@ -4,7 +4,7 @@
 
 
 
-Springing from a small cliff face in southeast Sona and cascading down a series of waterfalls, waters believed to have risen purified from the Hearth collect beneath the roots of Ohedyn's first [[Treehome]]. There they gather in a knee-deep pool known as the Fountain of Purity, a name shared by the ruling council that gathers within its waters. Those who drink from the Fountain believe that its purity passes into them, cleansing the mind and spirit of impurities and enhancing their connection to magic.
+Springing from a small cliff face in southeast Sona and cascading down a series of waterfalls, waters believed to have risen purified from [[Layers of Aroka|the Hearth]] collect beneath the roots of Ohedyn's first [[Treehome]]. There they gather in a knee-deep pool known as the Fountain of Purity, a name shared by the ruling council that gathers within its waters. Those who drink from the Fountain believe that its purity passes into them, cleansing the mind and spirit of impurities and enhancing their connection to magic.
 
 In the early days of Ohedyn, the Fountain provided water freely to its people. As the population grew and its flow diminished, access became increasingly restricted, first to magical practitioners and spiritual leaders and eventually to the elders themselves. Each elder drinks exclusively from the Fountain, either directly from its waters or from hollowed fruit used to carry it to the other [[Treehome|Treehomes]] of the region. Diluted portions are still distributed to those performing magical functions on behalf of their councils, providing at least some measure of the Fountain's believed benefits. Every citizen of Ohedyn is also permitted to drink from it during a pilgrimage that marks their passage into adulthood.
 

@@ -4,7 +4,7 @@
 
 
 
-Followers of the Walk of Fate believe that there are gods that guide the devout through the random and unpredictable elements of life. Different sects hold to a varying number of deities ranging from a single one to countless ones and even sects that hold to the same number do not always agree on their names or attributes. Fortunately, at least during the first few centuries of the <a href="/pages/history/ages/age_of_reclamation/" class="internal-link">Age of Reclamation</a>, the sects were few and far enough apart that they rarely clashed and individual practitioners did not hold the beliefs strong enough to contend with each other.
+Followers of the Walk of Fate believe that there are gods that guide the devout through the random and unpredictable elements of life. Different sects hold to a varying number of deities ranging from a single one to countless ones and even sects that hold to the same number do not always agree on their names or attributes. Fortunately, at least during the first few centuries of the <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a>, the sects were few and far enough apart that they rarely clashed and individual practitioners did not hold the beliefs strong enough to contend with each other.
 
 In addition to conflicting attributes, names, and numbers of deities, there are also conflicting beliefs on how the will of these deities should be interpreted. Some believe in more vague interpretations using paint splatter or tea leaves, some are a bit more structured with the use of bones or cards, while a growing number of followers use coins or variously-sized dice to determine the will of the gods.
 

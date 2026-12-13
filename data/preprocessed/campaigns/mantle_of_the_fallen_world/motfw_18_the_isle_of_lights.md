@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-09 to 10</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-59 to 60</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-08-03</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-5-09
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-59
 
 With the boat repaired, their rations replenished, and rested enough to continue on their journey, the party prepared to set to sea. However, they had singing echoing off of the cliffs. After several minutes, an odd figure could be seen skipping down the beach. It looked like a Horse-Kin with faded pink hair. Once she spotted the party, she shouted out in greeting asking if they had found any cool rocks or shells. She introduced herself as Chappel and explained that she had found herself in the [[Shadowed Sea]] by following a trail of flowers, then mushrooms, then rocks, and then sea shells. Now, she was in search of something to redye her hair as her normally vibrant pink was now almost all washed out and returned to her natural white. She looked like she be good to have by your side in a fight, so the party offered to share their rations and help her look for a way to dye for hair in exchange for her accompanying them. She very eagerly agreed and the party was soon underway towards the Isle of Lights.
 
@@ -38,7 +38,7 @@ As they neared the shore, a storm rolled in from the south. Their vessel was old
 
 When the storm passed, the party climbed up the hills along the shore and found themselves looking down upon a port city. The great artificial sun illuminated the streets and countless candles, lanterns, and torches could be seen lighting everywhere the sunlight could not reach. The party, still recovering from their battle with the storm, asked Tyche where they could find a place to rest. He led them to a small home that looked like it had been constructed from various slabs of metal, stone, and wood. This was just one of many in a long line that sat on the edge of the city with their backs to the lone mountain of the island. Inside, they encountered a Bird-Kin that initially tried to fight them off until he realized just how outnumbered he was and then fled. The space was small, but the party was able to squeeze themselves in and promptly went to sleep.
 
-##### AOR 542-5-10
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-60
 
 The following day, Tyche went down to the docks while the rest of the party rested to see if he could procure a ship to Pallium. This would be difficult as traveling to Pallium required cross the deep straight that divided the Sea of Light from the Sea of Darkness, navigating the treacherous waters of the Sea of Darkness, and evading the still active defenses of the Lost City. If that weren't enough of an obstacle, nearly all vessels in the Sea of Light made a living by dredging for coral and seaweed, hunting local creatures rich in either blubber or ink, or transporting goods and personnel to and from the various islands of the region. There was little money to be made risking a voyage to Pallium, so Tyche would need to either lie his way to an agreement or find a way to very quickly procure a large sum of coinage. 
 

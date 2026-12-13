@@ -7,7 +7,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542‑5‑76 to AOR 542‑6‑05</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542‑5‑76 to <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542‑6‑05</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2026‑01‑11 to 2026‑05‑03 (Ongoing)</span></div>
   </div>
   <div class=infobox-section>

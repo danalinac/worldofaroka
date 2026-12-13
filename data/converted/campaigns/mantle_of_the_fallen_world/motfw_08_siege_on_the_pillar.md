@@ -2,7 +2,7 @@
 ### <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> Session 8
 ---
 
-#### Previous Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic/" class="internal-link">MOTFW 07. Dark City, Dark Magic</a>
+#### Previous Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic/" class="internal-link">MOTFW 07. <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2007.%20Dark%20City%2C%20Dark%20magic">Dark City, Dark Magic</a></a>
 
 
 ---
@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-70</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-15</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-02-02</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-4-70
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-15
 
 When the first rays of sunlight graced the Crumbling City, the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> launched their attack on the central pillar. The Hermit used its Magic to protect the army from the air, allowing them to focus on battling only on foot. With the siege underway, the party rushed to the blocked entrance they had selected the previous day, quickly cleared away enough rubble to gain entry, and slipped inside.
 
@@ -47,7 +47,7 @@ With the Ahedyn's wounds treated as well as they could given the amount of time 
 
 ---
 
-#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood/" class="internal-link">MOTFW  09. The Battle of Blood</a>
+#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood/" class="internal-link">MOTFW  09. The <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2009.%20The%20Battle%20of%20Blood">Battle of Blood</a></a>
 
 
 ---

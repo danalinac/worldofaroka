@@ -11,7 +11,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-29</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-94</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2024‑10-13</span></div>
   </div>
   <div class=infobox-section>
@@ -32,7 +32,7 @@
 
 
 
-##### AOR 542-4-49
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-94
 
 After party was awoken in the early morning by the sounds of howls and screams. Quickly peeking out of the ruins and down onto the camp the other parties had set up and saw that it was overrun by a pack of <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a> that tore at both the living and the dead. While not familiar with this particular breed, Jack he encountered enough <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a> in the wilderness to know that these beasts were good at two things: swarming their prey and ripping it to shreds. He urged the party to pack up quickly and retreat deeper into the ruins, hoping that the creatures would be too distracted by their current prey to give chase. This prove futile, however, as the party hear the snarling and howling of the <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a> echoing through the corridors behind them.
 

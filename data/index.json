@@ -182,12 +182,12 @@
       "isFolder": false,
       "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar/"
     },
-    "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers": {
-      "title": "MOTFW 13. The Reapers",
-      "slug": "motfw_13_the_reapers",
+    "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths": {
+      "title": "MOTFW 13. From the Depths",
+      "slug": "motfw_13_from_the_depths",
       "folderPath": "campaigns/mantle_of_the_fallen_world",
       "isFolder": false,
-      "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers/"
+      "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths/"
     },
     "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley": {
       "title": "MOTFW 14. Return to Lex-Gate Valley",
@@ -350,12 +350,19 @@
       "isFolder": false,
       "url": "/pages/history/ages/age_of_ice/"
     },
-    "history/ages/age_of_reclamation": {
+    "history/ages/age_of_reclamation/age_of_reclamation": {
       "title": "Age of Reclamation",
       "slug": "age_of_reclamation",
-      "folderPath": "history/ages",
+      "folderPath": "history/ages/age_of_reclamation",
       "isFolder": false,
-      "url": "/pages/history/ages/age_of_reclamation/"
+      "url": "/pages/history/ages/age_of_reclamation/age_of_reclamation/"
+    },
+    "history/ages/age_of_reclamation/battles_of_the_crumbling_city": {
+      "title": "Battles of the Crumbling City",
+      "slug": "battles_of_the_crumbling_city",
+      "folderPath": "history/ages/age_of_reclamation",
+      "isFolder": false,
+      "url": "/pages/history/ages/age_of_reclamation/battles_of_the_crumbling_city/"
     },
     "history/ages/age_of_tribulation": {
       "title": "Age of Tribulation",
@@ -811,7 +818,7 @@
         "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
         "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
         "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-        "campaigns/mantle_of_the_fallen_world/motfw_13_the_reapers",
+        "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
         "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
         "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
         "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
@@ -868,6 +875,13 @@
         "history/ages/age_of_reclamation",
         "history/ages/age_of_tribulation",
         "history/ages/age_of_war"
+      ]
+    },
+    "history/ages/age_of_reclamation": {
+      "title": "Age of Reclamation",
+      "hubpage": "history/ages/age_of_reclamation/age_of_reclamation",
+      "children": [
+        "history/ages/age_of_reclamation/battles_of_the_crumbling_city"
       ]
     },
     "locations": {

@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-20 to 21</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-70 to 71</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2026-01-04</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-5-20
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-70
 
 As promised, the party set a trap for the Guide, hurling rocks and chunks of rubble at his boat until it sank. As an advanced robot, the Guide was not drowned, but only delayed as it began to climb up the submerged portion of the structure, albeit slowly. Not long after, the [[Var-Yn]] scout returned with a larger [[Var-Yn]] that could fly the party members to a tunnel entrance higher up the cavern wall.
 
@@ -42,7 +42,7 @@ Before long, a golden [[Var-Yn]] riding atop a significantly larger crimson [[Va
 
 Not completely sure which of the two factions to believe and which would probably cause more harm to the world when the Other was removed, the party decided that not being turned into robots was a good enough reason to side with the Varyn. They spent the night recovering form their wounds and resting, a process that was expedited by [[Var-Yn]] healers. The power cell they had collected from the robotic crab was rigged with a time explosive, setting into motion a plan to deliver it to Pallium's secret weapon and detonating it. 
 
-##### AOR 542-5-21
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-71
 
 At first light, the party mounted winged [[Var-Yn]] and were flown over the valley, circling around to the southern side of Pallium. As they flew, the volcano erupted out towards Pallium, scorching the forests as forging a path of fire and lava. The winged [[Var-Yn]] explained that this would allow their foot soldiers to absorb energy from the burning landscape and fight harder. This level of Destruction for a tactical advantage gave the party pause, but it was too late to change paths.
 

@@ -2,7 +2,7 @@
 ### <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMantle%20of%20the%20Fallen%20World">Mantle of the Fallen World</a> Session 9
 ---
 
-#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2008.%20Siege%20on%20the%20Pillar">MOTFW 08. Siege on the Pillar</a>
+#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2008.%20Siege%20on%20the%20Pillar">MOTFW 08. <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2008.%20Siege%20on%20the%20Pillar">Siege on the Pillar</a></a>
 
 
 ---
@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-70</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-15</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-02-16</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-4-70
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-15
 
 Ready for whatever lay ahead, the hermit, the [[Last Hope]], and the party ascended the stairs and began to push open the large metal doors. They were heavy and there was clearly debris stacked against it, but they slowly began to push it ajar. Once a large enough gap had been created, Ahgythah squeezed through to clear away the rubble and pull one of the doors open. She was instantly bombarded with a shower of arrows and stones, but her armor shielded her from harm long enough for her to pull open the door and let her allies in.
 

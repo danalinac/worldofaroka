@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-15</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-65</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-09-21</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-5-15
+##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-65
 
 As soon as the Edge Tower was light, the Guide directed the boat at full speed along the cliffs to the left and towards the Whispering Caverns. It did not take long for the waters withing range of the Edge Tower's light to start stirring as the aquatic creatures were drawn to it. For several minutes, all the nearby creatures only closed in on The Light, but some began to take notice of the party's boat. With nothing left to hide, the Guide told the party they should light theirs torches and wayfinders so that they could fight off the creatures pursuing them. They would not be able to outrun most of them, but they could hold off the larger ones until they made it the caverns where only the smaller ones could follow.
 

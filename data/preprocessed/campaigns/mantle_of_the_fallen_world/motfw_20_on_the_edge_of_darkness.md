@@ -10,7 +10,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-5-13 to 14</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-63 to 64</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2025-09-07</span></div>
   </div>
   <div class=infobox-section>
@@ -30,7 +30,7 @@
 
 
 
-##### AOR 542-5-13
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-63
 
 Ahygthah spent the day recovering while per party continued to toil for the Church. Healers from the Church came and provided her what services they could and informed her that her patient was still recovering, but looked like he would make a full recovery.
 
@@ -38,7 +38,7 @@ Around mid-day, the Representative of the Church approached the party and asked 
 
 The party discussed their options. With multiple bounties likely having been put out for Tyche and the large sum of money they would require to charter vessel to Pallium, it looked like the Church's offer was the best path forward. They decided to sleep on it and rediscuss in the morning.
 
-##### AOR 542-5-14
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-64
 
 In the morning, the party reconvened and decided to take the Church up on their offer. They informed the Representative, whom told them to gather their things and following him. They did so and were led to the cavern Ahgythah had been taken to a couple nights before. There, the Representative told them that they needed to venture into the Sea of Darkness to either determine why the local resources used to charge the power cells of The Light were diminishing and find a way to stop it or find another source of fuel. This mission had been of the utmost priority for the Church, but their secret special operations unit had taken a few enough casualties to limit their effectiveness, which is why the Church was now seeking to hire the party to fill that role.
 
@@ -52,7 +52,7 @@ After a half hour, they reach a gate that towered above them with torches faintl
 
 Once there were done replenishing their supplies, the party returned to the boat and the Guide steered it through the waterways of the Edge of Light and out a set of doors equally imposing to the ones they had entered in by. They were also accompanied by a vessel of Light Guard, which utilized a single light at the front of their boat to see ahead. 
 
-After a half hour, the party could hear that they were at the end of the channel and that a vast, dark ocean lay before them. The Light Guard vessel followed the short to the right and went out of sight. The Guide explained that The Light Guard had a lighthouse out here called the Edge Tower that they would light whenever someone wished to enter the Sea of Darkness. Most of the creatures of the region would be drawn to this light, allowing the vessel to cover as much distance as possible before catching their attention. The best they could hope for was that they could reach shallower waters where only the smaller creatures could follow, leaving the much larger and dangerous ones in the depths. The Guide also asked if the party wished to try and reach the shallows on the Other side of the depths that separated the Sea of Light from the Sea of Darkness or if they wanted to instead head for the Whispering Caverns. Both ways would be treacherous, but in different ways. Not sure of how well they could fend of aquatic creatures while inside a boat, the party elected to head for the Caverns as it would more significantly limit which creatures could pursue them.
+After a half hour, the party could hear that they were at the end of the channel and that a vast, dark ocean lay before them. The Light Guard vessel followed the short to the right and went out of sight. The Guide explained that The Light Guard had a lighthouse out here called the Edge Tower that they would light whenever someone wished to enter the Sea of Darkness. Most of the creatures of the region would be drawn to this light, allowing the vessel to cover as much distance as possible before catching their attention. The best they could hope for was that they could reach shallower waters where only the smaller creatures could follow, leaving the much larger and dangerous ones in [[Layers of Aroka|the depths]]. The Guide also asked if the party wished to try and reach [[Layers of Aroka|the shallows]] on the Other side of [[Layers of Aroka|the depths]] that separated the Sea of Light from the Sea of Darkness or if they wanted to instead head for the Whispering Caverns. Both ways would be treacherous, but in different ways. Not sure of how well they could fend of aquatic creatures while inside a boat, the party elected to head for the Caverns as it would more significantly limit which creatures could pursue them.
 
 ---
 

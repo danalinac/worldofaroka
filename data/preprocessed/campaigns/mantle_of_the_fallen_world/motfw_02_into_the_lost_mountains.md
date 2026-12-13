@@ -11,7 +11,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value>AOR 542-4-43 to 48</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-88 to 93</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2024‑10-06</span></div>
   </div>
   <div class=infobox-section>
@@ -32,7 +32,7 @@
 
 
 
-##### AOR 542-4-43 
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-88 
 
 Ready for whatever was ahead of them, the party set out in the company of two dozen other adventurers. While no animosity existed between the various parties, they all knew that they may come a time where they would need to prioritize their own success, so attempts were made a forging friendships or otherwise fostering familiarity. They traveled along in silence, keeping a respectable distance between each other.
 
@@ -40,13 +40,13 @@ The first day was uneventful as they followed a now well-worn path along the coa
 
 After setting up their respective camps, each party kept their own watch, not trusting the others to not try and sabotage them. During Perry's watch, he though he noticed a figure watching them from the treeline. He rose to investigate, but the figure hurried off. It seemed like they had good reason to not trust the others.
 
-##### AOR 524-4-44
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-89
 
 The following day was only slightly more eventful. Halfway through the day, they came across a cart that had been caught up in one of the snow runoffs and had broken down. The flow was not strong enough to move it further, but the few individuals that had been riding in it, along with their pack animal, weren't going anywhere without assistant. Not wanting to be delayed, the party chose to push on, though one of the other parties did stay behind to help the travelers.
 
 That night, Perry once again spotted detected something moving just out of sight, walking the perimeter of their camp. While not able to see the stalker, Perry did advance in the direction of the sounds, chasing off whatever it was.
 
-##### AOR 524-4-45
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-90
 
 The trail led away from the cliffs, beginning their ascent into the foothills of the Lost Mountains. The warm coastal winds gave way to chilled breezes and patches of snow could be seen in the shade or rocks and trees. The party had worried that their cold weather gear would just be extra weight, but it was clear these items would be crucial to their survival.
 
@@ -56,7 +56,7 @@ Unable to alter that past, they searched for a suitable shelter among the ruined
 
 During the night, they head footsteps on the floor above. They deduced that three or four armored individuals were looking through the nearby buildings. Fortunately, they did not spot the hatch to the cellar and moved on. The party was glad of their choice of resting place as whoever was stalking them had accomplices and, if the weight of their steps and rattling of their equipment was any indicator, well-armed. 
 
-##### AOR 542-4-46
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-91
 
 The following morning, they set out with the rest of the company, eyeing their travel-companions and trying to determine which ones had hunted them the previous night. No answers revealed themselves as the air grew colder and piles of snow became more common. If that wasn't bad enough, the path became steeper as the foothills transitioned to slopes and then switchbacks, accelerating the increase in elevation.
 
@@ -64,7 +64,7 @@ Tired from the long and watchful day, they set up camp for the night, but kept t
 
 Still in need of rest, the party did their best to return to sleep, making sure that whoever stood watch was exceptionally vigilant. Whether due to the adrenaline of battle or the heightened senses, they each felt the air itself vibrate with anticipation during their watch.
 
-##### AOR 542-4-47
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-92
 
 The commotion from the night before prompted the other parties to wake up early and get a head start on the day, putting distance between themselves and the others. Appreciating the distance, the party was able to be more relaxed while traveling. This proved beneficial as snow now blanketed the ground. Gusts of thin cold air blew snow into their faces as they traveled, making the day a rather unpleasant one.
 
@@ -72,7 +72,7 @@ Halfway through the day, they came across a lone tree standing atop a cliff. Ben
 
 As evening drew near, the party encountered a camp at the base of a tall cliff. Its occupants consisted primarily of traders with a handful of mercenaries to keep them safe. Their prices were high and their camp blocked a passage leading through the cliffs. The party could have refused to conduct business with them, but chose instead to trade some of their equipment in exchange for rest within their camp and passage through the cliffs. They slept in peace that night as the mercenaries kept watch over the camp. However, each of the party members felt faint rumblings in their sleep, as if the earth itself whispered of something to come.
 
-##### AOR 542-4-48
+##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-93
 
  The party set out at dawn, trudging through the now fully winter landscape. It did not take them long to reach a frozen cliff covered in carvings and scrapes from countless climbers. The dozens of former camp sites around its based suggested that the majority of those seeking Pallium had come this way. The voice of the parties that had started out with reverberated against the wall of ice as they made their way up its face. Most utilized ropes and climbing gear to aid in their ascent while a few Ancestries more adept at climbing made their way unassisted.
  
