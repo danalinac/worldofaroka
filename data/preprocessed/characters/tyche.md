@@ -29,6 +29,8 @@
 
 ### "Is it legal? Yes; I checked. Is it ethical...?"
 
+---
+
 Tyche had lived long enough that even he could no longer say exactly when his life began. What he did remember extended back to the [[Age of Divinity]], giving the Honeybadger-Kin firsthand memories of a world that had become ancient history to nearly everyone around him. He also remembered enough of the many societies that followed to learn one lesson particularly well: rules were considerably easier to exploit if one took the time to understand them first.
 
 Tyche did exactly that. A lawyer by training and opportunist by inclination, he developed a talent for finding the space between what was forbidden and what merely should have been. Laws, customs, agreements, and expectations were problems to be worked through, preferably toward a solution that benefited him. His willingness to test those boundaries earned him a reputation for being shady and untrustworthy, though remarkably difficult to accuse of actually breaking whatever rule was in question.

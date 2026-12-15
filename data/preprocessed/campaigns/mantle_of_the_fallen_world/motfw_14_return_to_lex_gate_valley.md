@@ -2,7 +2,7 @@
 ### <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMantle%20of%20the%20Fallen%20World">Mantle of the Fallen World</a> Session 14
 ---
 
-#### Previous Session: MOTFW 13. From <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FLayers%20of%20Aroka"><a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FLayers%20of%20Aroka">the Depths</a></a>
+#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20From%20the%20Depths">MOTFW 13. <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20From%20the%20Depths">From <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FLayers%20of%20Aroka">the Depths</a></a></a>
 
 
 ---
