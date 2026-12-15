@@ -1,5 +1,5 @@
 # Tyche
-### Odd and Dangerous
+### Lawful Selfish
 
 
 ---

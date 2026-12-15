@@ -632,7 +632,6 @@
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "characters/ahgythah",
       "characters/athyna",
       "characters/jack",
@@ -670,15 +669,12 @@
     "in": [
       "about_3dx_and_aroka/page_history",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "nature/phenomena/layers_of_aroka"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "characters/ahgythah",
       "characters/athyna",
