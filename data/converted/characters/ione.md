@@ -6,7 +6,7 @@
 <div class="infobox">
 	<div class="infobox-section">
 	    <h6>Biography</h6>
-	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 511-8-87</span></div>
+	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 511-4-87</span></div>
 	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">Den Dune</span></div>
 	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value"> Beyond the Veil</span></div>
 	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond the Veil</span></div>
@@ -29,15 +29,6 @@
 Ione was a sharp‑eyed Fox‑Kin whose poise and precision made her presence felt long before she spoke. Born among the Dust‑Walkers, she learned to blend with both people and sand, to loosen a coin purse or a lock with equal ease, and to never trust anyone — especially those she cared about. She mastered the first two lessons effortlessly. Her failure to grasp the third left her shattered when a job went wrong and her crew abandoned her to take the fall. She escaped capture by wit and luck alone and swore that her former allies would one day regret not stabbing her in the back before they fled.
 
 Before she could make good on that promise, she needed sharper skills and sturdier allies — people who could do the heavy lifting while she moved unseen between their shadows. In the dunes of the Dustveil, her white fur against white sand made her the perfect scout, and her unassuming charm made her the perfect thief. But in the forests of the Wild West, she had to push her limits to make others sure others saw what she wanted them to see. Lighthearted as she often seemed, there was a gleeful edge to her vengeance, a macabre delight in imagining what she might do when she finally caught up to those who wronged her. If she ever hoped to get close enough to drive a knife through their hearts, she needed to become someone who could vanish in plain sight, leaving only the faintest suggestion that she had ever been there at all.
-
----
-
-### Timeline
-| Date | Event | Region | Territory | Area |
-| :-: | :-: | :-: |  :-: | :-: |
-| AOR 511-8-87 | Birth | Eastern Echoes | Dustveil | Sandspire |
-| AOR 536-6-07 | Betrayed by Crew | - | - | - |
-| AOR 542-5-42 | Arrived at Short Beginnings | - | Wild West | Eastern Forest |
 
 
 ---

@@ -14,7 +14,7 @@
     <h6>Key Players</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value>Children of Lex, Church of the Dying Light, <a href="obsidian://open?vault=Obsidian&file=Organizations%2FKnights%20of%20the%20Scroll">Knights of the Scroll</a>, the <a href="obsidian://open?vault=Obsidian&file=Organizations%2FLast%20Hope">Last Hope</a>, the Pallian Survivors, the Secret Quill, Sucker Outcasts, Reapers, the <a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FSapients%2FVar-Yn">Var-Yn</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Arch Vela, Arxst, Atalos, Cas Twyn, the Guide, the Hermit, Naloi, the Necromancer, O'Ard, Rasat, the Slayer, Ton</span></div>
-    <div class=infobox-row><span class=label>PCs: </span><span class=value>Ahgytha, Athyna, Chapel, Jack, Perry, Serqet, Tyche</span></div>
+    <div class=infobox-row><span class=label>PCs: </span><span class=value>Ahgytha, <a href="obsidian://open?vault=Obsidian&file=Characters%2FAthyna">Athyna</a>, Chapel, <a href="obsidian://open?vault=Obsidian&file=Characters%2FJack">Jack</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FPerry">Perry</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FSerqet">Serqet</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FTyche">Tyche</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Key Locations</h6>
@@ -28,9 +28,9 @@
 
 Mantle of the Fallen World was a 25‑session campaign centered on the search for the legendary Lost City of Pallium, believed to have been the technological capital of Aroka during the [[Age of Divinity]]. Ancient accounts described Pallium as a marvel of science and innovation — a city whose final days during the War of Ashes were marked by desperate attempts to create weapons capable of preventing the world’s destruction. Though those efforts ultimately failed, many believed that remnants of these creations still lay hidden within the city’s ruins.
 
-For centuries, the Lost Mountains remained too treacherous to traverse, preventing meaningful expeditions. Only in the 542nd year of the [[Age of Reclamation]] did a new path open, triggering a surge of adventurers, scholars, and representatives from powerful organizations to the Ruined Sea region.
+For centuries, the Lost Mountains remained too treacherous to traverse, preventing meaningful expeditions. Only in the 540th year of the [[Age of Reclamation]] did a new path open, triggering a surge of adventurers, scholars, and representatives from powerful organizations to the Ruined Sea region.
 
-Among them were three unlikely companions — Jack, Serqet, and Perry — whose simple expedition into the mountains quickly escalated into a chain of crises. They were hunted through collapsing ruins, entangled in the struggles of Sanctum, drawn into the politics of a hidden [[Dryn]] valley, and cast into [[Layers of Aroka|the depths]] of the [[Shadowed Sea]] where ancient powers stirred.
+Among them were three unlikely companions — [[Jack]], [[Serqet]], and [[Perry]] — whose simple expedition into the mountains quickly escalated into a chain of crises. They were hunted through collapsing ruins, entangled in the struggles of Sanctum, drawn into the politics of a hidden [[Dryn]] valley, and cast into [[Layers of Aroka|the depths]] of the [[Shadowed Sea]] where ancient powers stirred.
 
 Their journey forced uneasy alliances, difficult sacrifices, and confrontations with forces far older than the [[Age of Reclamation]]. From the horrors buried beneath the Crumbling Labyrinth to the metallic guardians of Pallium itself, the party uncovered truths that challenged everything they believed about the past — and the future.
 

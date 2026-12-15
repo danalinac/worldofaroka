@@ -18,7 +18,7 @@
     <h6>Participants</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value>Crevasse Merchants, Refugees</span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Unidentified Assassins</span></div>
-    <div class=infobox-row><span class=label>PCs:</span><span class=value>Jack, Perry, Serqet</span></div>
+    <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="/pages/characters/jack/" class="internal-link">Jack</a>, <a href="/pages/characters/perry/" class="internal-link">Perry</a>, <a href="/pages/characters/serqet/" class="internal-link">Serqet</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Locations</h6>
@@ -38,13 +38,13 @@ Ready for whatever was ahead of them, the party set out in the company of two do
 
 The first day was uneventful as they followed a now well-worn path along the coast. The only obstacles were when runoff from the melting snow of the Lost Mountains washed out parts of the paths, requiring careful steps to avoid slipping and being swept away, likely down an embankment or over a cliff and into the sea. Fortunately, no such incidents occurred. 
 
-After setting up their respective camps, each party kept their own watch, not trusting the others to not try and sabotage them. During Perry's watch, he though he noticed a figure watching them from the treeline. He rose to investigate, but the figure hurried off. It seemed like they had good reason to not trust the others.
+After setting up their respective camps, each party kept their own watch, not trusting the others to not try and sabotage them. During <a href="/pages/characters/perry/" class="internal-link">Perry's</a> watch, he though he noticed a figure watching them from the treeline. He rose to investigate, but the figure hurried off. It seemed like they had good reason to not trust the others.
 
 ##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-89
 
 The following day was only slightly more eventful. Halfway through the day, they came across a cart that had been caught up in one of the snow runoffs and had broken down. The flow was not strong enough to move it further, but the few individuals that had been riding in it, along with their pack animal, weren't going anywhere without assistant. Not wanting to be delayed, the party chose to push on, though one of the other parties did stay behind to help the travelers.
 
-That night, Perry once again spotted detected something moving just out of sight, walking the perimeter of their camp. While not able to see the stalker, Perry did advance in the direction of the sounds, chasing off whatever it was.
+That night, <a href="/pages/characters/perry/" class="internal-link">Perry</a> once again spotted detected something moving just out of sight, walking the perimeter of their camp. While not able to see the stalker, <a href="/pages/characters/perry/" class="internal-link">Perry</a> did advance in the direction of the sounds, chasing off whatever it was.
 
 ##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-90
 
@@ -60,7 +60,7 @@ During the night, they head footsteps on the floor above. They deduced that thre
 
 The following morning, they set out with the rest of the company, eyeing their travel-companions and trying to determine which ones had hunted them the previous night. No answers revealed themselves as the air grew colder and piles of snow became more common. If that wasn't bad enough, the path became steeper as the foothills transitioned to slopes and then switchbacks, accelerating the increase in elevation.
 
-Tired from the long and watchful day, they set up camp for the night, but kept their weapons close. Their sleep was interrupted as a nearby tree suddenly toppled into their camp, it's top landing on their campfire. Three assailants emerged from the darkness and attacked them, focusing their attention of Jack. The struggle was quick as the attackers had clearly underestimated the Combat abilities of the party and all but one was slain with the survivor fleeing into the forest. Investigating the bodies revealed no identifying information, though it did seem that they were after Jack, which suggest their interests had been with <a href="/pages/technology/the_decanter/" class="internal-link">The Decanter</a>. 
+Tired from the long and watchful day, they set up camp for the night, but kept their weapons close. Their sleep was interrupted as a nearby tree suddenly toppled into their camp, it's top landing on their campfire. Three assailants emerged from the darkness and attacked them, focusing their attention of <a href="/pages/characters/jack/" class="internal-link">Jack</a>. The struggle was quick as the attackers had clearly underestimated the Combat abilities of the party and all but one was slain with the survivor fleeing into the forest. Investigating the bodies revealed no identifying information, though it did seem that they were after <a href="/pages/characters/jack/" class="internal-link">Jack</a>, which suggest their interests had been with <a href="/pages/technology/the_decanter/" class="internal-link">The Decanter</a>. 
 
 Still in need of rest, the party did their best to return to sleep, making sure that whoever stood watch was exceptionally vigilant. Whether due to the adrenaline of battle or the heightened senses, they each felt the air itself vibrate with anticipation during their watch.
 
@@ -68,7 +68,7 @@ Still in need of rest, the party did their best to return to sleep, making sure 
 
 The commotion from the night before prompted the other parties to wake up early and get a head start on the day, putting distance between themselves and the others. Appreciating the distance, the party was able to be more relaxed while traveling. This proved beneficial as snow now blanketed the ground. Gusts of thin cold air blew snow into their faces as they traveled, making the day a rather unpleasant one.
 
-Halfway through the day, they came across a lone tree standing atop a cliff. Beneath it appeared to be a grave. Believing their may be valuables buried with the body, Perry and Serqet dug up the grave while Jack seemed disinterested and somewhat bothered by their quickness to disturb the dead. As fate would have it, the body had been buried with most of its equipment, likely because whomever had laid their comrade to rest could not take on the additional weight of their equipment. The gear was still in decent condition, so the party added it to their inventory. Unbeknownst to the party, Serqet had contracted a disease from the body that would slowly begin to take its toll over the coming days.
+Halfway through the day, they came across a lone tree standing atop a cliff. Beneath it appeared to be a grave. Believing their may be valuables buried with the body, <a href="/pages/characters/perry/" class="internal-link">Perry</a> and <a href="/pages/characters/serqet/" class="internal-link">Serqet</a> dug up the grave while <a href="/pages/characters/jack/" class="internal-link">Jack</a> seemed disinterested and somewhat bothered by their quickness to disturb the dead. As fate would have it, the body had been buried with most of its equipment, likely because whomever had laid their comrade to rest could not take on the additional weight of their equipment. The gear was still in decent condition, so the party added it to their inventory. Unbeknownst to the party, <a href="/pages/characters/serqet/" class="internal-link">Serqet</a> had contracted a disease from the body that would slowly begin to take its toll over the coming days.
 
 As evening drew near, the party encountered a camp at the base of a tall cliff. Its occupants consisted primarily of traders with a handful of mercenaries to keep them safe. Their prices were high and their camp blocked a passage leading through the cliffs. The party could have refused to conduct business with them, but chose instead to trade some of their equipment in exchange for rest within their camp and passage through the cliffs. They slept in peace that night as the mercenaries kept watch over the camp. However, each of the party members felt faint rumblings in their sleep, as if the earth itself whispered of something to come.
 

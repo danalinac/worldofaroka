@@ -17,7 +17,7 @@
     <h6>Participants</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value>Crab-Kin Cultist, The Secret Quill</span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>The Guide, <a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FSapients%2FVar-Yn">Var-Yn</a> Scout</span></div>
-    <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Chapel, Jack, Perry, Tyche</span></div>
+    <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Characters%2FAhgythah">Ahgythah</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FAthyna">Athyna</a>, Chapel, <a href="obsidian://open?vault=Obsidian&file=Characters%2FJack">Jack</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FPerry">Perry</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FTyche">Tyche</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Locations</h6>
@@ -42,7 +42,7 @@ While unsure of the Pallians' plan to convert all organic life to mechanical lif
 
 Once inside the structure, the Guide left them in order to plead their case to the Other Pallians and gain their cooperation. The party discovered that the Crab-Kin were sleeping with the exception of a handful of guards, so they began to sneak around, silently eliminating as many as they could before one of the larger ones awoke and raised the alarm. In the dark light, the party had not noticed the hulking form of a robotic crab standing atop a raised platform in the middle of the structure's central room. The metallic monstrosity began to whirr to life as the party tried cutting through the now awake Crab-Kin. 
 
-The battle was tough, but the party prevailed, though not without significant injury. The giant crab war machine was especially difficult as its armor made it very difficult to damage. However, they prevailed, bringing down the giant with only a handful of very close brushes with death. Ahgythah, especially, had taken the brunt of its attacks and was barely clinging to life.
+The battle was tough, but the party prevailed, though not without significant injury. The giant crab war machine was especially difficult as its armor made it very difficult to damage. However, they prevailed, bringing down the giant with only a handful of very close brushes with death. [[Ahgythah]], especially, had taken the brunt of its attacks and was barely clinging to life.
 
 As the party extracted the power core from the robotic crab and salvaged whatever else they could from the structure, they suddenly realized they were not alone. A dark figure was perched in the rafters above, barely detectable by the magic users in the party. The figure was not aggressive and, after some coaxing, was convinced to drop down to a lower set of rafters, allowing the party to see it in the dim light. It was a [[Var-Yn]].
 

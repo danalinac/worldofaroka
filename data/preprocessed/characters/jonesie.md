@@ -30,15 +30,6 @@ Jonesie was an Alpaca‑Folk wanderer whose easy smile and soft‑spoken warmth 
 
 His earliest followers were five Raccoon‑Folk — Dono, Jynx, Lyko, Moka, and Ryph — who clung to his teachings with a devotion that seemed almost uncanny, as though something in his voice settled into their thoughts more deeply than it should have. Jonesie never discouraged the perception. He carried himself with the serene confidence of a prophet certain of his purpose, improvising doctrine with the ease of a man guided by inspiration rather than planning. Though he never admitted it aloud, he believed the Wild West could be reshaped if enough people believed in Pan‑Dah — or at least believed in him. And if a bit of coin found its way into his pockets along the journey, well, that was simply the world rewarding good intentions.
 
----
-
-### Timeline
-| Date | Event | Region | Territory | Area |
-| :-: | :-: | :-: |  :-: | :-: |
-| AOR 511-8-87 | Birth | Eastern Echoes | Dustveil | Sandspire |
-| AOR 535-5-18 | Scourge Attack | - | - | - |
-| AOR 542-5-65 | Arrived at Short Beginnings | - | - | Eastern Forest |
-
 
 ---
 

@@ -17,7 +17,7 @@
     <h6>Participants</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Cas Twyn</span></div>
-    <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Jack, Perry</span></div>
+    <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a>, <a href="/pages/characters/athyna/" class="internal-link">Athyna</a>, <a href="/pages/characters/jack/" class="internal-link">Jack</a>, <a href="/pages/characters/perry/" class="internal-link">Perry</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Locations</h6>

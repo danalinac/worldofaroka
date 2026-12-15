@@ -11,6 +11,13 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Ahgythah]] | 2026-12-15 | Characters |
+| [[Athyna]] | 2026-12-15 | Characters |
+| [[Chappel]] | 2026-12-15 | Characters |
+| [[Jack]] | 2026-12-15 | Characters |
+| [[Perry]] | 2026-12-15 | Characters |
+| [[Serqet]] | 2026-12-15 | Characters |
+| [[Tyche]] | 2026-12-15 | Characters |
 | [[Battles of the Crumbling City]] | 2026-12-13 | History, Ages, [[Age of Reclamation]] |
 | [[Braided Tribes]] | 2026-12-08 | Organizations |
 | [[Eternal Library]] | 2026-12-08 | Organizations |

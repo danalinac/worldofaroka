@@ -11,6 +11,13 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a> | 2026-12-15 | Characters |
+| <a href="/pages/characters/athyna/" class="internal-link">Athyna</a> | 2026-12-15 | Characters |
+| <a href="/pages/characters/chappel/" class="internal-link">Chappel</a> | 2026-12-15 | Characters |
+| <a href="/pages/characters/jack/" class="internal-link">Jack</a> | 2026-12-15 | Characters |
+| <a href="/pages/characters/perry/" class="internal-link">Perry</a> | 2026-12-15 | Characters |
+| <a href="/pages/characters/serqet/" class="internal-link">Serqet</a> | 2026-12-15 | Characters |
+| <a href="/pages/characters/tyche/" class="internal-link">Tyche</a> | 2026-12-15 | Characters |
 | <a href="/pages/history/ages/age_of_reclamation/battles_of_the_crumbling_city/" class="internal-link">Battles of the Crumbling City</a> | 2026-12-13 | History, Ages, <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a> |
 | <a href="/pages/organizations/braided_tribes/" class="internal-link">Braided Tribes</a> | 2026-12-08 | Organizations |
 | <a href="/pages/organizations/eternal_library/" class="internal-link">Eternal Library</a> | 2026-12-08 | Organizations |

@@ -30,15 +30,6 @@ Kagbar was a Lion‑Kin exile whose boundless enthusiasm and catastrophic curios
 
 He carried himself with the earnest conviction of a hero in a story only he could hear, striking down all he perceived to be evil, even when the situation called for subtlety, restraint, or basic common sense. He tried to serve as the party’s negotiator at times, but his attempts at diplomacy often ended with someone offended, someone threatened, or someone being asked an extremely inappropriate question. Trouble followed him like a shadow, yet nothing ever seemed to dampen his spirit. For all his chaos, Kagbar meant well — and in a land as dangerous as the <a href="/pages/locations/regions/eastern_echoes/" class="internal-link">Eastern Echoes</a>, sometimes that was enough.
 
----
-
-### Timeline
-| Date | Event | Region | Territory | Area |
-| :-: | :-: | :-: |  :-: | :-: |
-| AOR 524-0-75 | Birth | Eastern Echoes | Hallowed Coast | High Ascent  |
-| AOR 540-3-95 | Banished to the Wild West | - | Wild West | The Divide |
-| AOR 542-2-22 | Arrived at Short Beginnings | - | - | Eastern Forest |
-
 
 ---
 

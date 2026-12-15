@@ -7,7 +7,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542‑5‑76 to <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542‑6‑05</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542‑0‑76 to <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542‑1‑05</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2026‑01‑11 to 2026‑05‑03 (Ongoing)</span></div>
   </div>
   <div class=infobox-section>
@@ -43,11 +43,11 @@ At the heart of those ruins, something awakened. A mysterious sword hilt, accomp
 | <h6>title</h6> | <h6>Start</h6> | <h6>areas</h6> | <h6>factions</h6> |
 | --- | --- | --- | --- |
 | <a href="/pages/campaigns/echoes_of_the_empire/eote_postmortem/" class="internal-link">EOTE Postmortem</a> |  |  |  |
-| <a href="/pages/campaigns/echoes_of_the_empire/eote_05_strange_foes_and_friends/" class="internal-link">EOTE 05. Strange Foes and Friends</a> | AOR 542-6-01 | Bandit Fort, Echoed Ruins, Shale Hills | Bandits |
-| <a href="/pages/campaigns/echoes_of_the_empire/eote_04_down_the_river/" class="internal-link">EOTE 04. Down the River</a> | AOR 542‑5‑95 | Bandit Fort, Dynisin River | Bandits |
-| <a href="/pages/campaigns/echoes_of_the_empire/eote_03_never_fall_asleep_on_watch/" class="internal-link">EOTE 03. Never Fall Asleep on Watch</a> | AOR 542‑5‑80 | Blasting Fields, Fishing Pit |  |
-| <a href="/pages/campaigns/echoes_of_the_empire/eote_02_survival_101/" class="internal-link">EOTE 02. Survival 101</a> | AOR 542‑5‑80 | Blasting Fields, Fishing Pit |  |
-| <a href="/pages/campaigns/echoes_of_the_empire/eote_01_short_beginnings/" class="internal-link">EOTE 01. Short Beginnings</a> | AOR 542‑5‑76 | Bandit Den, Short Beginnings | Bandits |
+| <a href="/pages/campaigns/echoes_of_the_empire/eote_05_strange_foes_and_friends/" class="internal-link">EOTE 05. Strange Foes and Friends</a> | AOR 542-1-01 | Bandit Fort, Echoed Ruins, Shale Hills | Bandits |
+| <a href="/pages/campaigns/echoes_of_the_empire/eote_04_down_the_river/" class="internal-link">EOTE 04. Down the River</a> | AOR 542‑0‑95 | Bandit Fort, Dynisin River | Bandits |
+| <a href="/pages/campaigns/echoes_of_the_empire/eote_03_never_fall_asleep_on_watch/" class="internal-link">EOTE 03. Never Fall Asleep on Watch</a> | AOR 542‑0‑80 | Blasting Fields, Fishing Pit |  |
+| <a href="/pages/campaigns/echoes_of_the_empire/eote_02_survival_101/" class="internal-link">EOTE 02. Survival 101</a> | AOR 542‑0‑80 | Blasting Fields, Fishing Pit |  |
+| <a href="/pages/campaigns/echoes_of_the_empire/eote_01_short_beginnings/" class="internal-link">EOTE 01. Short Beginnings</a> | AOR 542‑0‑76 | Bandit Den, Short Beginnings | Bandits |
 <!-- END STATIC TABLE:EOTE-Sessions -->
 
 

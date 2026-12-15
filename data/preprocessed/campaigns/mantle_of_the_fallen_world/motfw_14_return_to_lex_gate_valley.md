@@ -17,7 +17,7 @@
     <h6>Participants</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value>The Children of Lex, the <a href="obsidian://open?vault=Obsidian&file=Organizations%2FLast%20Hope">Last Hope</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Cas Twyn</span></div>
-    <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Jack, Perry</span></div>
+    <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Characters%2FAhgythah">Ahgythah</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FAthyna">Athyna</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FJack">Jack</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FPerry">Perry</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Locations</h6>

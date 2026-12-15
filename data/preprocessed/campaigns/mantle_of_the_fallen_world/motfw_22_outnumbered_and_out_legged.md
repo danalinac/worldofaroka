@@ -17,7 +17,7 @@
     <h6>Participants</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value>Pincers, The Secret Quill</span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>The Guide</span></div>
-    <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Athyna, Chapel, Jack, Perry, Tyche</span></div>
+    <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Characters%2FAhgythah">Ahgythah</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FAthyna">Athyna</a>, Chapel, <a href="obsidian://open?vault=Obsidian&file=Characters%2FJack">Jack</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FPerry">Perry</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FTyche">Tyche</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Locations</h6>

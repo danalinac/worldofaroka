@@ -7,7 +7,7 @@
 <div class=infobox>
   <div class=infobox-section>
     <h6>Dates</h6>
-    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542‑5‑76 to <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542‑6‑05</span></div>
+    <div class=infobox-row><span class=label>In‑World:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542‑0‑76 to <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542‑1‑05</span></div>
     <div class=infobox-row><span class=label>Real‑World:</span><span class=value>2026‑01‑11 to 2026‑05‑03 (Ongoing)</span></div>
   </div>
   <div class=infobox-section>
@@ -43,11 +43,11 @@ At the heart of those ruins, something awakened. A mysterious sword hilt, accomp
 | <h6>title</h6> | <h6>Start</h6> | <h6>areas</h6> | <h6>factions</h6> |
 | --- | --- | --- | --- |
 | [[EOTE Postmortem]] |  |  |  |
-| [[EOTE 05. Strange Foes and Friends]] | AOR 542-6-01 | Bandit Fort, Echoed Ruins, Shale Hills | Bandits |
-| [[EOTE 04. Down the River]] | AOR 542‑5‑95 | Bandit Fort, Dynisin River | Bandits |
-| [[EOTE 03. Never Fall Asleep on Watch]] | AOR 542‑5‑80 | Blasting Fields, Fishing Pit |  |
-| [[EOTE 02. Survival 101]] | AOR 542‑5‑80 | Blasting Fields, Fishing Pit |  |
-| [[EOTE 01. Short Beginnings]] | AOR 542‑5‑76 | Bandit Den, Short Beginnings | Bandits |
+| [[EOTE 05. Strange Foes and Friends]] | AOR 542-1-01 | Bandit Fort, Echoed Ruins, Shale Hills | Bandits |
+| [[EOTE 04. Down the River]] | AOR 542‑0‑95 | Bandit Fort, Dynisin River | Bandits |
+| [[EOTE 03. Never Fall Asleep on Watch]] | AOR 542‑0‑80 | Blasting Fields, Fishing Pit |  |
+| [[EOTE 02. Survival 101]] | AOR 542‑0‑80 | Blasting Fields, Fishing Pit |  |
+| [[EOTE 01. Short Beginnings]] | AOR 542‑0‑76 | Bandit Den, Short Beginnings | Bandits |
 <!-- END STATIC TABLE:EOTE-Sessions -->
 
 

@@ -31,15 +31,6 @@ Boris was a broad‑shouldered, thick‑skulled Bore‑Kin whose brooding presen
 
 His faith, or the closest thing he had to one, was the unshakable conviction that the [[Scourge]] were a blight upon the world, a wrongness that had crawled from the Frostborn Peaks and would one day crawl no more. He dedicated his life to hunting them wherever they hid, driven by the hope that he might one day reach those distant, ice‑crowned heights and cast down the last of them, finally avenging the family he lost.
 
----
-
-### Timeline
-| Date | Event | Region | Territory | Area |
-| :-: | :-: | :-: |  :-: | :-: |
-| AOR 525-2-30 | Birth | Eastern Echoes | Wild West | Northern Forest |
-| AOR 535-5-18 | Scourge Attack | - | - | - |
-| AOR 542-5-65 | Arrived at Short Beginnings | - | - | Eastern Forest |
-
 
 ---
 

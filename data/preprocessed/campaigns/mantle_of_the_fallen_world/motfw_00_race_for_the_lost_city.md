@@ -13,7 +13,7 @@
     <h6>Participants</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FGaunt">Gaunt</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Unidentified Old World Deity</span></div>
-    <div class=infobox-row><span class=label>PCs:</span><span class=value>Jack, Perry, Serqet</span></div>
+    <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Characters%2FJack">Jack</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FPerry">Perry</a>, <a href="obsidian://open?vault=Obsidian&file=Characters%2FSerqet">Serqet</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Locations</h6>
@@ -35,11 +35,11 @@ For the majority of the [[Age of Reclamation]], there was little hope of reachin
 
 Near the end of the 540th year of the [[Age of Reclamation]] when word of a comparatively safe and reliable path into the northern portion of the Lost Mountains began to spread. With the [[Voidfall]] rapidly approaching, few dared seek out this new route until after the new year, giving many lone adventures, guilds, and larger organizations time to make plans and prepare. As soon as the first glimmer of light returned to Aroka following the [[Voidfall]], the race was on.
 
-Jack, a Hare-Kin from Ohedyn, had spent the [[Voidfall]] at Gravestone and immediately chartered a [[Skyfarer]] to explore a remote set of ruins on the eastern edge of the [[Sandsea]], so he was unaware of this news. He and his crew of independent adventurers and delvers hired Serqet, a Scorpion-Kin local and guide familiar with the ruins, to lead their expedition. What exactly transpired in the ruins is unclear, but only Jack and Serqet resurfaced and Jack was carrying a flail-like device called [[The Decanter|the Decanter]] emitting a strange blue glow. 
+[[Jack]], a Hare-Kin from Ohedyn, had spent the [[Voidfall]] at Gravestone and immediately chartered a [[Skyfarer]] to explore a remote set of ruins on the eastern edge of the [[Sandsea]], so he was unaware of this news. He and his crew of independent adventurers and delvers hired [[Serqet]], a Scorpion-Kin local and guide familiar with the ruins, to lead their expedition. What exactly transpired in the ruins is unclear, but only [[Jack]] and [[Serqet]] resurfaced and [[Jack]] was carrying a flail-like device called [[The Decanter|the Decanter]] emitting a strange blue glow. 
 
 From there, the two took the [[Skyfarer]] across the [[Sandsea]], passed through the Fool's Gate into Morydal, and took a [[Seafarer|seafarer]] across the Tryvyum Sea to Amyhra just in time to weather the next [[Voidfall]]. Here, they heard of the race for the Lost City of Pallium and, chartered a [[Seafarer]] for First Light to sail north through the Shattered Straight. [[Seafarer|Seafarers]] rarely braved the waters around the Gauntlet, so they set out to continue their journey on foot with a planned stop at Westguard. However, when they arrived, they found that the littoral stronghold had been destroyed with no apparent survivors. Additionally, [[Gaunt]] stalked the area and seemed to be attracted to the caravan. 
 
-Not wishing to linger in [[Gaunt]]-infested territory, the caravan hurried on. The following night, they were attacked by a particularly large [[Gaunt]] and were saved by a Platypus-Kin warrior named Perry, the lone survivor of Westguard. With no home to return to and the hope that Pallium may contain ancient weapons that could destroy the [[Gaunt]] once and for all, he agreed to join Jack and Serqet on their quest. 
+Not wishing to linger in [[Gaunt]]-infested territory, the caravan hurried on. The following night, they were attacked by a particularly large [[Gaunt]] and were saved by a Platypus-Kin warrior named [[Perry]], the lone survivor of Westguard. With no home to return to and the hope that Pallium may contain ancient weapons that could destroy the [[Gaunt]] once and for all, he agreed to join [[Jack]] and [[Serqet]] on their quest. 
 
 The rest of the journey to Sol and then Kendathyl Wharf at the northern end of the Lost Mountains was uneventful, arriving on the 384th day of the 542nd year of the [[Age of Reclamation]]. Here, they would make their final preparations before venturing into the treacherous Lost Mountains and brave whatever dangers it contained.
 

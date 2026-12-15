@@ -26,19 +26,19 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Ahgythah]] | 2026-12-15 | Characters |
+| [[Athyna]] | 2026-12-15 | Characters |
+| [[Chappel]] | 2026-12-15 | Characters |
+| [[Jack]] | 2026-12-15 | Characters |
+| [[Perry]] | 2026-12-15 | Characters |
+| [[Serqet]] | 2026-12-15 | Characters |
+| [[Tyche]] | 2026-12-15 | Characters |
 | [[Battles of the Crumbling City]] | 2026-12-13 | History, Ages, [[Age of Reclamation]] |
 | [[Braided Tribes]] | 2026-12-08 | Organizations |
 | [[Eternal Library]] | 2026-12-08 | Organizations |
 | [[Fountain of Purity]] | 2026-12-08 | Organizations |
 | [[Walk of Fate]] | 2026-12-07 | Culture |
 | [[Last Hope]] | 2026-12-07 | Organizations |
-| [[Hearthwell]] | 2026-11-28 | Culture |
-| [[Pyres]] | 2026-11-28 | Culture |
-| [[Seasons]] | 2026-11-27 | Nature, Phenomena |
-| [[Three Suns]] | 2026-11-27 | Nature, Phenomena |
-| [[Calendars]] | 2026-11-26 | History |
-| [[Knights of the Scroll]] | 2026-11-14 | Organizations |
-| [[Scyonic Imperium]] | 2026-11-11 | Organizations |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

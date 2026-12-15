@@ -18,7 +18,7 @@
     <h6>Participants</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value>The <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a>, <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weavers</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Arxst, Ton</span></div>
-    <div class=infobox-row><span class=label>PCs:</span><span class=value>Ahgythah, Jack, Perry</span></div>
+    <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a>, <a href="/pages/characters/jack/" class="internal-link">Jack</a>, <a href="/pages/characters/perry/" class="internal-link">Perry</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Locations</h6>
@@ -33,7 +33,7 @@
 
 ##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-06 & 07
 
-The party spend two days recovering from their venture to the Fungal Forest. Seeing their propensity for violence as well as their ability to take numerous wounds without faltering, Ahgythah chose to join the party, seeing it as an opportunity to further hone her healing skills as well as have a chance to escape the Labyrinth.
+The party spend two days recovering from their venture to the Fungal Forest. Seeing their propensity for violence as well as their ability to take numerous wounds without faltering, <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a> chose to join the party, seeing it as an opportunity to further hone her healing skills as well as have a chance to escape the Labyrinth.
 
 ##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-08
 
@@ -41,7 +41,7 @@ Once recovered, the party set out with Arxst, Ton, and fifteen warriors of Sanct
 
 However, the passage seemed to empty. There were no signs of the Beetle-Kind. Uneasy, they continued into the darkness. After coming to a three-way work in the passage, the party cautiously split to explore the first Section of each path to determine which one to take. Almost immediately, they encountered walls of thick webbing. Before they could fall back and regroup, a colony of <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a> ambushed them from the shadows. The vast majority of them are too small to do much damage or even pierce their armor, but the bigger ones pose a real threat as their fangs inject a sedating venom with each bite. Many warriors fall still from the venom as the rest retreat back to the entrance of the tunnel to use it as a bottleneck. 
 
-Just as the <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a>' numbers seemed to be thinning, a colossal <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a> emerged from tunnel, taking up the entirety of the space and delivering powerful strikes with its legs as well as it massive fangs. With their wounds accumulating rapidly, the party had to choose between cutting their losses or fighting to the end. They chose the latter and barely managed to bring down the colossal <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a>. Thanks to Ahgythah's quick actions and centuries or healing experience, she was able to revive all but three of the warriors from Sanctum, though the remainder would not even be ready for the walk back to Sanctum for quite some time. Pushing forward, they found the fort at the other end of the passage empty, so they sent for reinforcements from Sanctum to secure the passage between the two major Sections of the Labyrinth.
+Just as the <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a>' numbers seemed to be thinning, a colossal <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a> emerged from tunnel, taking up the entirety of the space and delivering powerful strikes with its legs as well as it massive fangs. With their wounds accumulating rapidly, the party had to choose between cutting their losses or fighting to the end. They chose the latter and barely managed to bring down the colossal <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a>. Thanks to <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah's</a> quick actions and centuries or healing experience, she was able to revive all but three of the warriors from Sanctum, though the remainder would not even be ready for the walk back to Sanctum for quite some time. Pushing forward, they found the fort at the other end of the passage empty, so they sent for reinforcements from Sanctum to secure the passage between the two major Sections of the Labyrinth.
 
 ---
 

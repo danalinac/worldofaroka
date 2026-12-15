@@ -280,6 +280,20 @@
       "isFolder": false,
       "url": "/pages/campaigns/remnants_of_hope/remnants_of_hope/"
     },
+    "characters/ahgythah": {
+      "title": "Ahgythah",
+      "slug": "ahgythah",
+      "folderPath": "characters",
+      "isFolder": false,
+      "url": "/pages/characters/ahgythah/"
+    },
+    "characters/athyna": {
+      "title": "Athyna",
+      "slug": "athyna",
+      "folderPath": "characters",
+      "isFolder": false,
+      "url": "/pages/characters/athyna/"
+    },
     "characters/boris": {
       "title": "Boris",
       "slug": "boris",
@@ -287,12 +301,26 @@
       "isFolder": false,
       "url": "/pages/characters/boris/"
     },
+    "characters/chappel": {
+      "title": "Chappel",
+      "slug": "chappel",
+      "folderPath": "characters",
+      "isFolder": false,
+      "url": "/pages/characters/chappel/"
+    },
     "characters/ione": {
       "title": "Ione",
       "slug": "ione",
       "folderPath": "characters",
       "isFolder": false,
       "url": "/pages/characters/ione/"
+    },
+    "characters/jack": {
+      "title": "Jack",
+      "slug": "jack",
+      "folderPath": "characters",
+      "isFolder": false,
+      "url": "/pages/characters/jack/"
     },
     "characters/jonesie": {
       "title": "Jonesie",
@@ -307,6 +335,27 @@
       "folderPath": "characters",
       "isFolder": false,
       "url": "/pages/characters/kagbar/"
+    },
+    "characters/perry": {
+      "title": "Perry",
+      "slug": "perry",
+      "folderPath": "characters",
+      "isFolder": false,
+      "url": "/pages/characters/perry/"
+    },
+    "characters/serqet": {
+      "title": "Serqet",
+      "slug": "serqet",
+      "folderPath": "characters",
+      "isFolder": false,
+      "url": "/pages/characters/serqet/"
+    },
+    "characters/tyche": {
+      "title": "Tyche",
+      "slug": "tyche",
+      "folderPath": "characters",
+      "isFolder": false,
+      "url": "/pages/characters/tyche/"
     },
     "culture/hearthwell": {
       "title": "Hearthwell",
@@ -842,10 +891,17 @@
       "title": "Characters",
       "hubpage": null,
       "children": [
+        "characters/ahgythah",
+        "characters/athyna",
         "characters/boris",
+        "characters/chappel",
         "characters/ione",
+        "characters/jack",
         "characters/jonesie",
-        "characters/kagbar"
+        "characters/kagbar",
+        "characters/perry",
+        "characters/serqet",
+        "characters/tyche"
       ]
     },
     "culture": {
