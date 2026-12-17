@@ -9,8 +9,8 @@
 	    <h6>Biography</h6>
 	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"> Sometime during the <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Divinity">Age of Divinity</a></span></div>
 	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">Doesn't remember. </span></div>
-	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value"> Beyond the Veil</span></div>
-	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond the Veil</span></div>
+	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value"> Beyond <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FThe%20Beyond">the Veil</a></span></div>
+	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FThe%20Beyond">the Veil</a></span></div>
 	  </div>
 	  <div class="infobox-section">
 	    <h6>Demographics</h6>
@@ -35,9 +35,9 @@ Tyche had lived long enough that even he could no longer say exactly when his li
 
 Tyche did exactly that. A lawyer by training and opportunist by inclination, he developed a talent for finding the space between what was forbidden and what merely should have been. Laws, customs, agreements, and expectations were problems to be worked through, preferably toward a solution that benefited him. His willingness to test those boundaries earned him a reputation for being shady and untrustworthy, though remarkably difficult to accuse of actually breaking whatever rule was in question.
 
-Such talents proved useful across the centuries that followed the First Firefall. Tyche survived the [[Age of Ice]] and lived long enough to see the [[Age of Reclamation]], moving through a world whose borders, governments, and expectations repeatedly changed around him. Eventually his travels brought him to the [[Shadowed Sea]], where he made a life among the people of the Sea of Light. How much of his survival could be credited to good judgment, stubbornness, opportunism, or simple refusal to die was difficult to say, though Tyche would presumably have argued for whichever explanation was most advantageous at the time.
+Such talents proved useful across the centuries that followed the First [[Firefall]]. Tyche survived the [[Age of Ice]] and lived long enough to see the [[Age of Reclamation]], moving through a world whose borders, governments, and expectations repeatedly changed around him. Eventually his travels brought him to the [[Shadowed Sea]], where he made a life among the people of the Sea of Light. How much of his survival could be credited to good judgment, stubbornness, opportunism, or simple refusal to die was difficult to say, though Tyche would presumably have argued for whichever explanation was most advantageous at the time.
 
-His long life took another turn when a group of travelers found him alone beside a fire on the shores of the [[Shadowed Sea]]. They were searching for Pallium, and Tyche possessed something considerably more useful than another sword: he remembered the city from before the First Firefall and knew how to reach it. An arrangement was quickly reached. They would provide the muscle he needed to recover a stranded vessel, and he would guide them toward the city they had spent so long searching for.
+His long life took another turn when a group of travelers found him alone beside a fire on the shores of the [[Shadowed Sea]]. They were searching for Pallium, and Tyche possessed something considerably more useful than another sword: he remembered the city from before the First [[Firefall]] and knew how to reach it. An arrangement was quickly reached. They would provide the muscle he needed to recover a stranded vessel, and he would guide them toward the city they had spent so long searching for.
 
 Among his new companions was [[Ahgythah]], a Sheep-Kin healer old enough to remember some of the same vanished world. Whatever understanding came from that shared history developed quickly into something more, and Tyche remained with her as the group continued toward Pallium. The opportunist who had initially joined because cooperation served everyone's immediate interests had, somewhere along the way, acquired people he had considerably more difficulty treating as temporary associates.
 

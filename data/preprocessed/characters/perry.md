@@ -9,8 +9,8 @@
 	    <h6>Biography</h6>
 	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"> <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 487-4-24</span></div>
 	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">Westguard</span></div>
-	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value"> Beyond the Veil</span></div>
-	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond the Veil</span></div>
+	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value"> Beyond <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FThe%20Beyond">the Veil</a></span></div>
+	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FThe%20Beyond">the Veil</a></span></div>
 	  </div>
 	  <div class="infobox-section">
 	    <h6>Demographics</h6>
@@ -35,7 +35,7 @@ Perry was a Platypus-Kin combat engineer from Westguard, where generations had l
 
 That life ended when the [[Gaunt]] overwhelmed Westguard. Perry was knocked unconscious during the attack and awoke as its apparent lone survivor. With little left to return to, Perry pursued the creatures that had escaped into eastern Sona, eventually encountering [[Jack]] and [[Serqet]] as they traveled toward the Lost Mountains. Their search for Pallium promised access to weapons unlike anything available in the modern world, offering Perry the possibility of not merely avenging Westguard, but ensuring that the [[Gaunt]] could never repeat its destruction elsewhere. Perry joined them.
 
-The journey offered plenty of opportunities to put Perry's training to use, but the people gathered along the way gradually gave the search for Pallium another purpose. [[Ahgythah]], [[Athyna]], [[Jack]], [[Serqet]], and later [[Tyche]] became more than companions of convenience, while the survivors encountered beneath the Lost Mountains provided new communities worth protecting. Perry formed a particular bond with [[Athyna]], patiently working to understand her earliest attempts at the Common Tongue when she could otherwise communicate only through emotions and fragmented visions. For someone who often struggled with communication, helping someone else find her voice came surprisingly naturally.
+The journey offered plenty of opportunities to put Perry's training to use, but the people gathered along the way gradually gave the search for Pallium another purpose. [[Ahgythah]], [[Athyna]], [[Jack]], [[Serqet]], and later [[Tyche]] became more than companions of convenience, while the survivors encountered beneath the Lost Mountains provided new communities worth protecting. Perry formed a particular bond with [[Athyna]], patiently working to understand her earliest attempts at [[The Common Tongue|the Common Tongue]] when she could otherwise communicate only through emotions and fragmented visions. For someone who often struggled with communication, helping someone else find her voice came surprisingly naturally.
 
 The same loyalty sometimes made Perry's judgments considerably less restrained. Perry remained beside [[Jack]] even as his relationship with [[The Decanter|the Decanter]] drew increasingly dangerous attention, fighting those who attempted to take it from him. Yet there were limits to what friendship could excuse. As [[Jack]] became more willing to use [[The Decanter|the Decanter's]] power against others, disagreements between the two became increasingly physical, forcing Perry to confront the possibility that protecting a friend and protecting others from that friend might no longer be the same thing.
 

@@ -33,7 +33,7 @@
 
 ##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-98 to  4-01
 
-The party spent these four days recovering from their injuries at the hands of Sanctum's chief healer, [[Ahgythah]], a Sheep-Kin old enough to remember the world before the First Firefall.
+The party spent these four days recovering from their injuries at the hands of Sanctum's chief healer, [[Ahgythah]], a Sheep-Kin old enough to remember the world before the First [[Firefall]].
 
 ##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-02
 

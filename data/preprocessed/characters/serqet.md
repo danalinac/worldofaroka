@@ -10,7 +10,7 @@
 	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"> <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 510-1-12</span></div>
 	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">The <a href="obsidian://open?vault=Obsidian&file=Locations%2FRegions%2FSandsea">Sandsea</a></span></div>
 	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value"> < Beyond the Veil</span></div>
-	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond the Veil</span></div>
+	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FThe%20Beyond">the Veil</a></span></div>
 	  </div>
 	  <div class="infobox-section">
 	    <h6>Demographics</h6>

@@ -14,12 +14,12 @@
       "isFolder": false,
       "url": "/pages/about_3dx_and_aroka/about_3dx_and_aroka/"
     },
-    "about_3dx_and_aroka/page_history": {
-      "title": "Page History",
-      "slug": "page_history",
+    "about_3dx_and_aroka/site_index": {
+      "title": "Site Index",
+      "slug": "site_index",
       "folderPath": "about_3dx_and_aroka",
       "isFolder": false,
-      "url": "/pages/about_3dx_and_aroka/page_history/"
+      "url": "/pages/about_3dx_and_aroka/site_index/"
     },
     "about_3dx_and_aroka/support_the_project": {
       "title": "Support the Project",
@@ -371,6 +371,13 @@
       "isFolder": false,
       "url": "/pages/culture/pyres/"
     },
+    "culture/the_common_tongue": {
+      "title": "The Common Tongue",
+      "slug": "the_common_tongue",
+      "folderPath": "culture",
+      "isFolder": false,
+      "url": "/pages/culture/the_common_tongue/"
+    },
     "culture/walk_of_fate": {
       "title": "Walk of Fate",
       "slug": "walk_of_fate",
@@ -581,6 +588,13 @@
       "isFolder": false,
       "url": "/pages/nature/flora/treehome/"
     },
+    "nature/phenomena/firefall": {
+      "title": "Firefall",
+      "slug": "firefall",
+      "folderPath": "nature/phenomena",
+      "isFolder": false,
+      "url": "/pages/nature/phenomena/firefall/"
+    },
     "nature/phenomena/gaunt": {
       "title": "Gaunt",
       "slug": "gaunt",
@@ -623,6 +637,13 @@
       "isFolder": false,
       "url": "/pages/nature/phenomena/soulrot/"
     },
+    "nature/phenomena/the_beyond": {
+      "title": "The Beyond",
+      "slug": "the_beyond",
+      "folderPath": "nature/phenomena",
+      "isFolder": false,
+      "url": "/pages/nature/phenomena/the_beyond/"
+    },
     "nature/phenomena/the_void": {
       "title": "The Void",
       "slug": "the_void",
@@ -636,6 +657,13 @@
       "folderPath": "nature/phenomena",
       "isFolder": false,
       "url": "/pages/nature/phenomena/three_suns/"
+    },
+    "nature/phenomena/unknown_ones": {
+      "title": "Unknown Ones",
+      "slug": "unknown_ones",
+      "folderPath": "nature/phenomena",
+      "isFolder": false,
+      "url": "/pages/nature/phenomena/unknown_ones/"
     },
     "nature/phenomena/voidfall": {
       "title": "Voidfall",
@@ -819,7 +847,7 @@
       "title": "About 3dX and Aroka",
       "hubpage": "about_3dx_and_aroka/about_3dx_and_aroka",
       "children": [
-        "about_3dx_and_aroka/page_history",
+        "about_3dx_and_aroka/site_index",
         "about_3dx_and_aroka/support_the_project"
       ]
     },
@@ -910,6 +938,7 @@
       "children": [
         "culture/hearthwell",
         "culture/pyres",
+        "culture/the_common_tongue",
         "culture/walk_of_fate"
       ]
     },
@@ -1027,14 +1056,17 @@
       "title": "Phenomena",
       "hubpage": null,
       "children": [
+        "nature/phenomena/firefall",
         "nature/phenomena/gaunt",
         "nature/phenomena/layers_of_aroka",
         "nature/phenomena/seasons",
         "nature/phenomena/shadows_of_the_ancients",
         "nature/phenomena/shard",
         "nature/phenomena/soulrot",
+        "nature/phenomena/the_beyond",
         "nature/phenomena/the_void",
         "nature/phenomena/three_suns",
+        "nature/phenomena/unknown_ones",
         "nature/phenomena/voidfall"
       ]
     },

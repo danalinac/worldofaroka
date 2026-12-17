@@ -10,8 +10,8 @@
 	    <h6>Biography</h6>
 	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"> Unknown</span></div>
 	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">Unknown</span></div>
-	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value">Beyond the Veil</span></div>
-	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond the Veil</span></div>
+	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value">Beyond <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FThe%20Beyond">the Veil</a></span></div>
+	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FThe%20Beyond">the Veil</a></span></div>
 	  </div>
 	  <div class="infobox-section">
 	    <h6>Demographics</h6>
@@ -30,13 +30,13 @@
 
 
 #### "Fuck!"
-###### - Her first word in the Common Tongue
+###### - Her first word in <a href="obsidian://open?vault=Obsidian&file=Culture%2FThe%20Common%20Tongue">the Common Tongue</a>
 
 ---
 
 Athyna remembers little of the life she lived before her captivity. Fragmented memories have led her to believe that she was born sometime during the [[Age of Divinity]] and spent much of her life imprisoned while others experimented upon her magical abilities. Whether this lasted decades, centuries, or even millennia remains impossible for her to determine, leaving much of her own past as mysterious to Athyna as it is to those around her.
 
-When she was discovered imprisoned within the Pillar, Athyna communicated largely through flashes of emotion and half-formed visions. The world beyond her captivity was unfamiliar, as were the people who had freed her, and she recognized none of the languages they spoke. [[Ahgythah|Ahgythah's]] persistent care gave her someone she could begin to trust, while [[Perry]] patiently worked to understand her earliest attempts at the Common Tongue. Her first successful word was considerably less dignified than either might have anticipated.
+When she was discovered imprisoned within the Pillar, Athyna communicated largely through flashes of emotion and half-formed visions. The world beyond her captivity was unfamiliar, as were the people who had freed her, and she recognized none of the languages they spoke. [[Ahgythah|Ahgythah's]] persistent care gave her someone she could begin to trust, while [[Perry]] patiently worked to understand her earliest attempts at [[The Common Tongue|the Common Tongue]]. Her first successful word was considerably less dignified than either might have anticipated.
 
 As Athyna learned to communicate, she gradually became less dependent upon those who had rescued her. Her magical abilities resurfaced less predictably. She sensed dangers others missed, glimpsed things hidden from ordinary sight, and wielded magic that appeared almost instinctive despite her inability to explain what she was doing or how she had learned it. Confinement, crowds, and unfamiliar surroundings continued to trouble her, while threats against the few people she trusted increasingly drew out the vengeful side behind her otherwise quiet demeanor.
 

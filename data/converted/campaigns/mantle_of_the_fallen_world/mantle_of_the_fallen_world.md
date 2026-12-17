@@ -12,7 +12,7 @@
   </div>
   <div class=infobox-section>
     <h6>Key Players</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>Children of Lex, Church of the Dying Light, <a href="/pages/organizations/knights_of_the_scroll/" class="internal-link">Knights of the Scroll</a>, the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a>, the Pallian Survivors, the Secret Quill, Sucker Outcasts, Reapers, the <a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a></span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>Children of Lex, Church of the Dying Light, <a href="/pages/organizations/knights_of_the_scroll/" class="internal-link">Knights of the Scroll</a>, the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a>, the Pallian Survivors, the Secret Quill, Sucker Outcasts, <a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Reapers</a>, the <a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Arch Vela, Arxst, Atalos, Cas Twyn, the Guide, the Hermit, Naloi, the Necromancer, O'Ard, Rasat, the Slayer, Ton</span></div>
     <div class=infobox-row><span class=label>PCs: </span><span class=value>Ahgytha, <a href="/pages/characters/athyna/" class="internal-link">Athyna</a>, Chapel, <a href="/pages/characters/jack/" class="internal-link">Jack</a>, <a href="/pages/characters/perry/" class="internal-link">Perry</a>, <a href="/pages/characters/serqet/" class="internal-link">Serqet</a>, <a href="/pages/characters/tyche/" class="internal-link">Tyche</a></span></div>
   </div>

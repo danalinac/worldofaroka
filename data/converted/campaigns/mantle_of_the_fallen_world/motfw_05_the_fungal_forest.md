@@ -33,7 +33,7 @@
 
 ##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-98 to  4-01
 
-The party spent these four days recovering from their injuries at the hands of Sanctum's chief healer, <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a>, a Sheep-Kin old enough to remember the world before the First Firefall.
+The party spent these four days recovering from their injuries at the hands of Sanctum's chief healer, <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a>, a Sheep-Kin old enough to remember the world before the First <a href="/pages/nature/phenomena/firefall/" class="internal-link">Firefall</a>.
 
 ##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-02
 
