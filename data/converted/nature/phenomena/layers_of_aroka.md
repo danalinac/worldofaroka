@@ -1,4 +1,4 @@
-# Layers of Aroka
+# The Layers of Aroka
 
 ---
 
@@ -8,7 +8,7 @@ While cultures throughout the ages have classified various aspects of the world 
 
 ### <a href="/pages/nature/phenomena/the_void/" class="internal-link">The Void</a>
 
-<a href="/pages/nature/phenomena/the_void/" class="internal-link">The Void</a> is typically defined as higher than any flying creature can reach. It is where the <a href="/pages/nature/phenomena/three_suns/" class="internal-link">Three suns</a> and <a href="/pages/nature/phenomena/the_void/" class="internal-link">Mera</a> dwell. Of note, there are no stars in the night sky of Aroka. The only lights are the <a href="/pages/nature/phenomena/three_suns/" class="internal-link">three suns</a> and Aroka's moon prior to the First <a href="/pages/nature/phenomena/firefall/" class="internal-link">Firefall</a>. This is the realm of the unknown forces of existence and the mysteries of the cosmos. In most beliefs, <a href="/pages/nature/phenomena/the_void/" class="internal-link">the Void</a> is where the dark and evil creatures descend from to plague Aroka and where the souls of those that live lives of evil and harm go after death.
+<a href="/pages/nature/phenomena/the_void/" class="internal-link">The Void</a> is typically defined as higher than any flying creature can reach. It is where the <a href="/pages/nature/phenomena/three_suns/" class="internal-link">Three suns</a> and <a href="/pages/nature/phenomena/the_void/" class="internal-link">Mera</a> dwell. Of note, there are no stars in the night sky of Aroka. The only lights are the <a href="/pages/nature/phenomena/three_suns/" class="internal-link">three suns</a> and Aroka's moon prior to the First <a href="/pages/nature/phenomena/firefalls/" class="internal-link">Firefalls</a>. This is the realm of the unknown forces of existence and the mysteries of the cosmos. In most beliefs, <a href="/pages/nature/phenomena/the_void/" class="internal-link">the Void</a> is where the dark and evil creatures descend from to plague Aroka and where the souls of those that live lives of evil and harm go after death.
 
 ### The Peaks
 
@@ -30,7 +30,7 @@ For water, the Shallows is limited to how deep sunlight can reach on a bright da
 
 ### The Depths
 
-The Depths of the Aroka are reached if it would take more than a day's travel to see sunlight again. The Depths of the sea are reached when one can no longer see any sunlight on a bright day. In either case, there is often little interaction between what lives above and below the Depths, with those that live beneath it in the frigid darkness, called Deep Folk, being considered monstrous by those that live above. The creatures that dwell in this region are often lethal hunters and have inspired many a nightmarish tale, but the worst of which, by far, are the <a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Reapers</a>, which spend the majority of the year in the Depths, only venturing closer to the surface during times when sunlight is scarce, particularly during the <a href="/pages/nature/phenomena/voidfall/" class="internal-link">Voidfall</a>.
+The Depths of the Aroka are reached if it would take more than a day's travel to see sunlight again. The Depths of the sea are reached when one can no longer see any sunlight on a bright day. In either case, there is often little interaction between what lives above and below the Depths, with those that live beneath it in the frigid darkness, called Deep Folk, being considered monstrous by those that live above. The creatures that dwell in this region are often lethal hunters and have inspired many a nightmarish tale, but the worst of which, by far, are the <a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Unknown Ones</a>|Reapers]], which spend the majority of the year in the Depths, only venturing closer to the surface during times when sunlight is scarce, particularly during the <a href="/pages/nature/phenomena/voidfall/" class="internal-link">Voidfall</a>.
 
 ### The Underworld
 

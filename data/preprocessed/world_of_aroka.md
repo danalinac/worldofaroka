@@ -26,8 +26,10 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
-| [[The Common Tongue]] | 2026-12-17 | Culture |
-| [[Firefall]] | 2026-12-17 | Nature, Phenomena |
+| [[Lost Valley]] | 2026-12-18 | Locations, Regions |
+| [[Pallium]] | 2026-12-18 | Locations, Ruins |
+| [[Common Tongue]] | 2026-12-17 | Culture |
+| [[Firefalls]] | 2026-12-17 | Nature, Phenomena |
 | [[The Beyond]] | 2026-12-17 | Nature, Phenomena |
 | [[Unknown Ones]] | 2026-12-17 | Nature, Phenomena |
 | [[Ahgythah]] | 2026-12-15 | Characters |
@@ -37,8 +39,6 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 | [[Perry]] | 2026-12-15 | Characters |
 | [[Serqet]] | 2026-12-15 | Characters |
 | [[Tyche]] | 2026-12-15 | Characters |
-| [[Battles of the Crumbling City]] | 2026-12-13 | History, Ages, [[Age of Reclamation]] |
-| [[Braided Tribes]] | 2026-12-08 | Organizations |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

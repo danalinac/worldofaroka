@@ -11,8 +11,10 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
-| <a href="/pages/culture/the_common_tongue/" class="internal-link">The Common Tongue</a> | 2026-12-17 | Culture |
-| <a href="/pages/nature/phenomena/firefall/" class="internal-link">Firefall</a> | 2026-12-17 | Nature, Phenomena |
+| <a href="/pages/locations/regions/lost_valley/" class="internal-link">Lost Valley</a> | 2026-12-18 | Locations, Regions |
+| <a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a> | 2026-12-18 | Locations, Ruins |
+| <a href="/pages/culture/common_tongue/" class="internal-link">Common Tongue</a> | 2026-12-17 | Culture |
+| <a href="/pages/nature/phenomena/firefalls/" class="internal-link">Firefalls</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/the_beyond/" class="internal-link">The Beyond</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Unknown Ones</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a> | 2026-12-15 | Characters |
@@ -28,7 +30,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/organizations/fountain_of_purity/" class="internal-link">Fountain of Purity</a> | 2026-12-08 | Organizations |
 | <a href="/pages/culture/walk_of_fate/" class="internal-link">Walk of Fate</a> | 2026-12-07 | Culture |
 | <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a> | 2026-12-07 | Organizations |
-| <a href="/pages/culture/hearthwell/" class="internal-link">Hearthwell</a> | 2026-11-28 | Culture |
+| <a href="/pages/culture/hearthwells/" class="internal-link">Hearthwells</a> | 2026-11-28 | Culture |
 | <a href="/pages/culture/pyres/" class="internal-link">Pyres</a> | 2026-11-28 | Culture |
 | <a href="/pages/nature/phenomena/seasons/" class="internal-link">Seasons</a> | 2026-11-27 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/three_suns/" class="internal-link">Three Suns</a> | 2026-11-27 | Nature, Phenomena |
@@ -52,13 +54,13 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a> | 2026-10-31 | History, Ages, <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a> |
 | <a href="/pages/history/ages/age_of_tribulation/" class="internal-link">Age of Tribulation</a> | 2026-10-31 | History, Ages |
 | <a href="/pages/history/ages/age_of_war/" class="internal-link">Age of War</a> | 2026-10-31 | History, Ages |
-| <a href="/pages/technology/blastbow/" class="internal-link">Blastbow</a> | 2026-10-19 | Technology |
-| <a href="/pages/technology/bowsling/" class="internal-link">Bowsling</a> | 2026-10-19 | Technology |
-| <a href="/pages/technology/landfarer/" class="internal-link">Landfarer</a> | 2026-10-19 | Technology |
-| <a href="/pages/technology/oceanfarer/" class="internal-link">Oceanfarer</a> | 2026-10-19 | Technology |
-| <a href="/pages/technology/ridgecloak/" class="internal-link">Ridgecloak</a> | 2026-10-19 | Technology |
+| <a href="/pages/technology/blastbows/" class="internal-link">Blastbows</a> | 2026-10-19 | Technology |
+| <a href="/pages/technology/bowslings/" class="internal-link">Bowslings</a> | 2026-10-19 | Technology |
+| <a href="/pages/technology/landfarers/" class="internal-link">Landfarers</a> | 2026-10-19 | Technology |
+| <a href="/pages/technology/oceanfarers/" class="internal-link">Oceanfarers</a> | 2026-10-19 | Technology |
+| <a href="/pages/technology/ridgecloaks/" class="internal-link">Ridgecloaks</a> | 2026-10-19 | Technology |
 | <a href="/pages/technology/scoutskin/" class="internal-link">Scoutskin</a> | 2026-10-19 | Technology |
-| <a href="/pages/technology/skyfarer/" class="internal-link">Skyfarer</a> | 2026-10-19 | Technology |
+| <a href="/pages/technology/skyfarers/" class="internal-link">Skyfarers</a> | 2026-10-19 | Technology |
 | <a href="/pages/nature/fauna/creatures/great_serpents/" class="internal-link">Great Serpents</a> | 2026-10-11 | Nature, Fauna, Creatures |
 | <a href="/pages/nature/fauna/creatures/lumberclaw/" class="internal-link">Lumberclaw</a> | 2026-10-11 | Nature, Fauna, Creatures |
 | <a href="/pages/nature/fauna/creatures/needleback/" class="internal-link">Needleback</a> | 2026-10-11 | Nature, Fauna, Creatures |
@@ -69,11 +71,11 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/nature/flora/pureroot/" class="internal-link">Pureroot</a> | 2026-10-11 | Nature, Flora |
 | <a href="/pages/nature/flora/treehome/" class="internal-link">Treehome</a> | 2026-10-11 | Nature, Flora |
 | <a href="/pages/nature/phenomena/soulrot/" class="internal-link">Soulrot</a> | 2026-10-11 | Nature, Phenomena |
-| <a href="/pages/technology/seafarer/" class="internal-link">Seafarer</a> | 2026-10-04 | Technology |
+| <a href="/pages/technology/seafarers/" class="internal-link">Seafarers</a> | 2026-10-04 | Technology |
 | <a href="/pages/technology/the_decanter/" class="internal-link">The Decanter</a> | 2026-10-04 | Technology |
-| <a href="/pages/technology/torchblade/" class="internal-link">Torchblade</a> | 2026-10-04 | Technology |
-| <a href="/pages/technology/veil_sight_device/" class="internal-link">Veil-Sight Device</a> | 2026-10-04 | Technology |
-| <a href="/pages/technology/waveroot/" class="internal-link">Waveroot</a> | 2026-10-04 | Technology |
+| <a href="/pages/technology/torchblades/" class="internal-link">Torchblades</a> | 2026-10-04 | Technology |
+| <a href="/pages/technology/veil_sight_devices/" class="internal-link">Veil-Sight Devices</a> | 2026-10-04 | Technology |
+| <a href="/pages/technology/waveroots/" class="internal-link">Waveroots</a> | 2026-10-04 | Technology |
 | <a href="/pages/nature/fauna/creatures/bloodbreath/" class="internal-link">Bloodbreath</a> | 2026-09-27 | Nature, Fauna, Creatures |
 | <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Ripper</a> | 2026-09-27 | Nature, Fauna, Creatures |
 | <a href="/pages/nature/phenomena/gaunt/" class="internal-link">Gaunt</a> | 2026-09-27 | Nature, Phenomena |

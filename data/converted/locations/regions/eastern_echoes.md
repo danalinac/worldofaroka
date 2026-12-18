@@ -1,4 +1,4 @@
-# Eastern Echoes
+# The Eastern Echoes
 
 ---
 

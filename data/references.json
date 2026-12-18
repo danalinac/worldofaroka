@@ -75,9 +75,9 @@
       "characters/perry",
       "characters/serqet",
       "characters/tyche",
-      "culture/hearthwell",
+      "culture/common_tongue",
+      "culture/hearthwells",
       "culture/pyres",
-      "culture/the_common_tongue",
       "culture/walk_of_fate",
       "history/ages/age_of_divinity",
       "history/ages/age_of_healing",
@@ -89,8 +89,10 @@
       "history/calendars",
       "locations/islands/okanu",
       "locations/regions/eastern_echoes",
+      "locations/regions/lost_valley",
       "locations/regions/ruined_lands",
       "locations/regions/sandsea",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/fauna/creatures/bloodbreath",
       "nature/fauna/creatures/great_serpents",
@@ -108,7 +110,7 @@
       "nature/flora/chokevine",
       "nature/flora/pureroot",
       "nature/flora/treehome",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/gaunt",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/seasons",
@@ -127,19 +129,19 @@
       "organizations/knights_of_the_scroll",
       "organizations/last_hope",
       "organizations/scyonic_imperium",
-      "technology/blastbow",
-      "technology/bowsling",
+      "technology/blastbows",
+      "technology/bowslings",
       "technology/doom_knights",
-      "technology/landfarer",
-      "technology/oceanfarer",
-      "technology/ridgecloak",
+      "technology/landfarers",
+      "technology/oceanfarers",
+      "technology/ridgecloaks",
       "technology/scoutskin",
-      "technology/seafarer",
-      "technology/skyfarer",
+      "technology/seafarers",
+      "technology/skyfarers",
       "technology/the_decanter",
-      "technology/torchblade",
-      "technology/veil_sight_device",
-      "technology/waveroot",
+      "technology/torchblades",
+      "technology/veil_sight_devices",
+      "technology/waveroots",
       "world_of_aroka"
     ],
     "in": [
@@ -343,6 +345,8 @@
       "characters/tyche",
       "history/ages/age_of_divinity",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/regions/lost_valley",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/fauna/creatures/ripper",
       "nature/fauna/creatures/weaver",
@@ -386,6 +390,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "locations/ruins/pallium",
       "organizations/last_hope"
     ]
   },
@@ -401,10 +406,11 @@
       "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/islands/okanu",
       "locations/regions/sandsea",
+      "locations/ruins/pallium",
       "nature/phenomena/gaunt",
       "nature/phenomena/voidfall",
-      "technology/seafarer",
-      "technology/skyfarer",
+      "technology/seafarers",
+      "technology/skyfarers",
       "technology/the_decanter"
     ],
     "in": [
@@ -423,7 +429,8 @@
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/sandsea",
-      "nature/phenomena/firefall",
+      "locations/ruins/pallium",
+      "nature/phenomena/firefalls",
       "nature/phenomena/the_beyond",
       "organizations/knights_of_the_scroll",
       "technology/the_decanter"
@@ -444,6 +451,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "technology/the_decanter"
     ],
     "in": [
@@ -463,6 +471,7 @@
       "characters/serqet",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "nature/fauna/creatures/ripper",
       "organizations/last_hope"
     ],
@@ -483,6 +492,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/layers_of_aroka",
@@ -505,7 +515,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "organizations/last_hope"
     ],
     "in": [
@@ -605,6 +615,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/three_suns",
       "organizations/last_hope"
@@ -640,6 +651,7 @@
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "characters/ahgythah",
       "characters/athyna",
       "characters/jack",
@@ -679,18 +691,22 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
+      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "nature/phenomena/layers_of_aroka"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "characters/ahgythah",
       "characters/athyna",
       "characters/jack",
       "characters/perry",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/layers_of_aroka",
@@ -758,10 +774,11 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "organizations/knights_of_the_scroll",
       "organizations/last_hope",
       "technology/the_decanter"
@@ -785,6 +802,7 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea"
     ],
     "in": [
@@ -826,6 +844,7 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/phenomena/layers_of_aroka"
     ],
@@ -848,6 +867,7 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/fauna/creatures/ripper"
     ],
@@ -889,6 +909,7 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea"
     ],
     "in": [
@@ -909,6 +930,7 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/var_yn"
     ],
@@ -929,6 +951,7 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn"
@@ -944,7 +967,9 @@
       "3dx_dice_system/3dx_dice_system",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/regions/lost_valley",
       "locations/regions/ruined_lands",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
@@ -968,8 +993,10 @@
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "locations/regions/lost_valley",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/the_beyond",
       "organizations/knights_of_the_scroll",
       "organizations/last_hope"
@@ -1013,8 +1040,10 @@
       "characters/perry",
       "characters/serqet",
       "characters/tyche",
-      "culture/the_common_tongue",
+      "culture/common_tongue",
       "history/ages/age_of_divinity",
+      "locations/regions/lost_valley",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/the_beyond",
@@ -1081,6 +1110,7 @@
       "characters/serqet",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/regions/lost_valley",
       "locations/seas/shadowed_sea",
       "nature/phenomena/the_beyond"
     ],
@@ -1126,6 +1156,7 @@
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/sandsea",
+      "locations/ruins/pallium",
       "organizations/fountain_of_purity",
       "organizations/knights_of_the_scroll",
       "organizations/last_hope",
@@ -1220,8 +1251,10 @@
       "characters/jack",
       "characters/serqet",
       "characters/tyche",
-      "culture/the_common_tongue",
+      "culture/common_tongue",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/regions/lost_valley",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/gaunt",
       "nature/phenomena/the_beyond",
@@ -1277,6 +1310,7 @@
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/sandsea",
+      "locations/ruins/pallium",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/the_beyond",
       "organizations/knights_of_the_scroll",
@@ -1316,8 +1350,10 @@
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/regions/lost_valley",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/the_beyond"
     ],
     "in": [
@@ -1340,7 +1376,22 @@
       "characters/serqet"
     ]
   },
-  "culture/hearthwell": {
+  "culture/common_tongue": {
+    "out": [
+      "history/ages/age_of_divinity",
+      "history/ages/age_of_ice",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "nature/fauna/sapients/dryn",
+      "nature/fauna/sapients/var_yn",
+      "nature/phenomena/firefalls"
+    ],
+    "in": [
+      "about_3dx_and_aroka/site_index",
+      "characters/athyna",
+      "characters/perry"
+    ]
+  },
+  "culture/hearthwells": {
     "out": [
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/the_void"
@@ -1358,21 +1409,6 @@
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "culture/the_common_tongue": {
-    "out": [
-      "history/ages/age_of_divinity",
-      "history/ages/age_of_ice",
-      "history/ages/age_of_reclamation/age_of_reclamation",
-      "nature/fauna/sapients/dryn",
-      "nature/fauna/sapients/var_yn",
-      "nature/phenomena/firefall"
-    ],
-    "in": [
-      "about_3dx_and_aroka/site_index",
-      "characters/athyna",
-      "characters/perry"
-    ]
-  },
   "culture/walk_of_fate": {
     "out": [
       "history/ages/age_of_reclamation/age_of_reclamation"
@@ -1385,7 +1421,7 @@
     "out": [
       "history/ages/age_of_healing",
       "history/ages/age_of_ice",
-      "nature/phenomena/firefall"
+      "nature/phenomena/firefalls"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -1396,17 +1432,19 @@
       "characters/ahgythah",
       "characters/athyna",
       "characters/tyche",
-      "culture/the_common_tongue",
+      "culture/common_tongue",
       "history/ages/age_of_healing",
       "history/ages/age_of_ice",
+      "locations/regions/lost_valley",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/altyrs",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "organizations/knights_of_the_scroll",
       "organizations/scyonic_imperium",
       "technology/doom_knights",
-      "technology/skyfarer",
-      "technology/torchblade"
+      "technology/skyfarers",
+      "technology/torchblades"
     ]
   },
   "history/ages/age_of_healing": {
@@ -1425,7 +1463,7 @@
     "out": [
       "history/ages/age_of_divinity",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/three_suns"
     ],
@@ -1435,14 +1473,14 @@
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
       "characters/ahgythah",
       "characters/tyche",
-      "culture/the_common_tongue",
+      "culture/common_tongue",
       "history/ages/age_of_divinity",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "history/calendars",
       "locations/regions/ruined_lands",
       "locations/seas/shadowed_sea",
       "nature/fauna/sapients/var_yn",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/shard",
       "nature/phenomena/voidfall",
       "organizations/last_hope",
@@ -1455,7 +1493,7 @@
       "history/ages/age_of_ice",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/three_suns",
       "nature/phenomena/voidfall"
@@ -1507,15 +1545,17 @@
       "characters/perry",
       "characters/serqet",
       "characters/tyche",
-      "culture/the_common_tongue",
+      "culture/common_tongue",
       "culture/walk_of_fate",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
       "history/calendars",
       "locations/islands/okanu",
+      "locations/regions/lost_valley",
       "locations/regions/ruined_lands",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/var_yn",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "organizations/consortium",
       "organizations/knights_of_the_scroll",
       "organizations/last_hope",
@@ -1530,6 +1570,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/unknown_ones",
@@ -1565,7 +1606,7 @@
     "out": [
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/seasons",
       "nature/phenomena/the_void",
@@ -1582,8 +1623,8 @@
       "history/ages/age_of_reclamation/age_of_reclamation",
       "nature/phenomena/layers_of_aroka",
       "organizations/consortium",
-      "technology/seafarer",
-      "technology/waveroot"
+      "technology/seafarers",
+      "technology/waveroots"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -1591,7 +1632,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "nature/flora/treehome",
       "organizations/consortium",
-      "technology/seafarer"
+      "technology/seafarers"
     ]
   },
   "locations/regions/eastern_echoes": {
@@ -1612,6 +1653,25 @@
       "organizations/scyonic_imperium"
     ]
   },
+  "locations/regions/lost_valley": {
+    "out": [
+      "history/ages/age_of_divinity",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
+      "nature/fauna/sapients/dryn",
+      "nature/phenomena/layers_of_aroka"
+    ],
+    "in": [
+      "about_3dx_and_aroka/site_index",
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "campaigns/remnants_of_hope/remnants_of_hope",
+      "characters/ahgythah",
+      "characters/athyna",
+      "characters/chappel",
+      "characters/perry",
+      "characters/tyche"
+    ]
+  },
   "locations/regions/ruined_lands": {
     "out": [
       "history/ages/age_of_ice",
@@ -1627,7 +1687,7 @@
   "locations/regions/sandsea": {
     "out": [
       "nature/fauna/creatures/great_serpents",
-      "technology/skyfarer"
+      "technology/skyfarers"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -1638,18 +1698,57 @@
       "characters/serqet",
       "nature/fauna/creatures/skimmer",
       "organizations/braided_tribes",
-      "technology/ridgecloak",
-      "technology/skyfarer",
+      "technology/ridgecloaks",
+      "technology/skyfarers",
       "technology/the_decanter"
+    ]
+  },
+  "locations/ruins/pallium": {
+    "out": [
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "history/ages/age_of_divinity",
+      "history/ages/age_of_reclamation/age_of_reclamation",
+      "nature/fauna/sapients/var_yn",
+      "nature/phenomena/firefalls"
+    ],
+    "in": [
+      "about_3dx_and_aroka/site_index",
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
+      "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
+      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
+      "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
+      "campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns",
+      "campaigns/mantle_of_the_fallen_world/motfw_23_revenge",
+      "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
+      "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
+      "campaigns/remnants_of_hope/remnants_of_hope",
+      "characters/ahgythah",
+      "characters/athyna",
+      "characters/jack",
+      "characters/perry",
+      "characters/serqet",
+      "characters/tyche",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "locations/regions/lost_valley",
+      "locations/seas/shadowed_sea",
+      "organizations/last_hope"
     ]
   },
   "locations/seas/shadowed_sea": {
     "out": [
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
-      "nature/phenomena/firefall",
+      "locations/ruins/pallium",
+      "nature/phenomena/firefalls",
       "nature/phenomena/layers_of_aroka",
-      "technology/seafarer"
+      "technology/seafarers"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -1777,13 +1876,14 @@
       "campaigns/remnants_of_hope/remnants_of_hope",
       "characters/athyna",
       "characters/perry",
-      "culture/the_common_tongue",
+      "culture/common_tongue",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/regions/lost_valley",
       "nature/fauna/sapients/altyrs",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/scourge",
       "nature/fauna/sapients/var_yn",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "organizations/last_hope",
       "organizations/scyonic_imperium"
     ]
@@ -1825,9 +1925,10 @@
       "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
-      "culture/the_common_tongue",
+      "culture/common_tongue",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/altyrs",
       "organizations/last_hope"
     ]
@@ -1853,7 +1954,7 @@
       "organizations/fountain_of_purity"
     ]
   },
-  "nature/phenomena/firefall": {
+  "nature/phenomena/firefalls": {
     "out": [
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
@@ -1868,11 +1969,12 @@
       "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
       "characters/ahgythah",
       "characters/tyche",
-      "culture/the_common_tongue",
+      "culture/common_tongue",
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "history/calendars",
+      "locations/ruins/pallium",
       "locations/seas/shadowed_sea",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/shard",
@@ -1899,7 +2001,7 @@
   "nature/phenomena/layers_of_aroka": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/the_void",
       "nature/phenomena/three_suns",
       "nature/phenomena/unknown_ones",
@@ -1916,12 +2018,13 @@
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
       "campaigns/remnants_of_hope/remnants_of_hope",
       "characters/serqet",
-      "culture/hearthwell",
+      "culture/hearthwells",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
       "history/calendars",
       "locations/islands/okanu",
+      "locations/regions/lost_valley",
       "locations/seas/shadowed_sea",
       "nature/fauna/creatures/bloodbreath",
       "nature/phenomena/seasons",
@@ -1929,8 +2032,8 @@
       "nature/phenomena/voidfall",
       "organizations/fountain_of_purity",
       "organizations/last_hope",
-      "technology/oceanfarer",
-      "technology/seafarer"
+      "technology/oceanfarers",
+      "technology/seafarers"
     ]
   },
   "nature/phenomena/seasons": {
@@ -1956,14 +2059,14 @@
   "nature/phenomena/shard": {
     "out": [
       "history/ages/age_of_ice",
-      "nature/phenomena/firefall"
+      "nature/phenomena/firefalls"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
       "nature/fauna/sapients/var_yn",
       "organizations/braided_tribes",
       "organizations/consortium",
-      "technology/seafarer"
+      "technology/seafarers"
     ]
   },
   "nature/phenomena/soulrot": {
@@ -1991,23 +2094,23 @@
       "characters/tyche",
       "nature/phenomena/the_void",
       "nature/phenomena/unknown_ones",
-      "technology/veil_sight_device"
+      "technology/veil_sight_devices"
     ]
   },
   "nature/phenomena/the_void": {
     "out": [
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/the_beyond",
       "nature/phenomena/three_suns"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/echoes_of_the_empire/eote_02_survival_101",
-      "culture/hearthwell",
+      "culture/hearthwells",
       "culture/pyres",
       "history/ages/age_of_healing",
       "history/calendars",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/the_beyond",
       "nature/phenomena/three_suns"
@@ -2054,7 +2157,7 @@
       "history/ages/age_of_ice",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/three_suns",
-      "technology/skyfarer"
+      "technology/skyfarers"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -2089,7 +2192,7 @@
       "organizations/braided_tribes",
       "organizations/eternal_library",
       "organizations/fountain_of_purity",
-      "technology/seafarer"
+      "technology/seafarers"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -2099,15 +2202,15 @@
       "organizations/braided_tribes",
       "organizations/eternal_library",
       "organizations/fountain_of_purity",
-      "technology/seafarer"
+      "technology/seafarers"
     ]
   },
   "organizations/eternal_library": {
     "out": [
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "organizations/consortium",
-      "technology/seafarer",
-      "technology/veil_sight_device"
+      "technology/seafarers",
+      "technology/veil_sight_devices"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -2153,6 +2256,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/layers_of_aroka",
@@ -2192,7 +2296,7 @@
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/scourge",
-      "nature/phenomena/firefall"
+      "nature/phenomena/firefalls"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -2200,15 +2304,15 @@
       "locations/regions/eastern_echoes"
     ]
   },
-  "technology/blastbow": {
+  "technology/blastbows": {
     "out": [
-      "technology/seafarer"
+      "technology/seafarers"
     ],
     "in": [
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "technology/bowsling": {
+  "technology/bowslings": {
     "out": [],
     "in": [
       "about_3dx_and_aroka/site_index"
@@ -2220,28 +2324,28 @@
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "history/ages/age_of_war",
-      "nature/phenomena/firefall"
+      "nature/phenomena/firefalls"
     ],
     "in": [
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "technology/landfarer": {
+  "technology/landfarers": {
     "out": [],
     "in": [
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "technology/oceanfarer": {
+  "technology/oceanfarers": {
     "out": [
       "nature/phenomena/layers_of_aroka",
-      "technology/seafarer"
+      "technology/seafarers"
     ],
     "in": [
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "technology/ridgecloak": {
+  "technology/ridgecloaks": {
     "out": [
       "locations/regions/sandsea"
     ],
@@ -2257,13 +2361,13 @@
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "technology/seafarer": {
+  "technology/seafarers": {
     "out": [
       "locations/islands/okanu",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/shard",
       "organizations/consortium",
-      "technology/waveroot",
+      "technology/waveroots",
       "world_of_aroka"
     ],
     "in": [
@@ -2273,12 +2377,12 @@
       "locations/seas/shadowed_sea",
       "organizations/consortium",
       "organizations/eternal_library",
-      "technology/blastbow",
-      "technology/oceanfarer",
-      "technology/waveroot"
+      "technology/blastbows",
+      "technology/oceanfarers",
+      "technology/waveroots"
     ]
   },
-  "technology/skyfarer": {
+  "technology/skyfarers": {
     "out": [
       "history/ages/age_of_divinity",
       "locations/regions/sandsea"
@@ -2307,7 +2411,7 @@
       "characters/serqet"
     ]
   },
-  "technology/torchblade": {
+  "technology/torchblades": {
     "out": [
       "history/ages/age_of_divinity"
     ],
@@ -2315,7 +2419,7 @@
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "technology/veil_sight_device": {
+  "technology/veil_sight_devices": {
     "out": [
       "nature/phenomena/the_beyond"
     ],
@@ -2324,14 +2428,14 @@
       "organizations/eternal_library"
     ]
   },
-  "technology/waveroot": {
+  "technology/waveroots": {
     "out": [
-      "technology/seafarer"
+      "technology/seafarers"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
       "locations/islands/okanu",
-      "technology/seafarer"
+      "technology/seafarers"
     ]
   },
   "world_of_aroka": {
@@ -2344,16 +2448,15 @@
       "characters/perry",
       "characters/serqet",
       "characters/tyche",
-      "culture/the_common_tongue",
-      "history/ages/age_of_reclamation/age_of_reclamation",
-      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "culture/common_tongue",
+      "locations/regions/lost_valley",
+      "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
-      "nature/phenomena/firefall",
+      "nature/phenomena/firefalls",
       "nature/phenomena/the_beyond",
       "nature/phenomena/unknown_ones",
-      "nature/phenomena/voidfall",
-      "organizations/braided_tribes"
+      "nature/phenomena/voidfall"
     ],
     "in": [
       "3dx_dice_system/3dx_dice_system",
@@ -2367,7 +2470,7 @@
       "history/calendars",
       "nature/phenomena/gaunt",
       "nature/phenomena/three_suns",
-      "technology/seafarer"
+      "technology/seafarers"
     ]
   }
 }

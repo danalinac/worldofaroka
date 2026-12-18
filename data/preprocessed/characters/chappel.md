@@ -40,7 +40,7 @@ There she encountered a group of adventurers who seemed nearly as out of place a
 
 Joining the group also gave Chappel new opportunities to pursue her experiments. She learned which powders stained, which shimmered, which glowed faintly in the dark, and which probably should not be inhaled. Somewhere along the way, the companions who had begun as potential friends and convenient test subjects became actual friends. Chappel stayed with them through the remainder of their travels, whether out of loyalty or because retracing her route home had long since become impossible.
 
-When the surviving party eventually settled in the Lost Valley, Chappel found herself surrounded by another landscape filled with unfamiliar plants, minerals, and materials to investigate. She continued producing and trading dyes, decorating anyone willing to sit still long enough and ensuring that life in the valley was rarely allowed to become too colorless.
+When the surviving party eventually settled in the [[Lost Valley]], Chappel found herself surrounded by another landscape filled with unfamiliar plants, minerals, and materials to investigate. She continued producing and trading dyes, decorating anyone willing to sit still long enough and ensuring that life in the valley was rarely allowed to become too colorless.
 
 
 ---

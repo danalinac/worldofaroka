@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Index — WORLD OF AROKA</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Site CSS (your Obsidian CSS will be merged here) -->
+    <link rel="stylesheet" href="/assets/css/site.css">
+
+    <!-- Resize handles -->
+    <script type="module" src="/assets/js/resizeHandles.js"></script>
+</head>
+
+<body>
+
+    <!-- ⭐ LOAD FAILURE WARNING (initially hidden) -->
+    <div id="load-error" style="
+        display:none;
+        background:#300;
+        color:#fff;
+        padding:1rem;
+        border:2px solid #900;
+        margin:1rem;
+        font-size:1.1rem;
+        max-width:800px;
+        margin-left:auto;
+        margin-right:auto;
+        border-radius:6px;
+    ">
+        <strong>Something didn’t load correctly.</strong><br>
+        If the page looks broken or incomplete, please email me at
+        <a href="mailto:daniel@yourdomain.com" style="color:#ffb;">daniel@yourdomain.com</a>
+        so I can fix it.
+    </div>
+    <!-- ⭐ END WARNING BLOCK -->
+
+    <div id="arcane-sparks"></div>
+    <div id="bottom-glow"></div>
+
+    <!-- HEADER -->
+    <header id="site-header">
+        <div id="header-left">
+            <button id="toggle-index" class="header-icon" aria-label="Toggle Index Pane">🔍</button>
+        </div>
+
+        <nav id="header-links">
+            <button id="toggle-references" class="header-icon" aria-label="Toggle Reference Pane">📜</button>
+        </nav>
+    </header>
+
+    <!-- LEFT SIDEBAR -->
+    <aside id="left-sidebar">
+        <div id="index-pane"></div>
+    </aside>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside id="right-sidebar">
+        <div id="reference-pane">
+            <div id="reference-header">References</div>
+            <div id="reference-list"></div>
+        </div>
+    </aside>
+
+    <!-- MAP PANE -->
+    <section id="map-pane">
+        <div id="map-container"></div>
+    </section>
+    <div id="map-resize-handle" class="resize-handle-horizontal"></div>
+
+    <!-- WEB PANE -->
+    <section id="web-pane">
+        <div id="graph-container"></div>
+    </section>
+    <div id="web-resize-handle" class="resize-handle-horizontal"></div>
+
+    <!-- FOOTER -->
+    <footer id="bottom-bar">
+        <button id="map-toggle" class="pane-toggle" aria-label="Toggle Map Pane">🧭</button>
+
+        <div id="bottom-copyright">
+            © 2026 Daniel J. Leitch. All rights reserved.
+            The 3dX Dice System and the World of Aroka are original creations
+            protected under U.S. and international copyright law.
+        </div>
+
+        <button id="web-toggle" class="pane-toggle" aria-label="Toggle Web Pane">🕸️</button>
+    </footer>
+
+    <!-- MAIN CONTENT -->
+    <main id="content-pane">
+        <div id="title-block">
+            <a id="site-title" data-text="WOrlD Of ArOkA" href="/">WOrlD Of ArOkA</a>
+        </div>
+
+        <div id="scroll-region">
+            <div id="scroll-wrapper" class="markdown-preview-view">
+                <div class="markdown-preview-sizer">
+                    <h1>Page History</h1>
+<hr>
+<p>Of note, I will sometimes make minor changes to pages that have already been published. This can range from correcting grammar errors, polishing the tone or verbiage, or adding a minor detail. However, if I make substantive changes to a page, I will delete the original and recreate it, generating a new Publish date. So if a page you think you have viewed before pops up as a recent addition, check it out and see what’s new!</p>
+<!-- BEGIN STATIC TABLE:All-Pages -->
+<table>
+<thead>
+<tr>
+<th><h6>Page</h6></th>
+<th><h6>Published</h6></th>
+<th><h6>Categories</h6></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/pages/locations/regions/lost_valley/" class="internal-link">Lost Valley</a></td>
+<td>2026-12-18</td>
+<td>Locations, Regions</td>
+</tr>
+<tr>
+<td><a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a></td>
+<td>2026-12-18</td>
+<td>Locations, Ruins</td>
+</tr>
+<tr>
+<td><a href="/pages/culture/common_tongue/" class="internal-link">Common Tongue</a></td>
+<td>2026-12-17</td>
+<td>Culture</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/firefalls/" class="internal-link">Firefalls</a></td>
+<td>2026-12-17</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/the_beyond/" class="internal-link">The Beyond</a></td>
+<td>2026-12-17</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Unknown Ones</a></td>
+<td>2026-12-17</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a></td>
+<td>2026-12-15</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/athyna/" class="internal-link">Athyna</a></td>
+<td>2026-12-15</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/chappel/" class="internal-link">Chappel</a></td>
+<td>2026-12-15</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/jack/" class="internal-link">Jack</a></td>
+<td>2026-12-15</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/perry/" class="internal-link">Perry</a></td>
+<td>2026-12-15</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/serqet/" class="internal-link">Serqet</a></td>
+<td>2026-12-15</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/tyche/" class="internal-link">Tyche</a></td>
+<td>2026-12-15</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/history/ages/age_of_reclamation/battles_of_the_crumbling_city/" class="internal-link">Battles of the Crumbling City</a></td>
+<td>2026-12-13</td>
+<td>History, Ages, <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a></td>
+</tr>
+<tr>
+<td><a href="/pages/organizations/braided_tribes/" class="internal-link">Braided Tribes</a></td>
+<td>2026-12-08</td>
+<td>Organizations</td>
+</tr>
+<tr>
+<td><a href="/pages/organizations/eternal_library/" class="internal-link">Eternal Library</a></td>
+<td>2026-12-08</td>
+<td>Organizations</td>
+</tr>
+<tr>
+<td><a href="/pages/organizations/fountain_of_purity/" class="internal-link">Fountain of Purity</a></td>
+<td>2026-12-08</td>
+<td>Organizations</td>
+</tr>
+<tr>
+<td><a href="/pages/culture/walk_of_fate/" class="internal-link">Walk of Fate</a></td>
+<td>2026-12-07</td>
+<td>Culture</td>
+</tr>
+<tr>
+<td><a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a></td>
+<td>2026-12-07</td>
+<td>Organizations</td>
+</tr>
+<tr>
+<td><a href="/pages/culture/hearthwells/" class="internal-link">Hearthwells</a></td>
+<td>2026-11-28</td>
+<td>Culture</td>
+</tr>
+<tr>
+<td><a href="/pages/culture/pyres/" class="internal-link">Pyres</a></td>
+<td>2026-11-28</td>
+<td>Culture</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/seasons/" class="internal-link">Seasons</a></td>
+<td>2026-11-27</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/three_suns/" class="internal-link">Three Suns</a></td>
+<td>2026-11-27</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/history/calendars/" class="internal-link">Calendars</a></td>
+<td>2026-11-26</td>
+<td>History</td>
+</tr>
+<tr>
+<td><a href="/pages/organizations/knights_of_the_scroll/" class="internal-link">Knights of the Scroll</a></td>
+<td>2026-11-14</td>
+<td>Organizations</td>
+</tr>
+<tr>
+<td><a href="/pages/organizations/scyonic_imperium/" class="internal-link">Scyonic Imperium</a></td>
+<td>2026-11-11</td>
+<td>Organizations</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/voidfall/" class="internal-link">Voidfall</a></td>
+<td>2026-11-09</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/organizations/consortium/" class="internal-link">Consortium</a></td>
+<td>2026-11-09</td>
+<td>Organizations</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/shard/" class="internal-link">Shard</a></td>
+<td>2026-11-06</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/locations/seas/shadowed_sea/" class="internal-link">Shadowed Sea</a></td>
+<td>2026-11-05</td>
+<td>Locations, Seas</td>
+</tr>
+<tr>
+<td><a href="/pages/locations/regions/ruined_lands/" class="internal-link">Ruined Lands</a></td>
+<td>2026-11-04</td>
+<td>Locations, Regions</td>
+</tr>
+<tr>
+<td><a href="/pages/locations/regions/sandsea/" class="internal-link">Sandsea</a></td>
+<td>2026-11-04</td>
+<td>Locations, Regions</td>
+</tr>
+<tr>
+<td><a href="/pages/locations/regions/eastern_echoes/" class="internal-link">Eastern Echoes</a></td>
+<td>2026-11-03</td>
+<td>Locations, Regions</td>
+</tr>
+<tr>
+<td><a href="/pages/locations/islands/okanu/" class="internal-link">Okanu</a></td>
+<td>2026-11-02</td>
+<td>Locations, Islands</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/sapients/altyrs/" class="internal-link">Altyrs</a></td>
+<td>2026-11-01</td>
+<td>Nature, Fauna, Sapients</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a></td>
+<td>2026-11-01</td>
+<td>Nature, Fauna, Sapients</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/the_void/" class="internal-link">The Void</a></td>
+<td>2026-11-01</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/history/ages/age_of_divinity/" class="internal-link">Age of Divinity</a></td>
+<td>2026-10-31</td>
+<td>History, Ages</td>
+</tr>
+<tr>
+<td><a href="/pages/history/ages/age_of_healing/" class="internal-link">Age of Healing</a></td>
+<td>2026-10-31</td>
+<td>History, Ages</td>
+</tr>
+<tr>
+<td><a href="/pages/history/ages/age_of_ice/" class="internal-link">Age of Ice</a></td>
+<td>2026-10-31</td>
+<td>History, Ages</td>
+</tr>
+<tr>
+<td><a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a></td>
+<td>2026-10-31</td>
+<td>History, Ages, <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a></td>
+</tr>
+<tr>
+<td><a href="/pages/history/ages/age_of_tribulation/" class="internal-link">Age of Tribulation</a></td>
+<td>2026-10-31</td>
+<td>History, Ages</td>
+</tr>
+<tr>
+<td><a href="/pages/history/ages/age_of_war/" class="internal-link">Age of War</a></td>
+<td>2026-10-31</td>
+<td>History, Ages</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/blastbows/" class="internal-link">Blastbows</a></td>
+<td>2026-10-19</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/bowslings/" class="internal-link">Bowslings</a></td>
+<td>2026-10-19</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/landfarers/" class="internal-link">Landfarers</a></td>
+<td>2026-10-19</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/oceanfarers/" class="internal-link">Oceanfarers</a></td>
+<td>2026-10-19</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/ridgecloaks/" class="internal-link">Ridgecloaks</a></td>
+<td>2026-10-19</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/scoutskin/" class="internal-link">Scoutskin</a></td>
+<td>2026-10-19</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/skyfarers/" class="internal-link">Skyfarers</a></td>
+<td>2026-10-19</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/creatures/great_serpents/" class="internal-link">Great Serpents</a></td>
+<td>2026-10-11</td>
+<td>Nature, Fauna, Creatures</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/creatures/lumberclaw/" class="internal-link">Lumberclaw</a></td>
+<td>2026-10-11</td>
+<td>Nature, Fauna, Creatures</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/creatures/needleback/" class="internal-link">Needleback</a></td>
+<td>2026-10-11</td>
+<td>Nature, Fauna, Creatures</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/creatures/skimmer/" class="internal-link">Skimmer</a></td>
+<td>2026-10-11</td>
+<td>Nature, Fauna, Creatures</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/creatures/skullhound/" class="internal-link">Skullhound</a></td>
+<td>2026-10-11</td>
+<td>Nature, Fauna, Creatures</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a></td>
+<td>2026-10-11</td>
+<td>Nature, Fauna, Creatures</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/flora/chokevine/" class="internal-link">Chokevine</a></td>
+<td>2026-10-11</td>
+<td>Nature, Flora</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/flora/pureroot/" class="internal-link">Pureroot</a></td>
+<td>2026-10-11</td>
+<td>Nature, Flora</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/flora/treehome/" class="internal-link">Treehome</a></td>
+<td>2026-10-11</td>
+<td>Nature, Flora</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/soulrot/" class="internal-link">Soulrot</a></td>
+<td>2026-10-11</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/seafarers/" class="internal-link">Seafarers</a></td>
+<td>2026-10-04</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/the_decanter/" class="internal-link">The Decanter</a></td>
+<td>2026-10-04</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/torchblades/" class="internal-link">Torchblades</a></td>
+<td>2026-10-04</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/veil_sight_devices/" class="internal-link">Veil-Sight Devices</a></td>
+<td>2026-10-04</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/waveroots/" class="internal-link">Waveroots</a></td>
+<td>2026-10-04</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/creatures/bloodbreath/" class="internal-link">Bloodbreath</a></td>
+<td>2026-09-27</td>
+<td>Nature, Fauna, Creatures</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Ripper</a></td>
+<td>2026-09-27</td>
+<td>Nature, Fauna, Creatures</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/gaunt/" class="internal-link">Gaunt</a></td>
+<td>2026-09-27</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/layers_of_aroka/" class="internal-link">Layers of Aroka</a></td>
+<td>2026-09-27</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/phenomena/shadows_of_the_ancients/" class="internal-link">Shadows of the Ancients</a></td>
+<td>2026-09-27</td>
+<td>Nature, Phenomena</td>
+</tr>
+<tr>
+<td><a href="/pages/technology/doom_knights/" class="internal-link">Doom Knights</a></td>
+<td>2026-09-27</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a></td>
+<td>2026-09-20</td>
+<td><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a></td>
+</tr>
+<tr>
+<td><a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a></td>
+<td>2026-09-17</td>
+<td><a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a></td>
+</tr>
+<tr>
+<td><a href="/pages/about_3dx_and_aroka/site_index/" class="internal-link">Site Index</a></td>
+<td>2026-09-17</td>
+<td><a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a></td>
+</tr>
+<tr>
+<td><a href="/pages/about_3dx_and_aroka/support_the_project/" class="internal-link">Support the Project</a></td>
+<td>2026-09-17</td>
+<td><a href="/pages/about_3dx_and_aroka/about_3dx_and_aroka/" class="internal-link">About 3dX and Aroka</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/light_of_truth/light_of_truth/" class="internal-link">Light of Truth</a></td>
+<td>2026-09-12</td>
+<td>Campaigns, <a href="/pages/campaigns/light_of_truth/light_of_truth/" class="internal-link">Light of Truth</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/remnants_of_hope/remnants_of_hope/" class="internal-link">Remnants of Hope</a></td>
+<td>2026-09-12</td>
+<td>Campaigns, <a href="/pages/campaigns/remnants_of_hope/remnants_of_hope/" class="internal-link">Remnants of Hope</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns/" class="internal-link">MOTFW 21. The Whispering Caverns</a></td>
+<td>2026-09-06</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_22_outnumbered_and_out_legged/" class="internal-link">MOTFW 22. Outnumbered and Out-Legged</a></td>
+<td>2026-09-06</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_23_revenge/" class="internal-link">MOTFW 23. Revenge</a></td>
+<td>2026-09-06</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork/" class="internal-link">MOTFW 24. The Final Fork</a></td>
+<td>2026-09-06</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil/" class="internal-link">MOTFW 25. The Lesser Evil</a></td>
+<td>2026-09-06</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition/" class="internal-link">MOTFW 16. Nobody Expects the Inquisition</a></td>
+<td>2026-09-04</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea/" class="internal-link">MOTFW 17. The Shadowed Sea</a>]]</td>
+<td>2026-09-04</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights/" class="internal-link">MOTFW 18. The Isle of Lights</a></td>
+<td>2026-09-04</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light/" class="internal-link">MOTFW 19. The Temple of the Dying Light</a></td>
+<td>2026-09-04</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness/" class="internal-link">MOTFW 20. On the Edge of Darkness</a></td>
+<td>2026-09-04</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth/" class="internal-link">MOTFW 11. Return to the Labyrinth</a></td>
+<td>2026-09-03</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar/" class="internal-link">MOTFW 12. Beneath the Pillar</a></td>
+<td>2026-09-03</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths/" class="internal-link">MOTFW 13. From the Depths</a></td>
+<td>2026-09-03</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley/" class="internal-link">MOTFW 14. Return to Lex-Gate Valley</a></td>
+<td>2026-09-03</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns/" class="internal-link">MOTFW 15. The Lex-Gate Caverns</a></td>
+<td>2026-09-03</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood/" class="internal-link">MOTFW 09. The Battle of Blood</a></td>
+<td>2026-08-25</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley/" class="internal-link">MOTFW 10. Lex-Gate Valley</a></td>
+<td>2026-08-25</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope/" class="internal-link">MOTFW 04. Befriending the Last Hope</a>]]</td>
+<td>2026-08-24</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest/" class="internal-link">MOTFW 05. The Fungal Forest</a></td>
+<td>2026-08-24</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows/" class="internal-link">MOTFW 06. Webs and Shadows</a></td>
+<td>2026-08-24</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic/" class="internal-link">MOTFW 07. Dark City, Dark magic</a></td>
+<td>2026-08-24</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar/" class="internal-link">MOTFW 08. Siege on the Pillar</a></td>
+<td>2026-08-24</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains/" class="internal-link">MOTFW 02. Into the Lost Mountains</a></td>
+<td>2026-08-23</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth/" class="internal-link">MOTFW 03. The Crumbling Labyrinth</a></td>
+<td>2026-08-23</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf/" class="internal-link">MOTFW 01. Welcome to the Wharf</a></td>
+<td>2026-08-22</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+<td>2026-08-21</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city/" class="internal-link">MOTFW 00. Race for the Lost City</a></td>
+<td>2026-08-21</td>
+<td>Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/echoes_of_the_empire/eote_05_strange_foes_and_friends/" class="internal-link">EOTE 05. Strange Foes and Friends</a></td>
+<td>2026-08-20</td>
+<td>Campaigns, <a href="/pages/campaigns/echoes_of_the_empire/echoes_of_the_empire/" class="internal-link">Echoes of the Empire</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/echoes_of_the_empire/eote_postmortem/" class="internal-link">EOTE Postmortem</a></td>
+<td>2026-08-20</td>
+<td>Campaigns, <a href="/pages/campaigns/echoes_of_the_empire/echoes_of_the_empire/" class="internal-link">Echoes of the Empire</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/echoes_of_the_empire/eote_03_never_fall_asleep_on_watch/" class="internal-link">EOTE 03. Never Fall Asleep on Watch</a></td>
+<td>2026-08-19</td>
+<td>Campaigns, <a href="/pages/campaigns/echoes_of_the_empire/echoes_of_the_empire/" class="internal-link">Echoes of the Empire</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/echoes_of_the_empire/eote_04_down_the_river/" class="internal-link">EOTE 04. Down the River</a></td>
+<td>2026-08-19</td>
+<td>Campaigns, <a href="/pages/campaigns/echoes_of_the_empire/echoes_of_the_empire/" class="internal-link">Echoes of the Empire</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/echoes_of_the_empire/eote_02_survival_101/" class="internal-link">EOTE 02. Survival 101</a></td>
+<td>2026-05-30</td>
+<td>Campaigns, <a href="/pages/campaigns/echoes_of_the_empire/echoes_of_the_empire/" class="internal-link">Echoes of the Empire</a></td>
+</tr>
+<tr>
+<td><a href="/pages/characters/boris/" class="internal-link">Boris</a></td>
+<td>2026-05-30</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/ione/" class="internal-link">Ione</a></td>
+<td>2026-05-30</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/jonesie/" class="internal-link">Jonesie</a></td>
+<td>2026-05-30</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/characters/kagbar/" class="internal-link">Kagbar</a></td>
+<td>2026-05-30</td>
+<td>Characters</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/sapients/anthropes/" class="internal-link">Anthropes</a></td>
+<td>2026-05-30</td>
+<td>Nature, Fauna, Sapients</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/sapients/dryn/" class="internal-link">Dryn</a></td>
+<td>2026-05-30</td>
+<td>Nature, Fauna, Sapients</td>
+</tr>
+<tr>
+<td><a href="/pages/nature/fauna/sapients/scourge/" class="internal-link">Scourge</a></td>
+<td>2026-05-30</td>
+<td>Nature, Fauna, Sapients</td>
+</tr>
+<tr>
+<td><a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a></td>
+<td>2026-05-16</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/echoes_of_the_empire/echoes_of_the_empire/" class="internal-link">Echoes of the Empire</a></td>
+<td>2026-04-29</td>
+<td>Campaigns, <a href="/pages/campaigns/echoes_of_the_empire/echoes_of_the_empire/" class="internal-link">Echoes of the Empire</a></td>
+</tr>
+<tr>
+<td><a href="/pages/campaigns/echoes_of_the_empire/eote_01_short_beginnings/" class="internal-link">EOTE 01. Short Beginnings</a></td>
+<td>2026-04-29</td>
+<td>Campaigns, <a href="/pages/campaigns/echoes_of_the_empire/echoes_of_the_empire/" class="internal-link">Echoes of the Empire</a></td>
+</tr>
+</tbody>
+</table>
+<!-- END STATIC TABLE:All-Pages -->
+<hr>
+<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> and the <a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a> are original creations protected under U.S. and international copyright law.
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Injected JSON blobs -->
+    
+<script id="page-reference-data" type="application/json">
+[{"slug":"3dx_dice_system/3dx_dice_system","title":"3dX Dice System"},{"slug":"about_3dx_and_aroka/about_3dx_and_aroka","title":"About 3dX and Aroka"},{"slug":"history/ages/age_of_divinity","title":"Age of Divinity"},{"slug":"history/ages/age_of_healing","title":"Age of Healing"},{"slug":"history/ages/age_of_ice","title":"Age of Ice"},{"slug":"history/ages/age_of_reclamation/age_of_reclamation","title":"Age of Reclamation"},{"slug":"history/ages/age_of_tribulation","title":"Age of Tribulation"},{"slug":"history/ages/age_of_war","title":"Age of War"},{"slug":"characters/ahgythah","title":"Ahgythah"},{"slug":"nature/fauna/sapients/altyrs","title":"Altyrs"},{"slug":"nature/fauna/sapients/anthropes","title":"Anthropes"},{"slug":"characters/athyna","title":"Athyna"},{"slug":"history/ages/age_of_reclamation/battles_of_the_crumbling_city","title":"Battles of the Crumbling City"},{"slug":"technology/blastbows","title":"Blastbows"},{"slug":"nature/fauna/creatures/bloodbreath","title":"Bloodbreath"},{"slug":"characters/boris","title":"Boris"},{"slug":"technology/bowslings","title":"Bowslings"},{"slug":"organizations/braided_tribes","title":"Braided Tribes"},{"slug":"history/calendars","title":"Calendars"},{"slug":"characters/chappel","title":"Chappel"},{"slug":"nature/flora/chokevine","title":"Chokevine"},{"slug":"culture/common_tongue","title":"Common Tongue"},{"slug":"organizations/consortium","title":"Consortium"},{"slug":"technology/doom_knights","title":"Doom Knights"},{"slug":"nature/fauna/sapients/dryn","title":"Dryn"},{"slug":"locations/regions/eastern_echoes","title":"Eastern Echoes"},{"slug":"campaigns/echoes_of_the_empire/echoes_of_the_empire","title":"Echoes of the Empire"},{"slug":"campaigns/echoes_of_the_empire/eote_01_short_beginnings","title":"EOTE 01. Short Beginnings"},{"slug":"campaigns/echoes_of_the_empire/eote_02_survival_101","title":"EOTE 02. Survival 101"},{"slug":"campaigns/echoes_of_the_empire/eote_03_never_fall_asleep_on_watch","title":"EOTE 03. Never Fall Asleep on Watch"},{"slug":"campaigns/echoes_of_the_empire/eote_04_down_the_river","title":"EOTE 04. Down the River"},{"slug":"campaigns/echoes_of_the_empire/eote_05_strange_foes_and_friends","title":"EOTE 05. Strange Foes and Friends"},{"slug":"campaigns/echoes_of_the_empire/eote_postmortem","title":"EOTE Postmortem"},{"slug":"organizations/eternal_library","title":"Eternal Library"},{"slug":"nature/phenomena/firefalls","title":"Firefalls"},{"slug":"organizations/fountain_of_purity","title":"Fountain of Purity"},{"slug":"nature/phenomena/gaunt","title":"Gaunt"},{"slug":"nature/fauna/creatures/great_serpents","title":"Great Serpents"},{"slug":"culture/hearthwells","title":"Hearthwells"},{"slug":"characters/ione","title":"Ione"},{"slug":"characters/jack","title":"Jack"},{"slug":"characters/jonesie","title":"Jonesie"},{"slug":"characters/kagbar","title":"Kagbar"},{"slug":"organizations/knights_of_the_scroll","title":"Knights of the Scroll"},{"slug":"technology/landfarers","title":"Landfarers"},{"slug":"organizations/last_hope","title":"Last Hope"},{"slug":"nature/phenomena/layers_of_aroka","title":"Layers of Aroka"},{"slug":"campaigns/light_of_truth/light_of_truth","title":"Light of Truth"},{"slug":"locations/regions/lost_valley","title":"Lost Valley"},{"slug":"nature/fauna/creatures/lumberclaw","title":"Lumberclaw"},{"slug":"campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world","title":"Mantle of the Fallen World"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city","title":"MOTFW 00. Race for the Lost City"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf","title":"MOTFW 01. Welcome to the Wharf"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains","title":"MOTFW 02. Into the Lost Mountains"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth","title":"MOTFW 03. The Crumbling Labyrinth"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope","title":"MOTFW 04. Befriending the Last Hope"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest","title":"MOTFW 05. The Fungal Forest"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows","title":"MOTFW 06. Webs and Shadows"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic","title":"MOTFW 07. Dark City, Dark magic"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar","title":"MOTFW 08. Siege on the Pillar"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood","title":"MOTFW 09. The Battle of Blood"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley","title":"MOTFW 10. Lex-Gate Valley"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth","title":"MOTFW 11. Return to the Labyrinth"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar","title":"MOTFW 12. Beneath the Pillar"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths","title":"MOTFW 13. From the Depths"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley","title":"MOTFW 14. Return to Lex-Gate Valley"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns","title":"MOTFW 15. The Lex-Gate Caverns"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition","title":"MOTFW 16. Nobody Expects the Inquisition"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea","title":"MOTFW 17. The Shadowed Sea"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights","title":"MOTFW 18. The Isle of Lights"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light","title":"MOTFW 19. The Temple of the Dying Light"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness","title":"MOTFW 20. On the Edge of Darkness"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns","title":"MOTFW 21. The Whispering Caverns"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_22_outnumbered_and_out_legged","title":"MOTFW 22. Outnumbered and Out-Legged"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_23_revenge","title":"MOTFW 23. Revenge"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork","title":"MOTFW 24. The Final Fork"},{"slug":"campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil","title":"MOTFW 25. The Lesser Evil"},{"slug":"nature/fauna/creatures/needleback","title":"Needleback"},{"slug":"technology/oceanfarers","title":"Oceanfarers"},{"slug":"locations/islands/okanu","title":"Okanu"},{"slug":"locations/ruins/pallium","title":"Pallium"},{"slug":"characters/perry","title":"Perry"},{"slug":"nature/flora/pureroot","title":"Pureroot"},{"slug":"culture/pyres","title":"Pyres"},{"slug":"campaigns/remnants_of_hope/remnants_of_hope","title":"Remnants of Hope"},{"slug":"technology/ridgecloaks","title":"Ridgecloaks"},{"slug":"nature/fauna/creatures/ripper","title":"Ripper"},{"slug":"locations/regions/ruined_lands","title":"Ruined Lands"},{"slug":"locations/regions/sandsea","title":"Sandsea"},{"slug":"nature/fauna/sapients/scourge","title":"Scourge"},{"slug":"technology/scoutskin","title":"Scoutskin"},{"slug":"organizations/scyonic_imperium","title":"Scyonic Imperium"},{"slug":"technology/seafarers","title":"Seafarers"},{"slug":"nature/phenomena/seasons","title":"Seasons"},{"slug":"characters/serqet","title":"Serqet"},{"slug":"locations/seas/shadowed_sea","title":"Shadowed Sea"},{"slug":"nature/phenomena/shadows_of_the_ancients","title":"Shadows of the Ancients"},{"slug":"nature/phenomena/shard","title":"Shard"},{"slug":"nature/fauna/creatures/skimmer","title":"Skimmer"},{"slug":"nature/fauna/creatures/skullhound","title":"Skullhound"},{"slug":"technology/skyfarers","title":"Skyfarers"},{"slug":"nature/phenomena/soulrot","title":"Soulrot"},{"slug":"about_3dx_and_aroka/support_the_project","title":"Support the Project"},{"slug":"nature/phenomena/the_beyond","title":"The Beyond"},{"slug":"technology/the_decanter","title":"The Decanter"},{"slug":"nature/phenomena/the_void","title":"The Void"},{"slug":"nature/phenomena/three_suns","title":"Three Suns"},{"slug":"technology/torchblades","title":"Torchblades"},{"slug":"nature/flora/treehome","title":"Treehome"},{"slug":"characters/tyche","title":"Tyche"},{"slug":"nature/phenomena/unknown_ones","title":"Unknown Ones"},{"slug":"nature/fauna/sapients/var_yn","title":"Var-Yn"},{"slug":"technology/veil_sight_devices","title":"Veil-Sight Devices"},{"slug":"nature/phenomena/voidfall","title":"Voidfall"},{"slug":"culture/walk_of_fate","title":"Walk of Fate"},{"slug":"technology/waveroots","title":"Waveroots"},{"slug":"nature/fauna/creatures/weaver","title":"Weaver"},{"slug":"world_of_aroka","title":"World of Aroka"}]
+</script>
+
+<script id="page-meta" type="application/json">
+{"slug":"about_3dx_and_aroka/site_index"}
+</script>
+
+
+    <!-- Effects -->
+    <script src="/assets/js/effects.js"></script>
+
+    <!-- Unified frontend -->
+    <script type="module" src="/assets/js/site.js"></script>
+    <link rel="stylesheet" href="/assets/css/obsidian.css">
+
+    <!-- ⭐ FAILURE DETECTION SCRIPT -->
+    <script>
+    window.addEventListener("DOMContentLoaded", () => {
+        // Check for a known element that should always exist if JS + data loaded correctly
+        const referenceData = document.getElementById("page-reference-data");
+
+        if (!referenceData) {
+            // Something failed: show the warning
+            const warn = document.getElementById("load-error");
+            if (warn) warn.style.display = "block";
+        }
+    });
+    </script>
+    <!-- ⭐ END FAILURE DETECTION SCRIPT -->
+
+</body>
+</html>

@@ -1,10 +1,10 @@
-# Age of Reclamation
+# The Age of Reclamation
 
 ---
 
 
 
-The end of the [[Age of Ice]] is marked by an event called the Second [[Firefall]], where masses of flame once again rained down on the planet, though in significantly reduced volume and causing minimal damage. Shortly afterwards, it was obvious that the global temperatures were rising and Arokans began returning to the surface. To their surprise, they discovered two undiscovered peoples, the [[Dryn]] and the [[Var-Yn]] along with a host of new Fauna and Flora also emerging onto the thawing world.
+The end of the [[Age of Ice]] is marked by an event called the Second [[Firefalls]], where masses of flame once again rained down on the planet, though in significantly reduced volume and causing minimal damage. Shortly afterwards, it was obvious that the global temperatures were rising and Arokans began returning to the surface. To their surprise, they discovered two undiscovered peoples, the [[Dryn]] and the [[Var-Yn]] along with a host of new Fauna and Flora also emerging onto the thawing world.
 
 While no longer frozen, the world was no less perilous and survival was hard-earned. Shortly into the Age of Reclamation, a strange event began to occur near the beginning of winter. For a brief moment, the [[Three Suns|three suns]] flicker out in near unison, blanketing the world in cold and darkness. Initially, this was a mere peculiarity, but, year over year, the duration of the [[Voidfall]] grew longer. 
 

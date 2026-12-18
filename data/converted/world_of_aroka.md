@@ -26,8 +26,10 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
-| <a href="/pages/culture/the_common_tongue/" class="internal-link">The Common Tongue</a> | 2026-12-17 | Culture |
-| <a href="/pages/nature/phenomena/firefall/" class="internal-link">Firefall</a> | 2026-12-17 | Nature, Phenomena |
+| <a href="/pages/locations/regions/lost_valley/" class="internal-link">Lost Valley</a> | 2026-12-18 | Locations, Regions |
+| <a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a> | 2026-12-18 | Locations, Ruins |
+| <a href="/pages/culture/common_tongue/" class="internal-link">Common Tongue</a> | 2026-12-17 | Culture |
+| <a href="/pages/nature/phenomena/firefalls/" class="internal-link">Firefalls</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/the_beyond/" class="internal-link">The Beyond</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Unknown Ones</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a> | 2026-12-15 | Characters |
@@ -37,8 +39,6 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 | <a href="/pages/characters/perry/" class="internal-link">Perry</a> | 2026-12-15 | Characters |
 | <a href="/pages/characters/serqet/" class="internal-link">Serqet</a> | 2026-12-15 | Characters |
 | <a href="/pages/characters/tyche/" class="internal-link">Tyche</a> | 2026-12-15 | Characters |
-| <a href="/pages/history/ages/age_of_reclamation/battles_of_the_crumbling_city/" class="internal-link">Battles of the Crumbling City</a> | 2026-12-13 | History, Ages, <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">Age of Reclamation</a> |
-| <a href="/pages/organizations/braided_tribes/" class="internal-link">Braided Tribes</a> | 2026-12-08 | Organizations |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

@@ -1,4 +1,4 @@
-# Walk of Fate
+# The Walk of Fate
 
 ---
 

@@ -2,7 +2,7 @@
 ### <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> Session 14
 ---
 
-#### Previous Session: MOTFW 13. From <a href="/pages/nature/phenomena/layers_of_aroka/" class="internal-link"><a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FLayers%20of%20Aroka">the Depths</a></a>
+#### Previous Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths/" class="internal-link">MOTFW 13. <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20From%20the%20Depths">From <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FLayers%20of%20Aroka">the Depths</a></a></a>
 
 
 ---
@@ -50,7 +50,7 @@ Around mid-day, the ground beneath them began to crumble. While the majority wer
 
 The next two days were uneventful as the company completed their journey to Lex-Gate Valley. The <a href="/pages/nature/fauna/sapients/dryn/" class="internal-link">Dryn</a> were welcomed with open arms, but the <a href="/pages/nature/fauna/sapients/anthropes/" class="internal-link">Anthropes</a> had to set up their camp away from their main village and would be under the watch of a dedicated guard. This was expected, and the hope was that the relations would smooth out quickly, allowing the community to thrive. As promised, the merchants gave the party a necklace with a pendant capable of storing magical energy.
 
-The party had to determine what to do next. They had held up their end of the bargain and were given a map of the caverns that led beneath the mountains and, hopefully, closer to Pallium. There was also the opportunity to help integrate the refugees from Sanctum into the Lex-Gate community as well as investigate the Nature of Lex and the Gate. They also had the issue of the segment of the <a href="/pages/nature/fauna/sapients/dryn/" class="internal-link">Dryn</a> population that seemed intent on leaving the valley and seeking out the outside world. Undecided, the party elected to take some time to think and replenish their supplies.
+The party had to determine what to do next. They had held up their end of the bargain and were given a map of the caverns that led beneath the mountains and, hopefully, closer to <a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a>. There was also the opportunity to help integrate the refugees from Sanctum into the Lex-Gate community as well as investigate the Nature of Lex and the Gate. They also had the issue of the segment of the <a href="/pages/nature/fauna/sapients/dryn/" class="internal-link">Dryn</a> population that seemed intent on leaving the valley and seeking out the outside world. Undecided, the party elected to take some time to think and replenish their supplies.
 
 ---
 

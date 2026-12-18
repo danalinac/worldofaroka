@@ -1,4 +1,4 @@
-# Gaunt
+# The Gaunt
 
 ---
 

@@ -1,4 +1,4 @@
-# Age of War
+# The Age of War
 
 ---
 

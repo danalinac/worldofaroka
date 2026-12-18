@@ -11,8 +11,10 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
-| [[The Common Tongue]] | 2026-12-17 | Culture |
-| [[Firefall]] | 2026-12-17 | Nature, Phenomena |
+| [[Lost Valley]] | 2026-12-18 | Locations, Regions |
+| [[Pallium]] | 2026-12-18 | Locations, Ruins |
+| [[Common Tongue]] | 2026-12-17 | Culture |
+| [[Firefalls]] | 2026-12-17 | Nature, Phenomena |
 | [[The Beyond]] | 2026-12-17 | Nature, Phenomena |
 | [[Unknown Ones]] | 2026-12-17 | Nature, Phenomena |
 | [[Ahgythah]] | 2026-12-15 | Characters |
@@ -28,7 +30,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[Fountain of Purity]] | 2026-12-08 | Organizations |
 | [[Walk of Fate]] | 2026-12-07 | Culture |
 | [[Last Hope]] | 2026-12-07 | Organizations |
-| [[Hearthwell]] | 2026-11-28 | Culture |
+| [[Hearthwells]] | 2026-11-28 | Culture |
 | [[Pyres]] | 2026-11-28 | Culture |
 | [[Seasons]] | 2026-11-27 | Nature, Phenomena |
 | [[Three Suns]] | 2026-11-27 | Nature, Phenomena |
@@ -52,13 +54,13 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[Age of Reclamation]] | 2026-10-31 | History, Ages, [[Age of Reclamation]] |
 | [[Age of Tribulation]] | 2026-10-31 | History, Ages |
 | [[Age of War]] | 2026-10-31 | History, Ages |
-| [[Blastbow]] | 2026-10-19 | Technology |
-| [[Bowsling]] | 2026-10-19 | Technology |
-| [[Landfarer]] | 2026-10-19 | Technology |
-| [[Oceanfarer]] | 2026-10-19 | Technology |
-| [[Ridgecloak]] | 2026-10-19 | Technology |
+| [[Blastbows]] | 2026-10-19 | Technology |
+| [[Bowslings]] | 2026-10-19 | Technology |
+| [[Landfarers]] | 2026-10-19 | Technology |
+| [[Oceanfarers]] | 2026-10-19 | Technology |
+| [[Ridgecloaks]] | 2026-10-19 | Technology |
 | [[Scoutskin]] | 2026-10-19 | Technology |
-| [[Skyfarer]] | 2026-10-19 | Technology |
+| [[Skyfarers]] | 2026-10-19 | Technology |
 | [[Great Serpents]] | 2026-10-11 | Nature, Fauna, Creatures |
 | [[Lumberclaw]] | 2026-10-11 | Nature, Fauna, Creatures |
 | [[Needleback]] | 2026-10-11 | Nature, Fauna, Creatures |
@@ -69,11 +71,11 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[Pureroot]] | 2026-10-11 | Nature, Flora |
 | [[Treehome]] | 2026-10-11 | Nature, Flora |
 | [[Soulrot]] | 2026-10-11 | Nature, Phenomena |
-| [[Seafarer]] | 2026-10-04 | Technology |
+| [[Seafarers]] | 2026-10-04 | Technology |
 | [[The Decanter]] | 2026-10-04 | Technology |
-| [[Torchblade]] | 2026-10-04 | Technology |
-| [[Veil-Sight Device]] | 2026-10-04 | Technology |
-| [[Waveroot]] | 2026-10-04 | Technology |
+| [[Torchblades]] | 2026-10-04 | Technology |
+| [[Veil-Sight Devices]] | 2026-10-04 | Technology |
+| [[Waveroots]] | 2026-10-04 | Technology |
 | [[Bloodbreath]] | 2026-09-27 | Nature, Fauna, Creatures |
 | [[Ripper]] | 2026-09-27 | Nature, Fauna, Creatures |
 | [[Gaunt]] | 2026-09-27 | Nature, Phenomena |

@@ -357,12 +357,19 @@
       "isFolder": false,
       "url": "/pages/characters/tyche/"
     },
-    "culture/hearthwell": {
-      "title": "Hearthwell",
-      "slug": "hearthwell",
+    "culture/common_tongue": {
+      "title": "Common Tongue",
+      "slug": "common_tongue",
       "folderPath": "culture",
       "isFolder": false,
-      "url": "/pages/culture/hearthwell/"
+      "url": "/pages/culture/common_tongue/"
+    },
+    "culture/hearthwells": {
+      "title": "Hearthwells",
+      "slug": "hearthwells",
+      "folderPath": "culture",
+      "isFolder": false,
+      "url": "/pages/culture/hearthwells/"
     },
     "culture/pyres": {
       "title": "Pyres",
@@ -370,13 +377,6 @@
       "folderPath": "culture",
       "isFolder": false,
       "url": "/pages/culture/pyres/"
-    },
-    "culture/the_common_tongue": {
-      "title": "The Common Tongue",
-      "slug": "the_common_tongue",
-      "folderPath": "culture",
-      "isFolder": false,
-      "url": "/pages/culture/the_common_tongue/"
     },
     "culture/walk_of_fate": {
       "title": "Walk of Fate",
@@ -455,6 +455,13 @@
       "isFolder": false,
       "url": "/pages/locations/regions/eastern_echoes/"
     },
+    "locations/regions/lost_valley": {
+      "title": "Lost Valley",
+      "slug": "lost_valley",
+      "folderPath": "locations/regions",
+      "isFolder": false,
+      "url": "/pages/locations/regions/lost_valley/"
+    },
     "locations/regions/ruined_lands": {
       "title": "Ruined Lands",
       "slug": "ruined_lands",
@@ -468,6 +475,13 @@
       "folderPath": "locations/regions",
       "isFolder": false,
       "url": "/pages/locations/regions/sandsea/"
+    },
+    "locations/ruins/pallium": {
+      "title": "Pallium",
+      "slug": "pallium",
+      "folderPath": "locations/ruins",
+      "isFolder": false,
+      "url": "/pages/locations/ruins/pallium/"
     },
     "locations/seas/shadowed_sea": {
       "title": "Shadowed Sea",
@@ -588,12 +602,12 @@
       "isFolder": false,
       "url": "/pages/nature/flora/treehome/"
     },
-    "nature/phenomena/firefall": {
-      "title": "Firefall",
-      "slug": "firefall",
+    "nature/phenomena/firefalls": {
+      "title": "Firefalls",
+      "slug": "firefalls",
       "folderPath": "nature/phenomena",
       "isFolder": false,
-      "url": "/pages/nature/phenomena/firefall/"
+      "url": "/pages/nature/phenomena/firefalls/"
     },
     "nature/phenomena/gaunt": {
       "title": "Gaunt",
@@ -721,19 +735,19 @@
       "isFolder": false,
       "url": "/pages/organizations/scyonic_imperium/"
     },
-    "technology/blastbow": {
-      "title": "Blastbow",
-      "slug": "blastbow",
+    "technology/blastbows": {
+      "title": "Blastbows",
+      "slug": "blastbows",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/blastbow/"
+      "url": "/pages/technology/blastbows/"
     },
-    "technology/bowsling": {
-      "title": "Bowsling",
-      "slug": "bowsling",
+    "technology/bowslings": {
+      "title": "Bowslings",
+      "slug": "bowslings",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/bowsling/"
+      "url": "/pages/technology/bowslings/"
     },
     "technology/doom_knights": {
       "title": "Doom Knights",
@@ -742,26 +756,26 @@
       "isFolder": false,
       "url": "/pages/technology/doom_knights/"
     },
-    "technology/landfarer": {
-      "title": "Landfarer",
-      "slug": "landfarer",
+    "technology/landfarers": {
+      "title": "Landfarers",
+      "slug": "landfarers",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/landfarer/"
+      "url": "/pages/technology/landfarers/"
     },
-    "technology/oceanfarer": {
-      "title": "Oceanfarer",
-      "slug": "oceanfarer",
+    "technology/oceanfarers": {
+      "title": "Oceanfarers",
+      "slug": "oceanfarers",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/oceanfarer/"
+      "url": "/pages/technology/oceanfarers/"
     },
-    "technology/ridgecloak": {
-      "title": "Ridgecloak",
-      "slug": "ridgecloak",
+    "technology/ridgecloaks": {
+      "title": "Ridgecloaks",
+      "slug": "ridgecloaks",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/ridgecloak/"
+      "url": "/pages/technology/ridgecloaks/"
     },
     "technology/scoutskin": {
       "title": "Scoutskin",
@@ -770,19 +784,19 @@
       "isFolder": false,
       "url": "/pages/technology/scoutskin/"
     },
-    "technology/seafarer": {
-      "title": "Seafarer",
-      "slug": "seafarer",
+    "technology/seafarers": {
+      "title": "Seafarers",
+      "slug": "seafarers",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/seafarer/"
+      "url": "/pages/technology/seafarers/"
     },
-    "technology/skyfarer": {
-      "title": "Skyfarer",
-      "slug": "skyfarer",
+    "technology/skyfarers": {
+      "title": "Skyfarers",
+      "slug": "skyfarers",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/skyfarer/"
+      "url": "/pages/technology/skyfarers/"
     },
     "technology/the_decanter": {
       "title": "The Decanter",
@@ -791,26 +805,26 @@
       "isFolder": false,
       "url": "/pages/technology/the_decanter/"
     },
-    "technology/torchblade": {
-      "title": "Torchblade",
-      "slug": "torchblade",
+    "technology/torchblades": {
+      "title": "Torchblades",
+      "slug": "torchblades",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/torchblade/"
+      "url": "/pages/technology/torchblades/"
     },
-    "technology/veil_sight_device": {
-      "title": "Veil-Sight Device",
-      "slug": "veil_sight_device",
+    "technology/veil_sight_devices": {
+      "title": "Veil-Sight Devices",
+      "slug": "veil_sight_devices",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/veil_sight_device/"
+      "url": "/pages/technology/veil_sight_devices/"
     },
-    "technology/waveroot": {
-      "title": "Waveroot",
-      "slug": "waveroot",
+    "technology/waveroots": {
+      "title": "Waveroots",
+      "slug": "waveroots",
       "folderPath": "technology",
       "isFolder": false,
-      "url": "/pages/technology/waveroot/"
+      "url": "/pages/technology/waveroots/"
     },
     "world_of_aroka": {
       "title": "World of Aroka",
@@ -936,9 +950,9 @@
       "title": "Culture",
       "hubpage": null,
       "children": [
-        "culture/hearthwell",
+        "culture/common_tongue",
+        "culture/hearthwells",
         "culture/pyres",
-        "culture/the_common_tongue",
         "culture/walk_of_fate"
       ]
     },
@@ -975,6 +989,7 @@
       "children": [
         "locations/islands",
         "locations/regions",
+        "locations/ruins",
         "locations/seas"
       ]
     },
@@ -990,8 +1005,16 @@
       "hubpage": null,
       "children": [
         "locations/regions/eastern_echoes",
+        "locations/regions/lost_valley",
         "locations/regions/ruined_lands",
         "locations/regions/sandsea"
+      ]
+    },
+    "locations/ruins": {
+      "title": "Ruins",
+      "hubpage": null,
+      "children": [
+        "locations/ruins/pallium"
       ]
     },
     "locations/seas": {
@@ -1056,7 +1079,7 @@
       "title": "Phenomena",
       "hubpage": null,
       "children": [
-        "nature/phenomena/firefall",
+        "nature/phenomena/firefalls",
         "nature/phenomena/gaunt",
         "nature/phenomena/layers_of_aroka",
         "nature/phenomena/seasons",
@@ -1087,19 +1110,19 @@
       "title": "Technology",
       "hubpage": null,
       "children": [
-        "technology/blastbow",
-        "technology/bowsling",
+        "technology/blastbows",
+        "technology/bowslings",
         "technology/doom_knights",
-        "technology/landfarer",
-        "technology/oceanfarer",
-        "technology/ridgecloak",
+        "technology/landfarers",
+        "technology/oceanfarers",
+        "technology/ridgecloaks",
         "technology/scoutskin",
-        "technology/seafarer",
-        "technology/skyfarer",
+        "technology/seafarers",
+        "technology/skyfarers",
         "technology/the_decanter",
-        "technology/torchblade",
-        "technology/veil_sight_device",
-        "technology/waveroot"
+        "technology/torchblades",
+        "technology/veil_sight_devices",
+        "technology/waveroots"
       ]
     }
   }

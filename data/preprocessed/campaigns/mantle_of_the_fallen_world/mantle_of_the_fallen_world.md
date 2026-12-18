@@ -20,21 +20,21 @@
     <h6>Key Locations</h6>
     <div class=infobox-row><span class=label>Continent:</span><span class=value>Sona</span></div>
     <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains, <a href="obsidian://open?vault=Obsidian&file=Locations%2FSeas%2FShadowed%20Sea">Shadowed Sea</a></span></div>
-    <div class=infobox-row><span class=label>Territory:</span><span class=value>The Crumbling City, the Crumbling Labyrinth, Lex-Gate Valley, the Lost Valley, Pallium, the Sea of Darkness, the Sea of Light, the Whispering Caverns</span></div>
+    <div class=infobox-row><span class=label>Territory:</span><span class=value>The Crumbling City, the Crumbling Labyrinth, Lex-Gate Valley, the <a href="obsidian://open?vault=Obsidian&file=Locations%2FRegions%2FLost%20Valley">Lost Valley</a>, <a href="obsidian://open?vault=Obsidian&file=Locations%2FRuins%2FPallium">Pallium</a>, the Sea of Darkness, the Sea of Light, the Whispering Caverns</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>The Isle of Echoes, Kendathyl Wharf, the Pillar, Sanctum, the Temple of the Dying Light</span></div>
   </div>
 </div>
 
 
-Mantle of the Fallen World was a 25‑session campaign centered on the search for the legendary Lost City of Pallium, believed to have been the technological capital of Aroka during the [[Age of Divinity]]. Ancient accounts described Pallium as a marvel of science and innovation — a city whose final days during the War of Ashes were marked by desperate attempts to create weapons capable of preventing the world’s destruction. Though those efforts ultimately failed, many believed that remnants of these creations still lay hidden within the city’s ruins.
+Mantle of the Fallen World was a 25‑session campaign centered on the search for the legendary [[Pallium|Lost City]] of [[Pallium]], believed to have been the technological capital of Aroka during the [[Age of Divinity]]. Ancient accounts described [[Pallium]] as a marvel of science and innovation — a city whose final days during the War of Ashes were marked by desperate attempts to create weapons capable of preventing the world’s destruction. Though those efforts ultimately failed, many believed that remnants of these creations still lay hidden within the city’s ruins.
 
 For centuries, the Lost Mountains remained too treacherous to traverse, preventing meaningful expeditions. Only in the 540th year of the [[Age of Reclamation]] did a new path open, triggering a surge of adventurers, scholars, and representatives from powerful organizations to the Ruined Sea region.
 
 Among them were three unlikely companions — [[Jack]], [[Serqet]], and [[Perry]] — whose simple expedition into the mountains quickly escalated into a chain of crises. They were hunted through collapsing ruins, entangled in the struggles of Sanctum, drawn into the politics of a hidden [[Dryn]] valley, and cast into [[Layers of Aroka|the depths]] of the [[Shadowed Sea]] where ancient powers stirred.
 
-Their journey forced uneasy alliances, difficult sacrifices, and confrontations with forces far older than the [[Age of Reclamation]]. From the horrors buried beneath the Crumbling Labyrinth to the metallic guardians of Pallium itself, the party uncovered truths that challenged everything they believed about the past — and the future.
+Their journey forced uneasy alliances, difficult sacrifices, and confrontations with forces far older than the [[Age of Reclamation]]. From the horrors buried beneath the Crumbling Labyrinth to the metallic guardians of [[Pallium]] itself, the party uncovered truths that challenged everything they believed about the past — and the future.
 
-As factions clashed and long‑dormant powers awakened, the group faced choices that would determine whether Pallium’s legacy became salvation, ruin, or something far more complicated.
+As factions clashed and long‑dormant powers awakened, the group faced choices that would determine whether [[Pallium]]’s legacy became salvation, ruin, or something far more complicated.
 
 ---
 
@@ -44,7 +44,7 @@ As factions clashed and long‑dormant powers awakened, the group faced choices 
 <!-- BEGIN STATIC TABLE:MOTFW-Sessions -->
 | <h6>title</h6> | <h6>Start</h6> | <h6>areas</h6> | <h6>factions</h6> |
 | --- | --- | --- | --- |
-| [[MOTFW 25. The Lesser Evil]] | AOR 542-4-70 | Crab-Kin Temple, Palliums Core, [[Var-Yn]] Forward Lookout | Survivors of Pallium, [[Var-Yn]] |
+| [[MOTFW 25. The Lesser Evil]] | AOR 542-4-70 | Crab-Kin Temple, [[Pallium|Palliums]] Core, [[Var-Yn]] Forward Lookout | Survivors of [[Pallium]], [[Var-Yn]] |
 | [[MOTFW 24. The Final Fork]] | AOR 542-4-70 | Isle of Echoes, Crab-Kin Temple | Crab-Kin Cultist, The Secret Quill |
 | [[MOTFW 23. Revenge]] | AOR 542-4-67 | Isle of Echoes, Pincer Cavern | Pincers, The Secret Quill |
 | [[MOTFW 22. Outnumbered and Out-Legged]] | AOR 542-4-66 | Isle of Echoes, Pincer Cavern | Pincers, The Secret Quill |

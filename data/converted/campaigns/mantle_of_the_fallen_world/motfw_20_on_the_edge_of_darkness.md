@@ -34,9 +34,9 @@
 
 Ahygthah spent the day recovering while per party continued to toil for the Church. Healers from the Church came and provided her what services they could and informed her that her patient was still recovering, but looked like he would make a full recovery.
 
-Around mid-day, the Representative of the Church approached the party and asked if they would be interested in serving the Church in a different capacity. They did not provide many details, but did specify that their combat proficiencies would be of great use in this new role and the Church would assist them in achieving their goal of reaching Pallium. They would have until the following morning to make their decision.
+Around mid-day, the Representative of the Church approached the party and asked if they would be interested in serving the Church in a different capacity. They did not provide many details, but did specify that their combat proficiencies would be of great use in this new role and the Church would assist them in achieving their goal of reaching <a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a>. They would have until the following morning to make their decision.
 
-The party discussed their options. With multiple bounties likely having been put out for <a href="/pages/characters/tyche/" class="internal-link">Tyche</a> and the large sum of money they would require to charter vessel to Pallium, it looked like the Church's offer was the best path forward. They decided to sleep on it and rediscuss in the morning.
+The party discussed their options. With multiple bounties likely having been put out for <a href="/pages/characters/tyche/" class="internal-link">Tyche</a> and the large sum of money they would require to charter vessel to <a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a>, it looked like the Church's offer was the best path forward. They decided to sleep on it and rediscuss in the morning.
 
 ##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-4-64
 
