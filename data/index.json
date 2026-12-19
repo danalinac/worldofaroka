@@ -448,6 +448,13 @@
       "isFolder": false,
       "url": "/pages/locations/islands/okanu/"
     },
+    "locations/mountains/lost_mountains": {
+      "title": "Lost Mountains",
+      "slug": "lost_mountains",
+      "folderPath": "locations/mountains",
+      "isFolder": false,
+      "url": "/pages/locations/mountains/lost_mountains/"
+    },
     "locations/regions/eastern_echoes": {
       "title": "Eastern Echoes",
       "slug": "eastern_echoes",
@@ -476,6 +483,13 @@
       "isFolder": false,
       "url": "/pages/locations/regions/sandsea/"
     },
+    "locations/regions/western_wastes": {
+      "title": "Western Wastes",
+      "slug": "western_wastes",
+      "folderPath": "locations/regions",
+      "isFolder": false,
+      "url": "/pages/locations/regions/western_wastes/"
+    },
     "locations/ruins/pallium": {
       "title": "Pallium",
       "slug": "pallium",
@@ -483,12 +497,19 @@
       "isFolder": false,
       "url": "/pages/locations/ruins/pallium/"
     },
-    "locations/seas/shadowed_sea": {
+    "locations/water_features/shadowed_sea": {
       "title": "Shadowed Sea",
       "slug": "shadowed_sea",
-      "folderPath": "locations/seas",
+      "folderPath": "locations/water_features",
       "isFolder": false,
-      "url": "/pages/locations/seas/shadowed_sea/"
+      "url": "/pages/locations/water_features/shadowed_sea/"
+    },
+    "locations/water_features/shattered_strait": {
+      "title": "Shattered Strait",
+      "slug": "shattered_strait",
+      "folderPath": "locations/water_features",
+      "isFolder": false,
+      "url": "/pages/locations/water_features/shattered_strait/"
     },
     "nature/fauna/creatures/bloodbreath": {
       "title": "Bloodbreath",
@@ -504,47 +525,54 @@
       "isFolder": false,
       "url": "/pages/nature/fauna/creatures/great_serpents/"
     },
-    "nature/fauna/creatures/lumberclaw": {
-      "title": "Lumberclaw",
-      "slug": "lumberclaw",
+    "nature/fauna/creatures/lumberclaws": {
+      "title": "Lumberclaws",
+      "slug": "lumberclaws",
       "folderPath": "nature/fauna/creatures",
       "isFolder": false,
-      "url": "/pages/nature/fauna/creatures/lumberclaw/"
+      "url": "/pages/nature/fauna/creatures/lumberclaws/"
     },
-    "nature/fauna/creatures/needleback": {
-      "title": "Needleback",
-      "slug": "needleback",
+    "nature/fauna/creatures/mimics": {
+      "title": "Mimics",
+      "slug": "mimics",
       "folderPath": "nature/fauna/creatures",
       "isFolder": false,
-      "url": "/pages/nature/fauna/creatures/needleback/"
+      "url": "/pages/nature/fauna/creatures/mimics/"
     },
-    "nature/fauna/creatures/ripper": {
-      "title": "Ripper",
-      "slug": "ripper",
+    "nature/fauna/creatures/needlebacks": {
+      "title": "Needlebacks",
+      "slug": "needlebacks",
       "folderPath": "nature/fauna/creatures",
       "isFolder": false,
-      "url": "/pages/nature/fauna/creatures/ripper/"
+      "url": "/pages/nature/fauna/creatures/needlebacks/"
     },
-    "nature/fauna/creatures/skimmer": {
-      "title": "Skimmer",
-      "slug": "skimmer",
+    "nature/fauna/creatures/rippers": {
+      "title": "Rippers",
+      "slug": "rippers",
       "folderPath": "nature/fauna/creatures",
       "isFolder": false,
-      "url": "/pages/nature/fauna/creatures/skimmer/"
+      "url": "/pages/nature/fauna/creatures/rippers/"
     },
-    "nature/fauna/creatures/skullhound": {
-      "title": "Skullhound",
-      "slug": "skullhound",
+    "nature/fauna/creatures/skimmers": {
+      "title": "Skimmers",
+      "slug": "skimmers",
       "folderPath": "nature/fauna/creatures",
       "isFolder": false,
-      "url": "/pages/nature/fauna/creatures/skullhound/"
+      "url": "/pages/nature/fauna/creatures/skimmers/"
     },
-    "nature/fauna/creatures/weaver": {
-      "title": "Weaver",
-      "slug": "weaver",
+    "nature/fauna/creatures/skullhounds": {
+      "title": "Skullhounds",
+      "slug": "skullhounds",
       "folderPath": "nature/fauna/creatures",
       "isFolder": false,
-      "url": "/pages/nature/fauna/creatures/weaver/"
+      "url": "/pages/nature/fauna/creatures/skullhounds/"
+    },
+    "nature/fauna/creatures/weavers": {
+      "title": "Weavers",
+      "slug": "weavers",
+      "folderPath": "nature/fauna/creatures",
+      "isFolder": false,
+      "url": "/pages/nature/fauna/creatures/weavers/"
     },
     "nature/fauna/sapients/altyrs": {
       "title": "Altyrs",
@@ -988,9 +1016,10 @@
       "hubpage": null,
       "children": [
         "locations/islands",
+        "locations/mountains",
         "locations/regions",
         "locations/ruins",
-        "locations/seas"
+        "locations/water_features"
       ]
     },
     "locations/islands": {
@@ -1000,6 +1029,13 @@
         "locations/islands/okanu"
       ]
     },
+    "locations/mountains": {
+      "title": "Mountains",
+      "hubpage": null,
+      "children": [
+        "locations/mountains/lost_mountains"
+      ]
+    },
     "locations/regions": {
       "title": "Regions",
       "hubpage": null,
@@ -1007,7 +1043,8 @@
         "locations/regions/eastern_echoes",
         "locations/regions/lost_valley",
         "locations/regions/ruined_lands",
-        "locations/regions/sandsea"
+        "locations/regions/sandsea",
+        "locations/regions/western_wastes"
       ]
     },
     "locations/ruins": {
@@ -1017,11 +1054,12 @@
         "locations/ruins/pallium"
       ]
     },
-    "locations/seas": {
-      "title": "Seas",
+    "locations/water_features": {
+      "title": "Water Features",
       "hubpage": null,
       "children": [
-        "locations/seas/shadowed_sea"
+        "locations/water_features/shadowed_sea",
+        "locations/water_features/shattered_strait"
       ]
     },
     "nature": {
@@ -1047,12 +1085,13 @@
       "children": [
         "nature/fauna/creatures/bloodbreath",
         "nature/fauna/creatures/great_serpents",
-        "nature/fauna/creatures/lumberclaw",
-        "nature/fauna/creatures/needleback",
-        "nature/fauna/creatures/ripper",
-        "nature/fauna/creatures/skimmer",
-        "nature/fauna/creatures/skullhound",
-        "nature/fauna/creatures/weaver"
+        "nature/fauna/creatures/lumberclaws",
+        "nature/fauna/creatures/mimics",
+        "nature/fauna/creatures/needlebacks",
+        "nature/fauna/creatures/rippers",
+        "nature/fauna/creatures/skimmers",
+        "nature/fauna/creatures/skullhounds",
+        "nature/fauna/creatures/weavers"
       ]
     },
     "nature/fauna/sapients": {

@@ -16,7 +16,7 @@
 	    <h6>Demographics</h6>
 	    <div class="infobox-row"><span class="label">Ancestry:</span><span class="value">Honeybadger-Kin</span></div>
 	    <div class="infobox-row"><span class="label">Background:</span><span class="value"> Lawyer</span></div>
-	    <div class="infobox-row"><span class="label">Culture:</span><span class="value"><a href="obsidian://open?vault=Obsidian&file=Locations%2FSeas%2FShadowed%20Sea">Shadowed Sea</a></span></div>
+	    <div class="infobox-row"><span class="label">Culture:</span><span class="value"><a href="obsidian://open?vault=Obsidian&file=Locations%2FWater%20Features%2FShadowed%20Sea">Shadowed Sea</a></span></div>
 	  </div>
 	  <div class="infobox-section">
 	    <h6>Relationships</h6>

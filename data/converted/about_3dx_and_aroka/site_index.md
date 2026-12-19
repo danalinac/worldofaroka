@@ -11,8 +11,12 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a> | 2026-12-19 | Locations, Mountains |
+| <a href="/pages/locations/regions/western_wastes/" class="internal-link">Western Wastes</a> | 2026-12-19 | Locations, Regions |
+| <a href="/pages/locations/water_features/shattered_strait/" class="internal-link">Shattered Strait</a> | 2026-12-19 | Locations, Water Features |
 | <a href="/pages/locations/regions/lost_valley/" class="internal-link">Lost Valley</a> | 2026-12-18 | Locations, Regions |
 | <a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a> | 2026-12-18 | Locations, Ruins |
+| <a href="/pages/nature/fauna/creatures/mimics/" class="internal-link">Mimics</a> | 2026-12-18 | Nature, Fauna, Creatures |
 | <a href="/pages/culture/common_tongue/" class="internal-link">Common Tongue</a> | 2026-12-17 | Culture |
 | <a href="/pages/nature/phenomena/firefalls/" class="internal-link">Firefalls</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/the_beyond/" class="internal-link">The Beyond</a> | 2026-12-17 | Nature, Phenomena |
@@ -40,7 +44,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/nature/phenomena/voidfall/" class="internal-link">Voidfall</a> | 2026-11-09 | Nature, Phenomena |
 | <a href="/pages/organizations/consortium/" class="internal-link">Consortium</a> | 2026-11-09 | Organizations |
 | <a href="/pages/nature/phenomena/shard/" class="internal-link">Shard</a> | 2026-11-06 | Nature, Phenomena |
-| <a href="/pages/locations/seas/shadowed_sea/" class="internal-link">Shadowed Sea</a> | 2026-11-05 | Locations, Seas |
+| <a href="/pages/locations/water_features/shadowed_sea/" class="internal-link">Shadowed Sea</a> | 2026-11-05 | Locations, Water Features |
 | <a href="/pages/locations/regions/ruined_lands/" class="internal-link">Ruined Lands</a> | 2026-11-04 | Locations, Regions |
 | <a href="/pages/locations/regions/sandsea/" class="internal-link">Sandsea</a> | 2026-11-04 | Locations, Regions |
 | <a href="/pages/locations/regions/eastern_echoes/" class="internal-link">Eastern Echoes</a> | 2026-11-03 | Locations, Regions |
@@ -62,11 +66,11 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/technology/scoutskin/" class="internal-link">Scoutskin</a> | 2026-10-19 | Technology |
 | <a href="/pages/technology/skyfarers/" class="internal-link">Skyfarers</a> | 2026-10-19 | Technology |
 | <a href="/pages/nature/fauna/creatures/great_serpents/" class="internal-link">Great Serpents</a> | 2026-10-11 | Nature, Fauna, Creatures |
-| <a href="/pages/nature/fauna/creatures/lumberclaw/" class="internal-link">Lumberclaw</a> | 2026-10-11 | Nature, Fauna, Creatures |
-| <a href="/pages/nature/fauna/creatures/needleback/" class="internal-link">Needleback</a> | 2026-10-11 | Nature, Fauna, Creatures |
-| <a href="/pages/nature/fauna/creatures/skimmer/" class="internal-link">Skimmer</a> | 2026-10-11 | Nature, Fauna, Creatures |
-| <a href="/pages/nature/fauna/creatures/skullhound/" class="internal-link">Skullhound</a> | 2026-10-11 | Nature, Fauna, Creatures |
-| <a href="/pages/nature/fauna/creatures/weaver/" class="internal-link">Weaver</a> | 2026-10-11 | Nature, Fauna, Creatures |
+| <a href="/pages/nature/fauna/creatures/lumberclaws/" class="internal-link">Lumberclaws</a> | 2026-10-11 | Nature, Fauna, Creatures |
+| <a href="/pages/nature/fauna/creatures/needlebacks/" class="internal-link">Needlebacks</a> | 2026-10-11 | Nature, Fauna, Creatures |
+| <a href="/pages/nature/fauna/creatures/skimmers/" class="internal-link">Skimmers</a> | 2026-10-11 | Nature, Fauna, Creatures |
+| <a href="/pages/nature/fauna/creatures/skullhounds/" class="internal-link">Skullhounds</a> | 2026-10-11 | Nature, Fauna, Creatures |
+| <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link">Weavers</a> | 2026-10-11 | Nature, Fauna, Creatures |
 | <a href="/pages/nature/flora/chokevine/" class="internal-link">Chokevine</a> | 2026-10-11 | Nature, Flora |
 | <a href="/pages/nature/flora/pureroot/" class="internal-link">Pureroot</a> | 2026-10-11 | Nature, Flora |
 | <a href="/pages/nature/flora/treehome/" class="internal-link">Treehome</a> | 2026-10-11 | Nature, Flora |
@@ -77,7 +81,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/technology/veil_sight_devices/" class="internal-link">Veil-Sight Devices</a> | 2026-10-04 | Technology |
 | <a href="/pages/technology/waveroots/" class="internal-link">Waveroots</a> | 2026-10-04 | Technology |
 | <a href="/pages/nature/fauna/creatures/bloodbreath/" class="internal-link">Bloodbreath</a> | 2026-09-27 | Nature, Fauna, Creatures |
-| <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Ripper</a> | 2026-09-27 | Nature, Fauna, Creatures |
+| <a href="/pages/nature/fauna/creatures/rippers/" class="internal-link">Rippers</a> | 2026-09-27 | Nature, Fauna, Creatures |
 | <a href="/pages/nature/phenomena/gaunt/" class="internal-link">Gaunt</a> | 2026-09-27 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/layers_of_aroka/" class="internal-link">Layers of Aroka</a> | 2026-09-27 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/shadows_of_the_ancients/" class="internal-link">Shadows of the Ancients</a> | 2026-09-27 | Nature, Phenomena |
@@ -110,7 +114,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows/" class="internal-link">MOTFW 06. Webs and Shadows</a> | 2026-08-24 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic/" class="internal-link">MOTFW 07. Dark City, Dark magic</a> | 2026-08-24 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar/" class="internal-link">MOTFW 08. Siege on the Pillar</a> | 2026-08-24 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
-| <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains/" class="internal-link">MOTFW 02. Into the Lost Mountains</a> | 2026-08-23 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
+| <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains/" class="internal-link">MOTFW 02. Into the Lost Mountains</a>]] | 2026-08-23 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth/" class="internal-link">MOTFW 03. The Crumbling Labyrinth</a> | 2026-08-23 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf/" class="internal-link">MOTFW 01. Welcome to the Wharf</a> | 2026-08-22 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |
 | <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> | 2026-08-21 | Campaigns, <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> |

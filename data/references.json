@@ -88,20 +88,24 @@
       "history/ages/age_of_war",
       "history/calendars",
       "locations/islands/okanu",
+      "locations/mountains/lost_mountains",
       "locations/regions/eastern_echoes",
       "locations/regions/lost_valley",
       "locations/regions/ruined_lands",
       "locations/regions/sandsea",
+      "locations/regions/western_wastes",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
+      "locations/water_features/shattered_strait",
       "nature/fauna/creatures/bloodbreath",
       "nature/fauna/creatures/great_serpents",
-      "nature/fauna/creatures/lumberclaw",
-      "nature/fauna/creatures/needleback",
-      "nature/fauna/creatures/ripper",
-      "nature/fauna/creatures/skimmer",
-      "nature/fauna/creatures/skullhound",
-      "nature/fauna/creatures/weaver",
+      "nature/fauna/creatures/lumberclaws",
+      "nature/fauna/creatures/mimics",
+      "nature/fauna/creatures/needlebacks",
+      "nature/fauna/creatures/rippers",
+      "nature/fauna/creatures/skimmers",
+      "nature/fauna/creatures/skullhounds",
+      "nature/fauna/creatures/weavers",
       "nature/fauna/sapients/altyrs",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
@@ -345,11 +349,12 @@
       "characters/tyche",
       "history/ages/age_of_divinity",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/regions/lost_valley",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
-      "nature/fauna/creatures/ripper",
-      "nature/fauna/creatures/weaver",
+      "locations/water_features/shadowed_sea",
+      "nature/fauna/creatures/rippers",
+      "nature/fauna/creatures/weavers",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/scourge",
       "nature/fauna/sapients/var_yn",
@@ -390,6 +395,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
       "organizations/last_hope"
     ]
@@ -405,8 +411,10 @@
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/islands/okanu",
+      "locations/mountains/lost_mountains",
       "locations/regions/sandsea",
       "locations/ruins/pallium",
+      "locations/water_features/shattered_strait",
       "nature/phenomena/gaunt",
       "nature/phenomena/voidfall",
       "technology/seafarers",
@@ -428,6 +436,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/regions/sandsea",
       "locations/ruins/pallium",
       "nature/phenomena/firefalls",
@@ -451,6 +460,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
       "technology/the_decanter"
     ],
@@ -471,8 +481,9 @@
       "characters/serqet",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
-      "nature/fauna/creatures/ripper",
+      "nature/fauna/creatures/rippers",
       "organizations/last_hope"
     ],
     "in": [
@@ -492,6 +503,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
@@ -515,6 +527,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "nature/phenomena/firefalls",
       "organizations/last_hope"
     ],
@@ -534,7 +547,8 @@
       "characters/jack",
       "characters/perry",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "nature/fauna/creatures/weaver",
+      "locations/mountains/lost_mountains",
+      "nature/fauna/creatures/weavers",
       "organizations/last_hope"
     ],
     "in": [
@@ -553,7 +567,9 @@
       "characters/jack",
       "characters/perry",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "nature/fauna/creatures/weaver",
+      "locations/mountains/lost_mountains",
+      "nature/fauna/creatures/mimics",
+      "nature/fauna/creatures/weavers",
       "organizations/last_hope"
     ],
     "in": [
@@ -573,6 +589,7 @@
       "characters/jack",
       "characters/perry",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "nature/fauna/sapients/dryn",
       "organizations/last_hope"
     ],
@@ -594,6 +611,7 @@
       "characters/jack",
       "characters/perry",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "organizations/last_hope"
     ],
     "in": [
@@ -615,6 +633,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/three_suns",
@@ -637,6 +656,7 @@
       "characters/jack",
       "characters/perry",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "nature/fauna/sapients/dryn",
       "organizations/last_hope"
     ],
@@ -658,6 +678,8 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
+      "nature/fauna/creatures/bloodbreath",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/unknown_ones",
       "nature/phenomena/voidfall",
@@ -683,6 +705,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/unknown_ones",
@@ -692,8 +715,7 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
-      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
-      "nature/phenomena/layers_of_aroka"
+      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley": {
@@ -706,6 +728,7 @@
       "characters/jack",
       "characters/perry",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
@@ -730,6 +753,7 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/scourge"
     ],
@@ -751,7 +775,8 @@
       "characters/perry",
       "characters/serqet",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "locations/seas/shadowed_sea",
+      "locations/mountains/lost_mountains",
+      "locations/water_features/shadowed_sea",
       "organizations/knights_of_the_scroll",
       "organizations/last_hope",
       "technology/the_decanter"
@@ -774,8 +799,9 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/firefalls",
@@ -802,8 +828,9 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea"
+      "locations/water_features/shadowed_sea"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -824,7 +851,8 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "locations/seas/shadowed_sea"
+      "locations/mountains/lost_mountains",
+      "locations/water_features/shadowed_sea"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -844,8 +872,9 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/phenomena/layers_of_aroka"
     ],
     "in": [
@@ -867,9 +896,10 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
-      "nature/fauna/creatures/ripper"
+      "locations/water_features/shadowed_sea",
+      "nature/fauna/creatures/rippers"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -889,7 +919,8 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "locations/seas/shadowed_sea"
+      "locations/mountains/lost_mountains",
+      "locations/water_features/shadowed_sea"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -909,8 +940,9 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea"
+      "locations/water_features/shadowed_sea"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -930,8 +962,9 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/fauna/sapients/var_yn"
     ],
     "in": [
@@ -951,8 +984,9 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn"
     ],
@@ -967,6 +1001,7 @@
       "3dx_dice_system/3dx_dice_system",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/regions/lost_valley",
       "locations/regions/ruined_lands",
       "locations/ruins/pallium",
@@ -995,7 +1030,7 @@
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
       "locations/regions/lost_valley",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/phenomena/firefalls",
       "nature/phenomena/the_beyond",
       "organizations/knights_of_the_scroll",
@@ -1044,7 +1079,7 @@
       "history/ages/age_of_divinity",
       "locations/regions/lost_valley",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/the_beyond",
       "organizations/knights_of_the_scroll",
@@ -1110,8 +1145,9 @@
       "characters/serqet",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/regions/lost_valley",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/phenomena/the_beyond"
     ],
     "in": [
@@ -1155,6 +1191,7 @@
       "characters/serqet",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/regions/sandsea",
       "locations/ruins/pallium",
       "organizations/fountain_of_purity",
@@ -1253,6 +1290,7 @@
       "characters/tyche",
       "culture/common_tongue",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/regions/lost_valley",
       "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
@@ -1309,6 +1347,7 @@
       "characters/perry",
       "characters/tyche",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/regions/sandsea",
       "locations/ruins/pallium",
       "nature/phenomena/layers_of_aroka",
@@ -1352,7 +1391,7 @@
       "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/regions/lost_valley",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/phenomena/firefalls",
       "nature/phenomena/the_beyond"
     ],
@@ -1435,9 +1474,10 @@
       "culture/common_tongue",
       "history/ages/age_of_healing",
       "history/ages/age_of_ice",
+      "locations/mountains/lost_mountains",
       "locations/regions/lost_valley",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/fauna/sapients/altyrs",
       "nature/phenomena/firefalls",
       "organizations/knights_of_the_scroll",
@@ -1478,7 +1518,7 @@
       "history/ages/age_of_reclamation/age_of_reclamation",
       "history/calendars",
       "locations/regions/ruined_lands",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/firefalls",
       "nature/phenomena/shard",
@@ -1570,6 +1610,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/layers_of_aroka",
@@ -1635,6 +1676,57 @@
       "technology/seafarers"
     ]
   },
+  "locations/mountains/lost_mountains": {
+    "out": [
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "history/ages/age_of_divinity",
+      "locations/ruins/pallium",
+      "locations/water_features/shadowed_sea",
+      "locations/water_features/shattered_strait"
+    ],
+    "in": [
+      "about_3dx_and_aroka/site_index",
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
+      "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
+      "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
+      "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
+      "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
+      "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
+      "campaigns/mantle_of_the_fallen_world/motfw_09_the_battle_of_blood",
+      "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
+      "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
+      "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
+      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
+      "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
+      "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
+      "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
+      "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
+      "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
+      "campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns",
+      "campaigns/mantle_of_the_fallen_world/motfw_22_outnumbered_and_out_legged",
+      "campaigns/mantle_of_the_fallen_world/motfw_23_revenge",
+      "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
+      "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
+      "campaigns/remnants_of_hope/remnants_of_hope",
+      "characters/chappel",
+      "characters/jack",
+      "characters/perry",
+      "characters/serqet",
+      "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "locations/regions/lost_valley",
+      "locations/regions/ruined_lands",
+      "locations/ruins/pallium",
+      "locations/water_features/shadowed_sea",
+      "organizations/last_hope",
+      "technology/the_decanter"
+    ]
+  },
   "locations/regions/eastern_echoes": {
     "out": [
       "nature/fauna/sapients/scourge",
@@ -1650,6 +1742,7 @@
       "campaigns/echoes_of_the_empire/eote_05_strange_foes_and_friends",
       "campaigns/echoes_of_the_empire/eote_postmortem",
       "characters/kagbar",
+      "locations/regions/western_wastes",
       "organizations/scyonic_imperium"
     ]
   },
@@ -1657,6 +1750,7 @@
     "out": [
       "history/ages/age_of_divinity",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
       "nature/fauna/sapients/dryn",
       "nature/phenomena/layers_of_aroka"
@@ -1676,6 +1770,8 @@
     "out": [
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
+      "locations/water_features/shattered_strait",
       "nature/phenomena/gaunt"
     ],
     "in": [
@@ -1696,11 +1792,21 @@
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
       "characters/jack",
       "characters/serqet",
-      "nature/fauna/creatures/skimmer",
+      "nature/fauna/creatures/skimmers",
       "organizations/braided_tribes",
       "technology/ridgecloaks",
       "technology/skyfarers",
       "technology/the_decanter"
+    ]
+  },
+  "locations/regions/western_wastes": {
+    "out": [
+      "locations/regions/eastern_echoes",
+      "organizations/scyonic_imperium"
+    ],
+    "in": [
+      "about_3dx_and_aroka/site_index",
+      "organizations/scyonic_imperium"
     ]
   },
   "locations/ruins/pallium": {
@@ -1708,6 +1814,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "history/ages/age_of_divinity",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/firefalls"
     ],
@@ -1736,15 +1843,17 @@
       "characters/serqet",
       "characters/tyche",
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "locations/mountains/lost_mountains",
       "locations/regions/lost_valley",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "organizations/last_hope"
     ]
   },
-  "locations/seas/shadowed_sea": {
+  "locations/water_features/shadowed_sea": {
     "out": [
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
       "nature/phenomena/firefalls",
       "nature/phenomena/layers_of_aroka",
@@ -1766,7 +1875,21 @@
       "characters/ahgythah",
       "characters/athyna",
       "characters/chappel",
-      "characters/tyche"
+      "characters/tyche",
+      "locations/mountains/lost_mountains"
+    ]
+  },
+  "locations/water_features/shattered_strait": {
+    "out": [
+      "nature/phenomena/gaunt",
+      "nature/phenomena/layers_of_aroka"
+    ],
+    "in": [
+      "about_3dx_and_aroka/site_index",
+      "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
+      "locations/mountains/lost_mountains",
+      "locations/regions/ruined_lands",
+      "organizations/last_hope"
     ]
   },
   "nature/fauna/creatures/bloodbreath": {
@@ -1774,7 +1897,8 @@
       "nature/phenomena/layers_of_aroka"
     ],
     "in": [
-      "about_3dx_and_aroka/site_index"
+      "about_3dx_and_aroka/site_index",
+      "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar"
     ]
   },
   "nature/fauna/creatures/great_serpents": {
@@ -1784,19 +1908,29 @@
       "locations/regions/sandsea"
     ]
   },
-  "nature/fauna/creatures/lumberclaw": {
+  "nature/fauna/creatures/lumberclaws": {
     "out": [],
     "in": [
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "nature/fauna/creatures/needleback": {
+  "nature/fauna/creatures/mimics": {
+    "out": [
+      "nature/phenomena/the_beyond",
+      "nature/phenomena/unknown_ones"
+    ],
+    "in": [
+      "about_3dx_and_aroka/site_index",
+      "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic"
+    ]
+  },
+  "nature/fauna/creatures/needlebacks": {
     "out": [],
     "in": [
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "nature/fauna/creatures/ripper": {
+  "nature/fauna/creatures/rippers": {
     "out": [],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -1805,7 +1939,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns"
     ]
   },
-  "nature/fauna/creatures/skimmer": {
+  "nature/fauna/creatures/skimmers": {
     "out": [
       "locations/regions/sandsea"
     ],
@@ -1813,13 +1947,13 @@
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "nature/fauna/creatures/skullhound": {
+  "nature/fauna/creatures/skullhounds": {
     "out": [],
     "in": [
       "about_3dx_and_aroka/site_index"
     ]
   },
-  "nature/fauna/creatures/weaver": {
+  "nature/fauna/creatures/weavers": {
     "out": [],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -1975,7 +2109,7 @@
       "history/ages/age_of_reclamation/age_of_reclamation",
       "history/calendars",
       "locations/ruins/pallium",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/shard",
       "nature/phenomena/the_void",
@@ -1995,12 +2129,12 @@
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/remnants_of_hope/remnants_of_hope",
       "characters/perry",
-      "locations/regions/ruined_lands"
+      "locations/regions/ruined_lands",
+      "locations/water_features/shattered_strait"
     ]
   },
   "nature/phenomena/layers_of_aroka": {
     "out": [
-      "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "nature/phenomena/firefalls",
       "nature/phenomena/the_void",
       "nature/phenomena/three_suns",
@@ -2025,7 +2159,8 @@
       "history/calendars",
       "locations/islands/okanu",
       "locations/regions/lost_valley",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
+      "locations/water_features/shattered_strait",
       "nature/fauna/creatures/bloodbreath",
       "nature/phenomena/seasons",
       "nature/phenomena/unknown_ones",
@@ -2092,6 +2227,7 @@
       "characters/perry",
       "characters/serqet",
       "characters/tyche",
+      "nature/fauna/creatures/mimics",
       "nature/phenomena/the_void",
       "nature/phenomena/unknown_ones",
       "technology/veil_sight_devices"
@@ -2148,6 +2284,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
       "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "history/ages/age_of_reclamation/battles_of_the_crumbling_city",
+      "nature/fauna/creatures/mimics",
       "nature/phenomena/layers_of_aroka",
       "organizations/last_hope"
     ]
@@ -2256,7 +2393,9 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "history/ages/age_of_ice",
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/ruins/pallium",
+      "locations/water_features/shattered_strait",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/layers_of_aroka",
@@ -2293,6 +2432,7 @@
       "history/ages/age_of_divinity",
       "history/ages/age_of_ice",
       "locations/regions/eastern_echoes",
+      "locations/regions/western_wastes",
       "nature/fauna/sapients/anthropes",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/scourge",
@@ -2301,7 +2441,8 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "characters/kagbar",
-      "locations/regions/eastern_echoes"
+      "locations/regions/eastern_echoes",
+      "locations/regions/western_wastes"
     ]
   },
   "technology/blastbows": {
@@ -2374,7 +2515,7 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "locations/islands/okanu",
-      "locations/seas/shadowed_sea",
+      "locations/water_features/shadowed_sea",
       "organizations/consortium",
       "organizations/eternal_library",
       "technology/blastbows",
@@ -2397,6 +2538,7 @@
   "technology/the_decanter": {
     "out": [
       "history/ages/age_of_reclamation/age_of_reclamation",
+      "locations/mountains/lost_mountains",
       "locations/regions/sandsea"
     ],
     "in": [
@@ -2444,13 +2586,13 @@
       "characters/ahgythah",
       "characters/athyna",
       "characters/chappel",
-      "characters/jack",
-      "characters/perry",
-      "characters/serqet",
-      "characters/tyche",
       "culture/common_tongue",
+      "locations/mountains/lost_mountains",
       "locations/regions/lost_valley",
+      "locations/regions/western_wastes",
       "locations/ruins/pallium",
+      "locations/water_features/shattered_strait",
+      "nature/fauna/creatures/mimics",
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/firefalls",

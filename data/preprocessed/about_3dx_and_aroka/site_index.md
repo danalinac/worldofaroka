@@ -11,8 +11,12 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Lost Mountains]] | 2026-12-19 | Locations, Mountains |
+| [[Western Wastes]] | 2026-12-19 | Locations, Regions |
+| [[Shattered Strait]] | 2026-12-19 | Locations, Water Features |
 | [[Lost Valley]] | 2026-12-18 | Locations, Regions |
 | [[Pallium]] | 2026-12-18 | Locations, Ruins |
+| [[Mimics]] | 2026-12-18 | Nature, Fauna, Creatures |
 | [[Common Tongue]] | 2026-12-17 | Culture |
 | [[Firefalls]] | 2026-12-17 | Nature, Phenomena |
 | [[The Beyond]] | 2026-12-17 | Nature, Phenomena |
@@ -40,7 +44,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[Voidfall]] | 2026-11-09 | Nature, Phenomena |
 | [[Consortium]] | 2026-11-09 | Organizations |
 | [[Shard]] | 2026-11-06 | Nature, Phenomena |
-| [[Shadowed Sea]] | 2026-11-05 | Locations, Seas |
+| [[Shadowed Sea]] | 2026-11-05 | Locations, Water Features |
 | [[Ruined Lands]] | 2026-11-04 | Locations, Regions |
 | [[Sandsea]] | 2026-11-04 | Locations, Regions |
 | [[Eastern Echoes]] | 2026-11-03 | Locations, Regions |
@@ -62,11 +66,11 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[Scoutskin]] | 2026-10-19 | Technology |
 | [[Skyfarers]] | 2026-10-19 | Technology |
 | [[Great Serpents]] | 2026-10-11 | Nature, Fauna, Creatures |
-| [[Lumberclaw]] | 2026-10-11 | Nature, Fauna, Creatures |
-| [[Needleback]] | 2026-10-11 | Nature, Fauna, Creatures |
-| [[Skimmer]] | 2026-10-11 | Nature, Fauna, Creatures |
-| [[Skullhound]] | 2026-10-11 | Nature, Fauna, Creatures |
-| [[Weaver]] | 2026-10-11 | Nature, Fauna, Creatures |
+| [[Lumberclaws]] | 2026-10-11 | Nature, Fauna, Creatures |
+| [[Needlebacks]] | 2026-10-11 | Nature, Fauna, Creatures |
+| [[Skimmers]] | 2026-10-11 | Nature, Fauna, Creatures |
+| [[Skullhounds]] | 2026-10-11 | Nature, Fauna, Creatures |
+| [[Weavers]] | 2026-10-11 | Nature, Fauna, Creatures |
 | [[Chokevine]] | 2026-10-11 | Nature, Flora |
 | [[Pureroot]] | 2026-10-11 | Nature, Flora |
 | [[Treehome]] | 2026-10-11 | Nature, Flora |
@@ -77,7 +81,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[Veil-Sight Devices]] | 2026-10-04 | Technology |
 | [[Waveroots]] | 2026-10-04 | Technology |
 | [[Bloodbreath]] | 2026-09-27 | Nature, Fauna, Creatures |
-| [[Ripper]] | 2026-09-27 | Nature, Fauna, Creatures |
+| [[Rippers]] | 2026-09-27 | Nature, Fauna, Creatures |
 | [[Gaunt]] | 2026-09-27 | Nature, Phenomena |
 | [[Layers of Aroka]] | 2026-09-27 | Nature, Phenomena |
 | [[Shadows of the Ancients]] | 2026-09-27 | Nature, Phenomena |
@@ -110,7 +114,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[MOTFW 06. Webs and Shadows]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 07. Dark City, Dark magic]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 08. Siege on the Pillar]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
-| [[MOTFW 02. Into the Lost Mountains]] | 2026-08-23 | Campaigns, [[Mantle of the Fallen World]] |
+| [[MOTFW 02. Into the [[Lost Mountains]]]] | 2026-08-23 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 03. The Crumbling Labyrinth]] | 2026-08-23 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 01. Welcome to the Wharf]] | 2026-08-22 | Campaigns, [[Mantle of the Fallen World]] |
 | [[Mantle of the Fallen World]] | 2026-08-21 | Campaigns, [[Mantle of the Fallen World]] |

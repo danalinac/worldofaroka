@@ -24,13 +24,13 @@ The Level is whatever is considered the baseline elevation for the region. If ne
 
 ### The Shallows
 
-The Shallows refers to both underground and underwater regions. For the former, there is not an official depth that separates the Shallows <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths/" class="internal-link">from the Depths</a>, but if it would take less than a day's worth of travel before encountering sunlight again, one is considered to be in the Shallows.
+The Shallows refers to both underground and underwater regions. For the former, there is not an official depth that separates the Shallows from the Depths, but if it would take less than a day's worth of travel before encountering sunlight again, one is considered to be in the Shallows.
 
 For water, the Shallows is limited to how deep sunlight can reach on a bright day and with normal visibility for that body of water.
 
 ### The Depths
 
-The Depths of the Aroka are reached if it would take more than a day's travel to see sunlight again. The Depths of the sea are reached when one can no longer see any sunlight on a bright day. In either case, there is often little interaction between what lives above and below the Depths, with those that live beneath it in the frigid darkness, called Deep Folk, being considered monstrous by those that live above. The creatures that dwell in this region are often lethal hunters and have inspired many a nightmarish tale, but the worst of which, by far, are the <a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Unknown Ones</a>|Reapers]], which spend the majority of the year in the Depths, only venturing closer to the surface during times when sunlight is scarce, particularly during the <a href="/pages/nature/phenomena/voidfall/" class="internal-link">Voidfall</a>.
+The Depths of the Aroka are reached if it would take more than a day's travel to see sunlight again. The Depths of the sea are reached when one can no longer see any sunlight on a bright day. In either case, there is often little interaction between what lives above and below the Depths, with those that live beneath it in the frigid darkness, called Deep Folk, being considered monstrous by those that live above. The creatures that dwell in this region are often lethal hunters and have inspired many a nightmarish tale, but the worst of which, by far, are the <a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Reapers</a>, which spend the majority of the year in the Depths, only venturing closer to the surface during times when sunlight is scarce, particularly during the <a href="/pages/nature/phenomena/voidfall/" class="internal-link">Voidfall</a>.
 
 ### The Underworld
 

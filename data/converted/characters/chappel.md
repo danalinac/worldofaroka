@@ -8,7 +8,7 @@
 	<div class="infobox-section">
 	    <h6>Biography</h6>
 	    <div class="infobox-row"><span class="label">Birth Date:</span><span class="value"> <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 520-2-60</span></div>
-	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">A forest near the Lost Mountains</span></div>
+	    <div class="infobox-row"><span class="label">Birth Place:</span><span class="value">A forest near the <a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a></span></div>
 	    <div class="infobox-row"><span class="label">Death Date:</span><span class="value">Beyond <a href="/pages/nature/phenomena/the_beyond/" class="internal-link">the Veil</a></span></div>
 	    <div class="infobox-row"><span class="label">Death Place:</span><span class="value">Beyond <a href="/pages/nature/phenomena/the_beyond/" class="internal-link">the Veil</a></span></div>
 	  </div>
@@ -34,7 +34,7 @@
 
 Chappel was a Horse-Kin born with an eye for beauty and remarkably little concern for where that eye might lead her. From a young age, she was fascinated by color, not merely wearing it, but making it. Flowers became pastes, stones became powders, and strange fungi became dubious brews, all in pursuit of new pigments to work into her hair and mane. Where others might have worried about more practical concerns, Chappel could be occupied for considerable time deciding whether a particular shade of pink was really doing her justice.
 
-That fascination eventually carried her much farther than intended. Unusual flowers gave way to interesting rocks, interesting rocks to shimmering shells, and by the time Chappel realized she had wandered beyond anything familiar, she had somehow found her way into the <a href="/pages/locations/seas/shadowed_sea/" class="internal-link">Shadowed Sea</a>. Most travelers would have been concerned by this development. Chappel was considerably more interested in all the new colors.
+That fascination eventually carried her much farther than intended. Unusual flowers gave way to interesting rocks, interesting rocks to shimmering shells, and by the time Chappel realized she had wandered beyond anything familiar, she had somehow found her way into the <a href="/pages/locations/water_features/shadowed_sea/" class="internal-link">Shadowed Sea</a>. Most travelers would have been concerned by this development. Chappel was considerably more interested in all the new colors.
 
 There she encountered a group of adventurers who seemed nearly as out of place as she was and promptly decided they were her friends. The possibility that these strangers might mean her harm apparently did not warrant consideration. What Chappel lacked in caution she compensated for with enthusiasm, curiosity, and a surprising talent for violence whenever someone made it sufficiently clear that friendship was no longer an option. Her wandering eye noticed details others overlooked, while her habit of investigating whatever caught her attention occasionally produced discoveries that more disciplined explorers might have passed by.
 

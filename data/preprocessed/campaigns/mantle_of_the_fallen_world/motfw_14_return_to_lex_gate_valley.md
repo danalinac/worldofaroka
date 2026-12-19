@@ -2,7 +2,7 @@
 ### <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMantle%20of%20the%20Fallen%20World">Mantle of the Fallen World</a> Session 14
 ---
 
-#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20From%20the%20Depths">MOTFW 13. <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20From%20the%20Depths">From <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FLayers%20of%20Aroka">the Depths</a></a></a>
+#### Previous Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2013.%20From%20the%20Depths">MOTFW 13. From <a href="obsidian://open?vault=Obsidian&file=Nature%2FPhenomena%2FLayers%20of%20Aroka">the Depths</a></a>
 
 
 ---
@@ -22,7 +22,7 @@
   <div class=infobox-section>
     <h6>Locations</h6>
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains</span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>The Crumbling City, Lex-Gate Valley</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>The Pillar</span></div>
   </div>
@@ -34,7 +34,7 @@
 
 Following the Destruction of the pillar, the party accompanied those that survived back to Sanctum where they spent four days recovering from their injuries. During this time, they discussed the future of the [[Last Hope]]. The Destruction of the pillar had Destabilized the entirety of the Crumbling City. The sounds of crumbled earth echoed throughout the Labyrinth nearly nonstop as both the ceiling and floor of the region around where the pillar once stood broke away and disappeared into the ever-growing chasms below. How far this Destruction would spread was unknown, but it was clear that the Labyrinth was far more dangerous than it had ever been before, even with it being devoid of the Deep-Folk Sect, and others monsters that once dominated it.
 
-While a small group within Sanctum wished to remain there and try their luck, most believed that departing the Labyrinth was the best course of action. The party had already agreed to fulfill their contract with the [[Dryn]] of Lex-Gate Valley by returning Cas Twyn and what remained of her escort to their home. Ton also desired to return with them, seeing the Gate as a new opportunity to expand her knowledge and test her skills. An additional twenty members of the [[Last Hope]] elected to travel with them, understanding that the [[Dryn]] of Lex-Gate would likely treat them as outsiders for quite some time. The remainder of the population began to make plans for leaving the Labyrinth through one of the many possible exits, hoping to escape the Lost Mountains entirely.
+While a small group within Sanctum wished to remain there and try their luck, most believed that departing the Labyrinth was the best course of action. The party had already agreed to fulfill their contract with the [[Dryn]] of Lex-Gate Valley by returning Cas Twyn and what remained of her escort to their home. Ton also desired to return with them, seeing the Gate as a new opportunity to expand her knowledge and test her skills. An additional twenty members of the [[Last Hope]] elected to travel with them, understanding that the [[Dryn]] of Lex-Gate would likely treat them as outsiders for quite some time. The remainder of the population began to make plans for leaving the Labyrinth through one of the many possible exits, hoping to escape the [[Lost Mountains]] entirely.
 
 ##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-39
 

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Western Wastes — WORLD OF AROKA</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Site CSS (your Obsidian CSS will be merged here) -->
+    <link rel="stylesheet" href="/assets/css/site.css">
+
+    <!-- Resize handles -->
+    <script type="module" src="/assets/js/resizeHandles.js"></script>
+</head>
+
+<body>
+
+    <!-- ⭐ LOAD FAILURE WARNING (initially hidden) -->
+    <div id="load-error" style="
+        display:none;
+        background:#300;
+        color:#fff;
+        padding:1rem;
+        border:2px solid #900;
+        margin:1rem;
+        font-size:1.1rem;
+        max-width:800px;
+        margin-left:auto;
+        margin-right:auto;
+        border-radius:6px;
+    ">
+        <strong>Something didn’t load correctly.</strong><br>
+        If the page looks broken or incomplete, please email me at
+        <a href="mailto:daniel@yourdomain.com" style="color:#ffb;">daniel@yourdomain.com</a>
+        so I can fix it.
+    </div>
+    <!-- ⭐ END WARNING BLOCK -->
+
+    <div id="arcane-sparks"></div>
+    <div id="bottom-glow"></div>
+
+    <!-- HEADER -->
+    <header id="site-header">
+        <div id="header-left">
+            <button id="toggle-index" class="header-icon" aria-label="Toggle Index Pane">🔍</button>
+        </div>
+
+        <nav id="header-links">
+            <button id="toggle-references" class="header-icon" aria-label="Toggle Reference Pane">📜</button>
+        </nav>
+    </header>
+
+    <!-- LEFT SIDEBAR -->
+    <aside id="left-sidebar">
+        <div id="index-pane"></div>
+    </aside>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside id="right-sidebar">
+        <div id="reference-pane">
+            <div id="reference-header">References</div>
+            <div id="reference-list"></div>
+        </div>
+    </aside>
+
+    <!-- MAP PANE -->
+    <section id="map-pane">
+        <div id="map-container"></div>
+    </section>
+    <div id="map-resize-handle" class="resize-handle-horizontal"></div>
+
+    <!-- WEB PANE -->
+    <section id="web-pane">
+        <div id="graph-container"></div>
+    </section>
+    <div id="web-resize-handle" class="resize-handle-horizontal"></div>
+
+    <!-- FOOTER -->
+    <footer id="bottom-bar">
+        <button id="map-toggle" class="pane-toggle" aria-label="Toggle Map Pane">🧭</button>
+
+        <div id="bottom-copyright">
+            © 2026 Daniel J. Leitch. All rights reserved.
+            The 3dX Dice System and the World of Aroka are original creations
+            protected under U.S. and international copyright law.
+        </div>
+
+        <button id="web-toggle" class="pane-toggle" aria-label="Toggle Web Pane">🕸️</button>
+    </footer>
+
+    <!-- MAIN CONTENT -->
+    <main id="content-pane">
+        <div id="title-block">
+            <a id="site-title" data-text="WOrlD Of ArOkA" href="/">WOrlD Of ArOkA</a>
+        </div>
+
+        <div id="scroll-region">
+            <div id="scroll-wrapper" class="markdown-preview-view">
+                <div class="markdown-preview-sizer">
+                    <h1>The Western Wastes</h1>
+<hr>
+<p>Along the western reaches of Roa lay the ruins of a once-prosperous region of the Ryan Empire, devastated during the First Firefall and never reclaimed by the natural world. Where other lands, such as the <a href="/pages/locations/regions/eastern_echoes/" class="internal-link">Eastern Echoes</a>, gradually recovered from the calamity, the Western Wastes remained a landscape of ash, shattered monuments, and lingering magical disturbances. Even centuries later, the remnants of its former splendor stood amid a wilderness where the familiar laws of nature seemed to hold little authority.</p>
+<p>Those who ventured into the Wastes and returned described a landscape as beautiful as it was unsettling. Tendrils of arcane energy wound through the ash like luminous serpents, fragments of stone and ancient masonry drifted through the air, and the skeletal remains of forgotten machines stirred without any visible cause. Among the ruins, travelers sometimes heard voices, music, and other sounds that seemed impossibly out of place, as though the lives once lived there had left impressions upon the land itself.</p>
+<p>Despite these dangers, the <a href="/pages/organizations/scyonic_imperium/" class="internal-link">Scyonic Imperium</a> continued to dispatch expeditions across the Sunken Shores, seeking artifacts, forgotten knowledge, and the extraordinary powers believed to linger among the ruins. Some vessels were lost to the treacherous waters, while others reached the Wastes only for their crews to disappear without explanation. Those who returned often carried valuable discoveries, though their accounts offered little certainty about what had happened to the expeditions that did not.</p>
+<p>Of particular concern were reports from experienced explorers who claimed that the disturbances were becoming increasingly frequent and unpredictable. Phenomena once confined to particular ruins appeared in unfamiliar places, while previously manageable expeditions encountered dangers unlike those recorded before. Some attributed these changes to the gradual deterioration of ancient enchantments, while others feared that something long dormant beneath the Wastes had begun to stir. Whatever the cause, the region appeared to be growing less predictable with each passing expedition.</p>
+<hr>
+<p>© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.&quot;</p>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Injected JSON blobs -->
+    
+<script id="page-reference-data" type="application/json">
+[{"slug":"locations/regions/eastern_echoes","title":"Eastern Echoes"},{"slug":"organizations/scyonic_imperium","title":"Scyonic Imperium"},{"slug":"about_3dx_and_aroka/site_index","title":"Site Index"}]
+</script>
+
+<script id="page-meta" type="application/json">
+{"slug":"locations/regions/western_wastes"}
+</script>
+
+
+    <!-- Effects -->
+    <script src="/assets/js/effects.js"></script>
+
+    <!-- Unified frontend -->
+    <script type="module" src="/assets/js/site.js"></script>
+    <link rel="stylesheet" href="/assets/css/obsidian.css">
+
+    <!-- ⭐ FAILURE DETECTION SCRIPT -->
+    <script>
+    window.addEventListener("DOMContentLoaded", () => {
+        // Check for a known element that should always exist if JS + data loaded correctly
+        const referenceData = document.getElementById("page-reference-data");
+
+        if (!referenceData) {
+            // Something failed: show the warning
+            const warn = document.getElementById("load-error");
+            if (warn) warn.style.display = "block";
+        }
+    });
+    </script>
+    <!-- ⭐ END FAILURE DETECTION SCRIPT -->
+
+</body>
+</html>

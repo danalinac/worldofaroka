@@ -1,4 +1,4 @@
-# Into the Lost Mountains
+# Into the <a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a>
 ### <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMantle%20of%20the%20Fallen%20World">Mantle of the Fallen World</a> Session 2
 
 ---
@@ -23,7 +23,7 @@
   <div class=infobox-section>
     <h6>Locations</h6>
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains</span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>Northern Slopes</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>Destroyed Village, Frozen Cliffs, Kendathyl Wharf</span></div>
     <div class=infobox-row><span class=label>Points:</span><span class=value>Ruined Cellar, Unmarked Grave</span></div>
@@ -36,7 +36,7 @@
 
 Ready for whatever was ahead of them, the party set out in the company of two dozen other adventurers. While no animosity existed between the various parties, they all knew that they may come a time where they would need to prioritize their own success, so attempts were made a forging friendships or otherwise fostering familiarity. They traveled along in silence, keeping a respectable distance between each other.
 
-The first day was uneventful as they followed a now well-worn path along the coast. The only obstacles were when runoff from the melting snow of the Lost Mountains washed out parts of the paths, requiring careful steps to avoid slipping and being swept away, likely down an embankment or over a cliff and into the sea. Fortunately, no such incidents occurred. 
+The first day was uneventful as they followed a now well-worn path along the coast. The only obstacles were when runoff from the melting snow of the [[Lost Mountains]] washed out parts of the paths, requiring careful steps to avoid slipping and being swept away, likely down an embankment or over a cliff and into the sea. Fortunately, no such incidents occurred. 
 
 After setting up their respective camps, each party kept their own watch, not trusting the others to not try and sabotage them. During [[Perry|Perry's]] watch, he though he noticed a figure watching them from the treeline. He rose to investigate, but the figure hurried off. It seemed like they had good reason to not trust the others.
 
@@ -48,7 +48,7 @@ That night, [[Perry]] once again spotted detected something moving just out of s
 
 ##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-90
 
-The trail led away from the cliffs, beginning their ascent into the foothills of the Lost Mountains. The warm coastal winds gave way to chilled breezes and patches of snow could be seen in the shade or rocks and trees. The party had worried that their cold weather gear would just be extra weight, but it was clear these items would be crucial to their survival.
+The trail led away from the cliffs, beginning their ascent into the foothills of the [[Lost Mountains]]. The warm coastal winds gave way to chilled breezes and patches of snow could be seen in the shade or rocks and trees. The party had worried that their cold weather gear would just be extra weight, but it was clear these items would be crucial to their survival.
 
 Towards evening, they arrived at a Destroyed village. The Destruction suggested that it had been attacked by some force that fought with blade, claw, and Magic earlier that year, likely one of the first groups to come this way in search of [[Pallium]]. Some locals remained, but they were unwilling to speak with strangers. The party wondered if the damaged cart and its occupants they had passed the day before were from here. Perhaps helping them would have given them some token with which to gain an audience with the locals.
 
@@ -76,7 +76,7 @@ As evening drew near, the party encountered a camp at the base of a tall cliff. 
 
  The party set out at dawn, trudging through the now fully winter landscape. It did not take them long to reach a frozen cliff covered in carvings and scrapes from countless climbers. The dozens of former camp sites around its based suggested that the majority of those seeking [[Pallium]] had come this way. The voice of the parties that had started out with reverberated against the wall of ice as they made their way up its face. Most utilized ropes and climbing gear to aid in their ascent while a few Ancestries more adept at climbing made their way unassisted.
  
-Just as the party was About to join the ascent, the mountain shook violently, shattering the wall of ice and bringing large chunks of earth, ice, snow, and stone onto those standing below. Several members of the party sustained some injuries, but nothing serious. The same could not be said for most members of the otherpParties, especially those that were partway up the cliff face and had no opportunity to get clear of its collapse. The party helped who they could, but many were beyond saving. The survivors set up camp a short distance from the rubble, focusing their efforts on tending to the wounded and determining whether or not they could continue their quest. The party, not wishing to spend the night outside, especially in such close proximity to the dead and those trying to escape it, spotted openings now revealed in the cliff face and carefully climbed into them. To their surprise, it seemed that an ancient underground structure was concealed within the cliff, only now revealed after the ice and much of the surrounding stone had fallen away. Long dark passages of grey stone led deeper into the Lost Mountains, reeking of dust and decay from centuries of abandonment. The party found a room with a single entrance and barricaded themselves in, hoping that another quake would not occur and, if it did, that these structures would fare as well as they had with the first one.
+Just as the party was About to join the ascent, the mountain shook violently, shattering the wall of ice and bringing large chunks of earth, ice, snow, and stone onto those standing below. Several members of the party sustained some injuries, but nothing serious. The same could not be said for most members of the otherpParties, especially those that were partway up the cliff face and had no opportunity to get clear of its collapse. The party helped who they could, but many were beyond saving. The survivors set up camp a short distance from the rubble, focusing their efforts on tending to the wounded and determining whether or not they could continue their quest. The party, not wishing to spend the night outside, especially in such close proximity to the dead and those trying to escape it, spotted openings now revealed in the cliff face and carefully climbed into them. To their surprise, it seemed that an ancient underground structure was concealed within the cliff, only now revealed after the ice and much of the surrounding stone had fallen away. Long dark passages of grey stone led deeper into the [[Lost Mountains]], reeking of dust and decay from centuries of abandonment. The party found a room with a single entrance and barricaded themselves in, hoping that another quake would not occur and, if it did, that these structures would fare as well as they had with the first one.
 
 ---
 

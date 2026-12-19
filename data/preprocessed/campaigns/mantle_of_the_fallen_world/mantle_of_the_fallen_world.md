@@ -19,7 +19,7 @@
   <div class=infobox-section>
     <h6>Key Locations</h6>
     <div class=infobox-row><span class=label>Continent:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains, <a href="obsidian://open?vault=Obsidian&file=Locations%2FSeas%2FShadowed%20Sea">Shadowed Sea</a></span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a>, <a href="obsidian://open?vault=Obsidian&file=Locations%2FWater%20Features%2FShadowed%20Sea">Shadowed Sea</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>The Crumbling City, the Crumbling Labyrinth, Lex-Gate Valley, the <a href="obsidian://open?vault=Obsidian&file=Locations%2FRegions%2FLost%20Valley">Lost Valley</a>, <a href="obsidian://open?vault=Obsidian&file=Locations%2FRuins%2FPallium">Pallium</a>, the Sea of Darkness, the Sea of Light, the Whispering Caverns</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>The Isle of Echoes, Kendathyl Wharf, the Pillar, Sanctum, the Temple of the Dying Light</span></div>
   </div>
@@ -28,7 +28,7 @@
 
 Mantle of the Fallen World was a 25‑session campaign centered on the search for the legendary [[Pallium|Lost City]] of [[Pallium]], believed to have been the technological capital of Aroka during the [[Age of Divinity]]. Ancient accounts described [[Pallium]] as a marvel of science and innovation — a city whose final days during the War of Ashes were marked by desperate attempts to create weapons capable of preventing the world’s destruction. Though those efforts ultimately failed, many believed that remnants of these creations still lay hidden within the city’s ruins.
 
-For centuries, the Lost Mountains remained too treacherous to traverse, preventing meaningful expeditions. Only in the 540th year of the [[Age of Reclamation]] did a new path open, triggering a surge of adventurers, scholars, and representatives from powerful organizations to the Ruined Sea region.
+For centuries, the [[Lost Mountains]] remained too treacherous to traverse, preventing meaningful expeditions. Only in the 540th year of the [[Age of Reclamation]] did a new path open, triggering a surge of adventurers, scholars, and representatives from powerful organizations to the Ruined Sea region.
 
 Among them were three unlikely companions — [[Jack]], [[Serqet]], and [[Perry]] — whose simple expedition into the mountains quickly escalated into a chain of crises. They were hunted through collapsing ruins, entangled in the struggles of Sanctum, drawn into the politics of a hidden [[Dryn]] valley, and cast into [[Layers of Aroka|the depths]] of the [[Shadowed Sea]] where ancient powers stirred.
 
@@ -48,7 +48,7 @@ As factions clashed and long‑dormant powers awakened, the group faced choices 
 | [[MOTFW 24. The Final Fork]] | AOR 542-4-70 | Isle of Echoes, Crab-Kin Temple | Crab-Kin Cultist, The Secret Quill |
 | [[MOTFW 23. Revenge]] | AOR 542-4-67 | Isle of Echoes, Pincer Cavern | Pincers, The Secret Quill |
 | [[MOTFW 22. Outnumbered and Out-Legged]] | AOR 542-4-66 | Isle of Echoes, Pincer Cavern | Pincers, The Secret Quill |
-| [[MOTFW 21. The Whispering Caverns]] | AOR 542-4-65 | Isle of Echoes | [[Ripper|Rippers]], The Secret Quill |
+| [[MOTFW 21. The Whispering Caverns]] | AOR 542-4-65 | Isle of Echoes | [[Rippers]], The Secret Quill |
 | [[MOTFW 20. On the Edge of Darkness]] | AOR 542-4-63 | Edge of Light, Temple of the Dying Lights | Church of the Dying Light, Lightguard |
 | [[MOTFW 19. The Temple of the Dying Light]] | AOR 542-4-61 | Isle of Lights, Temple of the Dying Lights | Church of the Dying Light, Fortune Pursuit |
 | [[MOTFW 18. The Isle of Lights]] | AOR 542-4-59 | Isle of Lights, Shadowed Shores | Fortune Pursuit, Gruffwind Raiders |
@@ -63,11 +63,11 @@ As factions clashed and long‑dormant powers awakened, the group faced choices 
 | [[MOTFW 09. The Battle of Blood]] | AOR 542-4-15 | The Pillar | The [[Last Hope]], Suckers |
 | [[MOTFW 08. Siege on the Pillar]] | AOR 542-4-15 | The Pillar | The [[Last Hope]], Suckers |
 | [[MOTFW 07. Dark City, Dark magic]] | AOR 542-4-09 | The Last Gate | The [[Last Hope]], Suckers |
-| [[MOTFW 06. Webs and Shadows]] | AOR 542-4-06 | Beetle-Kind Fortress, Sanctum, [[Weaver]] Nest | The [[Last Hope]], [[Weaver|Weavers]] |
+| [[MOTFW 06. Webs and Shadows]] | AOR 542-4-06 | Beetle-Kind Fortress, Sanctum, Weaver Nest | The [[Last Hope]], [[Weavers]] |
 | [[MOTFW 05. The Fungal Forest]] | AOR 542-3-98 | The Fungal Forest, Sanctum, Scorpion-Kind Fortress | Fungal-Folk, The [[Last Hope]], Scorpion-Kind |
 | [[MOTFW 04. Befriending the [[Last Hope]]]] | AOR 542-3-95 | Beetle-Kind Fortress, the Crumbling Well, Sanctum | Beetle-Kind, The [[Last Hope]] |
 | [[MOTFW 03. The Crumbling Labyrinth]] | AOR 542-3-94 | Ruined Village, Underground Ruins | Labyrinth Bandits |
-| [[MOTFW 02. Into the Lost Mountains]] | AOR 542-3-88 | Destroyed Village, Frozen Cliffs, Kendathyl Wharf | Crevasse Merchants, Refugees |
+| [[MOTFW 02. Into the [[Lost Mountains]]]] | AOR 542-3-88 | Destroyed Village, Frozen Cliffs, Kendathyl Wharf | Crevasse Merchants, Refugees |
 | [[MOTFW 01. Welcome to the Wharf]] | AOR 542-3-84 | Kendathyl Wharf, the Lower Swamps | Kendathyl Guards, Kendathyl Nobles, [[Knights of the Scroll]] |
 | [[MOTFW 00. Race for the Lost City]] | Prior | Amyhra, Gravestone, Kendathyl Wharf, Restrock Keep, Westguard | [[Gaunt]] |
 <!-- END STATIC TABLE:MOTFW-Sessions -->

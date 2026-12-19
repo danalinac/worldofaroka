@@ -22,7 +22,7 @@
   <div class=infobox-section>
     <h6>Locations</h6>
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains</span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>The Lex-Gate Valley</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>Lex-Gate Valley Gate</span></div>
   </div>
@@ -48,7 +48,7 @@ The battle that followed was challenging as the party's opponents were well-equi
 
 ---
 
-#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea/" class="internal-link">MOTFW  17. The <a href="obsidian://open?vault=Obsidian&file=Locations%2FSeas%2FShadowed%20Sea">Shadowed Sea</a></a>
+#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea/" class="internal-link">MOTFW  17. The <a href="obsidian://open?vault=Obsidian&file=Locations%2FWater%20Features%2FShadowed%20Sea">Shadowed Sea</a></a>
 
 
 ---

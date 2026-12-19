@@ -26,8 +26,12 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a> | 2026-12-19 | Locations, Mountains |
+| <a href="/pages/locations/regions/western_wastes/" class="internal-link">Western Wastes</a> | 2026-12-19 | Locations, Regions |
+| <a href="/pages/locations/water_features/shattered_strait/" class="internal-link">Shattered Strait</a> | 2026-12-19 | Locations, Water Features |
 | <a href="/pages/locations/regions/lost_valley/" class="internal-link">Lost Valley</a> | 2026-12-18 | Locations, Regions |
 | <a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a> | 2026-12-18 | Locations, Ruins |
+| <a href="/pages/nature/fauna/creatures/mimics/" class="internal-link">Mimics</a> | 2026-12-18 | Nature, Fauna, Creatures |
 | <a href="/pages/culture/common_tongue/" class="internal-link">Common Tongue</a> | 2026-12-17 | Culture |
 | <a href="/pages/nature/phenomena/firefalls/" class="internal-link">Firefalls</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/nature/phenomena/the_beyond/" class="internal-link">The Beyond</a> | 2026-12-17 | Nature, Phenomena |
@@ -35,10 +39,6 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 | <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a> | 2026-12-15 | Characters |
 | <a href="/pages/characters/athyna/" class="internal-link">Athyna</a> | 2026-12-15 | Characters |
 | <a href="/pages/characters/chappel/" class="internal-link">Chappel</a> | 2026-12-15 | Characters |
-| <a href="/pages/characters/jack/" class="internal-link">Jack</a> | 2026-12-15 | Characters |
-| <a href="/pages/characters/perry/" class="internal-link">Perry</a> | 2026-12-15 | Characters |
-| <a href="/pages/characters/serqet/" class="internal-link">Serqet</a> | 2026-12-15 | Characters |
-| <a href="/pages/characters/tyche/" class="internal-link">Tyche</a> | 2026-12-15 | Characters |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

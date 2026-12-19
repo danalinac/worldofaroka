@@ -22,7 +22,7 @@
   <div class=infobox-section>
     <h6>Locations</h6>
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains</span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>The Crumbling, Lex-Gate Valley</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>The Last Gate, Lex-Gate, the Memory Stone, Sanctum</span></div>
   </div>
@@ -86,7 +86,7 @@ As the last of the suns set over the eastern rim of the valley, the party return
 
 Not wanting to cause any issues with the community that had been so welcoming towards them, the party was hesitant to help her for fear that doing so would put them and her in danger. They also remember that explosives crafted by [[Serqet]] and Ton would likely drastically change the layout of the Labyrinth, assuming they had not already been detonated, potentially making it impassible. However, they did sympathize with her fears.
 
-Unsure of how to proceed but not wanting to deny her any assistance, the party decided to escort Cas Twyn back to Sanctum to meet [[Serqet]] and Ton. They reasoned that this would give them a chance to map a new path through the Labyrinth to provide to those that wished to leave the valley. This would also connect the [[Last Hope]] with the people of the valley, potentially forging an alliance that would allow them to grow and thrive within the Lost Mountains beyond what they would if they remained isolated. The Gate was also a point of curiosity for the party, spurring them toward doing what they could to see it opened, even if that meant returning to the valley at a later date.
+Unsure of how to proceed but not wanting to deny her any assistance, the party decided to escort Cas Twyn back to Sanctum to meet [[Serqet]] and Ton. They reasoned that this would give them a chance to map a new path through the Labyrinth to provide to those that wished to leave the valley. This would also connect the [[Last Hope]] with the people of the valley, potentially forging an alliance that would allow them to grow and thrive within the [[Lost Mountains]] beyond what they would if they remained isolated. The Gate was also a point of curiosity for the party, spurring them toward doing what they could to see it opened, even if that meant returning to the valley at a later date.
 
 While not the arrangement the girl would have preferred, it was better than nothing and she looked forward to their return from Sanctum. Without another word, she removed a floorboard in a back corner of the room and disappeared beneath it. The party, not wanting another unwanted visitor, pushed one of the bunkbeds into that corner, hoping that it was the only hidden way into the bunkhouse.
 

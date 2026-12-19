@@ -22,7 +22,7 @@
   <div class=infobox-section>
     <h6>Locations</h6>
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains</span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>The Lex-Gate Caverns</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FSapients%2FScourge">Scourge</a> Camp</span></div>
   </div>
@@ -32,7 +32,7 @@
 
 ##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-42 
 
-Just prior to turning in for the night, the party was again visited by the young [[Dryn]] girl that had snuck into their bunkhouse previously. She was excited About their return and asked if they had made the map that she could use to lead her and the Other separatists to Sanctum and, hopefully, out of the Lost Mountains. The party informed her that they had made a map, but it was no longer accurate and that the Crumbling Labyrinth was now more dangerous than ever. They advised her to accept her life in the valley as leaving would likely result in the death of her and her friends. She did not take this well and stormed off angrily. Worried that she may try and retaliate, the party informed the guards About her in hopes that she would be kept out of trouble and not have an opportunity to get them in trouble either. The guards appreciated their report, seeming to know who the girl was and what her intentions were.
+Just prior to turning in for the night, the party was again visited by the young [[Dryn]] girl that had snuck into their bunkhouse previously. She was excited About their return and asked if they had made the map that she could use to lead her and the Other separatists to Sanctum and, hopefully, out of the [[Lost Mountains]]. The party informed her that they had made a map, but it was no longer accurate and that the Crumbling Labyrinth was now more dangerous than ever. They advised her to accept her life in the valley as leaving would likely result in the death of her and her friends. She did not take this well and stormed off angrily. Worried that she may try and retaliate, the party informed the guards About her in hopes that she would be kept out of trouble and not have an opportunity to get them in trouble either. The guards appreciated their report, seeming to know who the girl was and what her intentions were.
 
 ##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-4-43
 

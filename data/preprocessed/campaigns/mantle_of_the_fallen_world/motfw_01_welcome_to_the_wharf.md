@@ -23,7 +23,7 @@
   <div class=infobox-section>
     <h6>Locations</h6>
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains</span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>Northern Slopes</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>Kendathyl Wharf, the Lower Swamps</span></div>
     <div class=infobox-row><span class=label>Points:</span><span class=value>Leaper's Den, Wharf Guardhouse, Wharf Hall</span></div>
@@ -34,7 +34,7 @@
 
 ##### <a href="obsidian://open?vault=Obsidian&file=History%2FAges%2FAge%20of%20Reclamation%2FAge%20of%20Reclamation">AOR</a> 542-3-85
 
-Realizing that nearly all adventuring equipment was being sold at a premium, the party decided to earn some coin to cover the cost of the equipment they would need. Thus far, they had not needed cold weather gear, but the Lost Mountains were still blanketed in snow and the earthen Shallows were not known for their warmth. Additionally, armor, bandages, firewood, rations, and torches would need to be purchased in bulk just to cover the first leg of the journey. If possible, a pack animal, ideally one not adverse to mountainous and underground terrain, would increase what they could carry.
+Realizing that nearly all adventuring equipment was being sold at a premium, the party decided to earn some coin to cover the cost of the equipment they would need. Thus far, they had not needed cold weather gear, but the [[Lost Mountains]] were still blanketed in snow and the earthen Shallows were not known for their warmth. Additionally, armor, bandages, firewood, rations, and torches would need to be purchased in bulk just to cover the first leg of the journey. If possible, a pack animal, ideally one not adverse to mountainous and underground terrain, would increase what they could carry.
 
 To accomplish this, they ventured into the forests to hunt, hoping to sell or trade their catches. They were successful, encountering leapers that were easy to kill and who's meat was somewhat of a delicacy. Additionally, they found a stash of expensive heirlooms and trinkets in their den. Returning to the Wharf, they elected to keep their meat as rations and sell the heirlooms and trinkets. They were able to make a modest amount of coin before one of the locals recognized some of the items, most of which had recently been reported as stolen. This brought the Wharf Guard, who took the party into custody for questioning. They was successfully able to negotiate their freedom for the remainder of the treasure, but felt that their honor had been tarnished and committed themselves to catching the real thief.
 
@@ -60,7 +60,7 @@ The following morning, they returned to the Wharf, deciding that the mysteries o
 
 ---
 
-#### Next Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2002.%20Into%20the%20Lost%20Mountains">MOTFW  02. Into the Lost Mountains</a>
+#### Next Session: <a href="obsidian://open?vault=Obsidian&file=Campaigns%2FMantle%20of%20the%20Fallen%20World%2FMOTFW%2002.%20Into%20the%20Lost%20Mountains">MOTFW  02. Into the <a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a></a>
 
 ---
 

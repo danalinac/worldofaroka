@@ -22,7 +22,7 @@
   <div class=infobox-section>
     <h6>Locations</h6>
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains, the Lost Valye, the <a href="/pages/locations/seas/shadowed_sea/" class="internal-link">Shadowed Sea</a></span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a>, the Lost Valye, the <a href="/pages/locations/water_features/shadowed_sea/" class="internal-link">Shadowed Sea</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value><a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium</a>, <a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a> Volcanic Base, Whispering Caverns</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>Crab-Kin Temple, <a href="/pages/locations/ruins/pallium/" class="internal-link">Pallium's</a> Core, <a href="/pages/nature/fauna/sapients/var_yn/" class="internal-link">Var-Yn</a> Forward Lookout</span></div>
   </div>

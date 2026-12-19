@@ -26,8 +26,12 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[Lost Mountains]] | 2026-12-19 | Locations, Mountains |
+| [[Western Wastes]] | 2026-12-19 | Locations, Regions |
+| [[Shattered Strait]] | 2026-12-19 | Locations, Water Features |
 | [[Lost Valley]] | 2026-12-18 | Locations, Regions |
 | [[Pallium]] | 2026-12-18 | Locations, Ruins |
+| [[Mimics]] | 2026-12-18 | Nature, Fauna, Creatures |
 | [[Common Tongue]] | 2026-12-17 | Culture |
 | [[Firefalls]] | 2026-12-17 | Nature, Phenomena |
 | [[The Beyond]] | 2026-12-17 | Nature, Phenomena |
@@ -35,10 +39,6 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 | [[Ahgythah]] | 2026-12-15 | Characters |
 | [[Athyna]] | 2026-12-15 | Characters |
 | [[Chappel]] | 2026-12-15 | Characters |
-| [[Jack]] | 2026-12-15 | Characters |
-| [[Perry]] | 2026-12-15 | Characters |
-| [[Serqet]] | 2026-12-15 | Characters |
-| [[Tyche]] | 2026-12-15 | Characters |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 

@@ -3,7 +3,7 @@
 
 ---
 
-#### Previous Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains/" class="internal-link">MOTFW 02. Into the Lost Mountains</a>
+#### Previous Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains/" class="internal-link">MOTFW 02. Into the <a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a></a>
 
 
 ---
@@ -17,13 +17,13 @@
   <div class=infobox-section>
     <h6>Participants</h6>
     <div class=infobox-row><span class=label>Factions:</span><span class=value>Labyrinth Bandits</span></div>
-    <div class=infobox-row><span class=label>NPCs:</span><span class=value><a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a></span></div>
+    <div class=infobox-row><span class=label>NPCs:</span><span class=value><a href="/pages/nature/fauna/creatures/rippers/" class="internal-link"><a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FCreatures%2FRippers">Rippers</a></a></span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="/pages/characters/jack/" class="internal-link">Jack</a>, <a href="/pages/characters/perry/" class="internal-link">Perry</a>, <a href="/pages/characters/serqet/" class="internal-link">Serqet</a></span></div>
   </div>
   <div class=infobox-section>
     <h6>Locations</h6>
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
-    <div class=infobox-row><span class=label>Region:</span><span class=value>Lost Mountains</span></div>
+    <div class=infobox-row><span class=label>Region:</span><span class=value><a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>Crumbling Labyrinth</span></div>
     <div class=infobox-row><span class=label>Areas:</span><span class=value>Ruined Village, Underground Ruins</span></div>
     <div class=infobox-row><span class=label>Points:</span><span class=value>Ruined Chapel</span></div>
@@ -34,9 +34,9 @@
 
 ##### <a href="/pages/history/ages/age_of_reclamation/age_of_reclamation/" class="internal-link">AOR</a> 542-3-94
 
-After party was awoken in the early morning by the sounds of howls and screams. Quickly peeking out of the ruins and down onto the camp the other parties had set up and saw that it was overrun by a pack of <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a> that tore at both the living and the dead. While not familiar with this particular breed, <a href="/pages/characters/jack/" class="internal-link">Jack</a> he encountered enough <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a> in the wilderness to know that these beasts were good at two things: swarming their prey and ripping it to shreds. He urged the party to pack up quickly and retreat deeper into the ruins, hoping that the creatures would be too distracted by their current prey to give chase. This prove futile, however, as the party hear the snarling and howling of the <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a> echoing through the corridors behind them.
+After party was awoken in the early morning by the sounds of howls and screams. Quickly peeking out of the ruins and down onto the camp the other parties had set up and saw that it was overrun by a pack of <a href="/pages/nature/fauna/creatures/rippers/" class="internal-link">Rippers</a>]] that tore at both the living and the dead. While not familiar with this particular breed, <a href="/pages/characters/jack/" class="internal-link">Jack</a> he encountered enough <a href="/pages/nature/fauna/creatures/rippers/" class="internal-link">Rippers</a>]] in the wilderness to know that these beasts were good at two things: swarming their prey and ripping it to shreds. He urged the party to pack up quickly and retreat deeper into the ruins, hoping that the creatures would be too distracted by their current prey to give chase. This prove futile, however, as the party hear the snarling and howling of the <a href="/pages/nature/fauna/creatures/rippers/" class="internal-link">Rippers</a>]] echoing through the corridors behind them.
 
-The party realized they were being outpaced by the <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a> and decided to hold their ground in an area where the walls and ceiling of the ruins fell away to an immense chasm in the earth. A bridge led to the other side, but there were many places where it had deteriorated with time, making crossing, especially under duress, precarious. They took many wounds as the <a href="/pages/nature/fauna/creatures/ripper/" class="internal-link">Rippers</a> nipped at their flesh, tearing through their armor and shredding their clothing. However, the party was triumphant, killing just enough to send the rest running. Weary and unsure of when it would be safe to rest again, the party pushed onwards into the ruins. <a href="/pages/characters/serqet/" class="internal-link">Serqet</a>, while haven taken just as many wounds as the others, felt more ill than anticipated but pushed on regardless, unaware of the sickness she had contracted the pervious day.
+The party realized they were being outpaced by the <a href="/pages/nature/fauna/creatures/rippers/" class="internal-link">Rippers</a>]] and decided to hold their ground in an area where the walls and ceiling of the ruins fell away to an immense chasm in the earth. A bridge led to the other side, but there were many places where it had deteriorated with time, making crossing, especially under duress, precarious. They took many wounds as the <a href="/pages/nature/fauna/creatures/rippers/" class="internal-link">Rippers</a>]] nipped at their flesh, tearing through their armor and shredding their clothing. However, the party was triumphant, killing just enough to send the rest running. Weary and unsure of when it would be safe to rest again, the party pushed onwards into the ruins. <a href="/pages/characters/serqet/" class="internal-link">Serqet</a>, while haven taken just as many wounds as the others, felt more ill than anticipated but pushed on regardless, unaware of the sickness she had contracted the pervious day.
 
 Despite many opportunities to turn down countless corridors, they kept going straight, deeper into the mountains. Eventually, they saw light ahead and felt a frigid wind blowing past them. Eager to be out from underground, the hurried ahead. Once their eyes adjusted to the blinding light of day, the party found themselves standing atop an ancient structure looking out over a vast mountain range blanketed in snow. Crumbling structures dotted the landscape along with countless places the earth itself seemed to have collapsed into a void beneath the mountains.
 
