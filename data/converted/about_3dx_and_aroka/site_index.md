@@ -11,6 +11,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/3dx_dice_system/3dx_playtest/" class="internal-link">3dX Playtest</a> | 2026-12-27 | <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> |
 | <a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a> | 2026-12-19 | Locations, Mountains |
 | <a href="/pages/locations/regions/western_wastes/" class="internal-link">Western Wastes</a> | 2026-12-19 | Locations, Regions |
 | <a href="/pages/locations/water_features/shattered_strait/" class="internal-link">Shattered Strait</a> | 2026-12-19 | Locations, Water Features |
@@ -139,4 +140,4 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 
 ---
 
-<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> and the <a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a> are original creations protected under U.S. and international copyright law.
+<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a>%20Dice%20System%2F3dX%20Dice%20System">3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Dice System</a></a> and the <a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a> are original creations protected under U.S. and international copyright law.

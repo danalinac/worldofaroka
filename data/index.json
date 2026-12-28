@@ -7,6 +7,13 @@
       "isFolder": false,
       "url": "/pages/3dx_dice_system/3dx_dice_system/"
     },
+    "3dx_dice_system/3dx_playtest": {
+      "title": "3dX Playtest",
+      "slug": "3dx_playtest",
+      "folderPath": "3dx_dice_system",
+      "isFolder": false,
+      "url": "/pages/3dx_dice_system/3dx_playtest/"
+    },
     "about_3dx_and_aroka/about_3dx_and_aroka": {
       "title": "About 3dX and Aroka",
       "slug": "about_3dx_and_aroka",
@@ -883,7 +890,9 @@
     "3dx_dice_system": {
       "title": "3dX Dice System",
       "hubpage": "3dx_dice_system/3dx_dice_system",
-      "children": []
+      "children": [
+        "3dx_dice_system/3dx_playtest"
+      ]
     },
     "about_3dx_and_aroka": {
       "title": "About 3dX and Aroka",

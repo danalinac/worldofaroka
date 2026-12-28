@@ -11,6 +11,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 <!-- BEGIN STATIC TABLE:All-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| [[3dX Playtest]] | 2026-12-27 | [[3dX Dice System]] |
 | [[Lost Mountains]] | 2026-12-19 | Locations, Mountains |
 | [[Western Wastes]] | 2026-12-19 | Locations, Regions |
 | [[Shattered Strait]] | 2026-12-19 | Locations, Water Features |
@@ -139,4 +140,4 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 
 ---
 
-<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX Dice System</a> and the <a href="obsidian://open?vault=Obsidian&file=World%20of%20Aroka">World of Aroka</a> are original creations protected under U.S. and international copyright law.
+<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX</a>%20Dice%20System%2F3dX%20Dice%20System"><a href="obsidian://open?vault=Obsidian&file=<a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX</a>%20Dice%20System%2F3dX%20Dice%20System"><a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX</a> Dice System</a></a> and the <a href="obsidian://open?vault=Obsidian&file=World%20of%20Aroka">World of Aroka</a> are original creations protected under U.S. and international copyright law.

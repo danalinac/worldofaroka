@@ -14,7 +14,7 @@ To explore Aroka is to stand at the edge of the unknown. Every expedition uncove
 
 #### About
 
-This site is the culmination of over twenty years of me making stuff and hope that others can get even half as much enjoyment engaging with my creations as I have had and continue to have creating them. What I have published thus far is just scratching the surface of what I have created and I am doing my best to split my time between fleshing out the world, continuing to develop the <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> (currently being overhauled), and enhancing the website. I am very excited to be sharing this with the world and would love to hear from you if something catches your eye (including if something doesn't appear right; I am still learning how to design these pages in a way that ensures everything displays properly for everyone, so please let me know if something doesn't look right so I can fix it!).
+This site is the culmination of over twenty years of me making stuff and hope that others can get even half as much enjoyment engaging with my creations as I have had and continue to have creating them. What I have published thus far is just scratching the surface of what I have created and I am doing my best to split my time between fleshing out the world, continuing to develop the <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Dice System]]]] (currently being overhauled), and enhancing the website. I am very excited to be sharing this with the world and would love to hear from you if something catches your eye (including if something doesn't appear right; I am still learning how to design these pages in a way that ensures everything displays properly for everyone, so please let me know if something doesn't look right so I can fix it!).
 
 If you have any comments or questions, please do not hesitate to contact me at 3dXDice@gmail.com. Thank you, and I hope you enjoy exploring the World of Aroka!
 
@@ -26,6 +26,7 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 <!-- BEGIN STATIC TABLE:Recent-Pages -->
 | <h6>Page</h6> | <h6>Published</h6> | <h6>Categories</h6> |
 | --- | --- | --- |
+| <a href="/pages/3dx_dice_system/3dx_playtest/" class="internal-link">3dX Playtest</a> | 2026-12-27 | <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> |
 | <a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a> | 2026-12-19 | Locations, Mountains |
 | <a href="/pages/locations/regions/western_wastes/" class="internal-link">Western Wastes</a> | 2026-12-19 | Locations, Regions |
 | <a href="/pages/locations/water_features/shattered_strait/" class="internal-link">Shattered Strait</a> | 2026-12-19 | Locations, Water Features |
@@ -38,11 +39,10 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 | <a href="/pages/nature/phenomena/unknown_ones/" class="internal-link">Unknown Ones</a> | 2026-12-17 | Nature, Phenomena |
 | <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a> | 2026-12-15 | Characters |
 | <a href="/pages/characters/athyna/" class="internal-link">Athyna</a> | 2026-12-15 | Characters |
-| <a href="/pages/characters/chappel/" class="internal-link">Chappel</a> | 2026-12-15 | Characters |
 <!-- END STATIC TABLE:Recent-Pages -->
 ---
 
 
 ---
 
-<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX Dice System</a> and the World of Aroka are original creations protected under U.S. and international copyright law.
+<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a>%20Dice%20System%2F3dX%20Dice%20System">3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Dice System</a></a> and the World of Aroka are original creations protected under U.S. and international copyright law.

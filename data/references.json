@@ -1,9 +1,11 @@
 {
   "3dx_dice_system/3dx_dice_system": {
     "out": [
+      "3dx_dice_system/3dx_playtest",
       "world_of_aroka"
     ],
     "in": [
+      "3dx_dice_system/3dx_playtest",
       "about_3dx_and_aroka/about_3dx_and_aroka",
       "about_3dx_and_aroka/site_index",
       "about_3dx_and_aroka/support_the_project",
@@ -11,6 +13,16 @@
       "campaigns/light_of_truth/light_of_truth",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/remnants_of_hope/remnants_of_hope"
+    ]
+  },
+  "3dx_dice_system/3dx_playtest": {
+    "out": [
+      "3dx_dice_system/3dx_dice_system",
+      "world_of_aroka"
+    ],
+    "in": [
+      "3dx_dice_system/3dx_dice_system",
+      "about_3dx_and_aroka/site_index"
     ]
   },
   "about_3dx_and_aroka/about_3dx_and_aroka": {
@@ -25,6 +37,7 @@
   "about_3dx_and_aroka/site_index": {
     "out": [
       "3dx_dice_system/3dx_dice_system",
+      "3dx_dice_system/3dx_playtest",
       "about_3dx_and_aroka/about_3dx_and_aroka",
       "about_3dx_and_aroka/site_index",
       "about_3dx_and_aroka/support_the_project",
@@ -2583,9 +2596,9 @@
   "world_of_aroka": {
     "out": [
       "3dx_dice_system/3dx_dice_system",
+      "3dx_dice_system/3dx_playtest",
       "characters/ahgythah",
       "characters/athyna",
-      "characters/chappel",
       "culture/common_tongue",
       "locations/mountains/lost_mountains",
       "locations/regions/lost_valley",
@@ -2602,6 +2615,7 @@
     ],
     "in": [
       "3dx_dice_system/3dx_dice_system",
+      "3dx_dice_system/3dx_playtest",
       "about_3dx_and_aroka/about_3dx_and_aroka",
       "about_3dx_and_aroka/site_index",
       "about_3dx_and_aroka/support_the_project",
