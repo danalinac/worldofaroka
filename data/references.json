@@ -7,7 +7,6 @@
     "in": [
       "about_3dx_and_aroka/about_3dx_and_aroka",
       "about_3dx_and_aroka/site_index",
-      "campaigns/light_of_truth/light_of_truth",
       "campaigns/remnants_of_hope/remnants_of_hope"
     ]
   },
@@ -302,7 +301,6 @@
   },
   "campaigns/light_of_truth/light_of_truth": {
     "out": [
-      "3dx_dice_system/3dx_dice_system",
       "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/islands/okanu",
       "locations/regions/sandsea",

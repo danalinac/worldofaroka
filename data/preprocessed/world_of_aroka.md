@@ -14,7 +14,7 @@ To explore Aroka is to venture into the unknown. Beyond familiar borders lie for
 
 The World of Aroka is the culmination of over twenty years of imagination, storytelling, and creation. What began as a personal creative endeavor has grown into an expansive world of interconnected histories, cultures, characters, and mysteries, and what is published here represents only a fraction of what I have created over the years.
 
-I am continuing to expand the world while developing the [[3dX Dice System]]]], which is currently undergoing an overhaul, and improving the website itself. There is still much I hope to share, and I am excited to finally make this world available for others to explore.
+I am continuing to expand the world while developing the [[3dX Dice System]], which is currently undergoing an overhaul, and improving the website itself. There is still much I hope to share, and I am excited to finally make this world available for others to explore.
 
 I hope you find something here that sparks your curiosity, inspires an adventure, or simply gives you a little of the enjoyment I have experienced bringing Aroka to life.
 
@@ -50,4 +50,4 @@ Thank you for visiting, and welcome to the World of Aroka!
 ---
 
 
-<center> © 2026 Daniel J. Leitch. All rights reserved. The 3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX Dice System</a></a> and the World of Aroka are original creations protected under U.S. and international copyright law.
+© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
