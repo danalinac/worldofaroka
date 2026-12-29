@@ -5,11 +5,15 @@
 
 
 
+### Links & Printouts
+
+To view these rules and a blank character sheet in print-out format, use the following link to navigate to the Google Drive: https://drive.google.com/drive/folders/1zMKTFlZVzfrkDRGpK3C5CH2kazAzW6Cy?usp=sharing. Feel free to leave comments and ask questions. Sample characters will be added to the folder soon.
+
 ## Key Terms
 
 |**Term**|**Definition**|
 |---|---|
-|Ability|A learned competency.|
+|Ability| A learned competency.|
 |Armor|Equipment that absorbs & breaks before Damage becomes Wounds.|
 |Aspect|Vitality or Will.|
 |Attribute|Agility, Intellect, Might, or Social.|
@@ -226,4 +230,4 @@ This playtest will be limited to Simple NPCs. Future playtests will introduce mo
 
 ---
 
-<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a>%20Dice%20System%2F3dX%20Dice%20System">3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Dice System</a></a> and the <a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a> are original creations protected under U.S. and international copyright law.
+<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a>%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a>%20Dice%20System%2F3dX%20Dice%20System">3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Dice System</a></a></a> and the <a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a> are original creations protected under U.S. and international copyright law.

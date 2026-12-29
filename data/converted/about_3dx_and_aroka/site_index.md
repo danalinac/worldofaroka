@@ -140,4 +140,4 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 
 ---
 
-<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a>%20Dice%20System%2F3dX%20Dice%20System">3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Dice System</a></a> and the <a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a> are original creations protected under U.S. and international copyright law.
+<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a>%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a>%20Dice%20System%2F3dX%20Dice%20System">3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Dice System</a></a></a> and the <a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a> are original creations protected under U.S. and international copyright law.
