@@ -11,4 +11,4 @@ Whether due to the feats they achieved as a united people or mere fate, the peop
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law."
+© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.

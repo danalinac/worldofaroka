@@ -13,4 +13,4 @@ There are two known uses of the Torchblade: as a torch and as a blade, as its na
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law."
+© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.%END-COPYRIGHT%%

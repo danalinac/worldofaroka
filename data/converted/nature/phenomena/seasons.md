@@ -71,4 +71,4 @@ Day 507: <a href="/pages/nature/phenomena/three_suns/" class="internal-link">Val
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law."
+© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.%%END-COPYRIGHT%%

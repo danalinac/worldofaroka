@@ -9,4 +9,4 @@ Scoutskin is a loose outer garment designed to help Ohedyn scouts blend in to th
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law."
+© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.%END-COPYRIGHT%%

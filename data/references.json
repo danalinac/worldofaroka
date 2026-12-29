@@ -5,21 +5,14 @@
       "world_of_aroka"
     ],
     "in": [
-      "3dx_dice_system/3dx_playtest",
       "about_3dx_and_aroka/about_3dx_and_aroka",
       "about_3dx_and_aroka/site_index",
-      "about_3dx_and_aroka/support_the_project",
-      "campaigns/echoes_of_the_empire/echoes_of_the_empire",
       "campaigns/light_of_truth/light_of_truth",
-      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/remnants_of_hope/remnants_of_hope"
     ]
   },
   "3dx_dice_system/3dx_playtest": {
-    "out": [
-      "3dx_dice_system/3dx_dice_system",
-      "world_of_aroka"
-    ],
+    "out": [],
     "in": [
       "3dx_dice_system/3dx_dice_system",
       "about_3dx_and_aroka/site_index"
@@ -167,7 +160,6 @@
   },
   "about_3dx_and_aroka/support_the_project": {
     "out": [
-      "3dx_dice_system/3dx_dice_system",
       "world_of_aroka"
     ],
     "in": [
@@ -176,7 +168,6 @@
   },
   "campaigns/echoes_of_the_empire/echoes_of_the_empire": {
     "out": [
-      "3dx_dice_system/3dx_dice_system",
       "campaigns/echoes_of_the_empire/eote_01_short_beginnings",
       "campaigns/echoes_of_the_empire/eote_02_survival_101",
       "campaigns/echoes_of_the_empire/eote_03_never_fall_asleep_on_watch",
@@ -189,8 +180,7 @@
       "characters/kagbar",
       "history/ages/age_of_divinity",
       "history/ages/age_of_reclamation/age_of_reclamation",
-      "locations/regions/eastern_echoes",
-      "world_of_aroka"
+      "locations/regions/eastern_echoes"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -328,7 +318,6 @@
   },
   "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world": {
     "out": [
-      "3dx_dice_system/3dx_dice_system",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
       "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
@@ -375,8 +364,7 @@
       "nature/phenomena/layers_of_aroka",
       "nature/phenomena/unknown_ones",
       "organizations/knights_of_the_scroll",
-      "organizations/last_hope",
-      "world_of_aroka"
+      "organizations/last_hope"
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
@@ -582,7 +570,6 @@
       "history/ages/age_of_reclamation/age_of_reclamation",
       "locations/mountains/lost_mountains",
       "nature/fauna/creatures/mimics",
-      "nature/fauna/creatures/weavers",
       "organizations/last_hope"
     ],
     "in": [
@@ -1022,8 +1009,7 @@
       "nature/fauna/sapients/dryn",
       "nature/fauna/sapients/var_yn",
       "nature/phenomena/gaunt",
-      "nature/phenomena/layers_of_aroka",
-      "world_of_aroka"
+      "nature/phenomena/layers_of_aroka"
     ],
     "in": [
       "about_3dx_and_aroka/site_index"
@@ -1971,8 +1957,7 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
-      "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic"
+      "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows"
     ]
   },
   "nature/fauna/sapients/altyrs": {
@@ -2615,14 +2600,10 @@
     ],
     "in": [
       "3dx_dice_system/3dx_dice_system",
-      "3dx_dice_system/3dx_playtest",
       "about_3dx_and_aroka/about_3dx_and_aroka",
       "about_3dx_and_aroka/site_index",
       "about_3dx_and_aroka/support_the_project",
-      "campaigns/echoes_of_the_empire/echoes_of_the_empire",
       "campaigns/light_of_truth/light_of_truth",
-      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/remnants_of_hope/remnants_of_hope",
       "history/calendars",
       "nature/phenomena/gaunt",
       "nature/phenomena/three_suns",

@@ -2,21 +2,25 @@
 
 ---
 
-### Welcome to the World of Aroka
+#### The World of Aroka
 
-Shaped by cycles of creation and destruction, light and darkness, hope and ruin, the World of Aroka is one that survived countless cataclysms. Beneath three ever-moving suns lies a land scarred by ancient wars, shattered civilizations, and the lingering echoes of forgotten gods. Across continents of jungle, desert, ruin, and ice, people struggle not just to survive, but to reclaim what was lost and define what comes next.
+Beneath three ever-moving suns lies a world shaped by cycles of creation and destruction, light and darkness, hope and ruin. Ancient wars have scarred its lands, once-great civilizations lie shattered, and the echoes of forgotten gods linger across continents of jungle, desert, ice, and ruin. Yet Aroka is far from a dying world. Its peoples continue to endure, rebuild, and seek a future beyond the calamities of their past.
 
-Aroka is a world of dangerous discovery and fragile hope. Great powers stir beneath the surface, mysterious beings like the [[Dryn]] and [[Var-Yn]], secretive factions hoarding knowledge, and unseen horrors emerging during cycles like the dreaded [[Voidfall]]. The world’s past is not dead; it is just waiting for the right time to return.
+Aroka is a world of dangerous discovery and fragile hope. Great powers stir beneath the surface, mysterious beings such as the [[Dryn]] and [[Var-Yn]] pursue purposes few understand, and secretive factions guard knowledge that could reshape civilization. Even the heavens offer little certainty, as cycles like the dreaded [[Voidfall]] bring darkness and dangers that defy understanding. The past is never truly forgotten, and some of its greatest mysteries are only beginning to emerge.
 
-To explore Aroka is to stand at the edge of the unknown. Every expedition uncovers forgotten truths. Every alliance carries risk. Every choice has the potential to reshape the future. Whether you seek ancient secrets, survival in hostile lands, or stories forged through collaboration, Aroka invites you to leave your mark on a story still being written.
-
----
+To explore Aroka is to venture into the unknown. Beyond familiar borders lie forgotten wonders, untold dangers, and discoveries that could change everything. Whether you seek ancient secrets, adventures in hostile lands, or stories shaped by the choices of those who inhabit them, the World of Aroka invites you to become part of a story still being written.
 
 #### About
 
-This site is the culmination of over twenty years of me making stuff and hope that others can get even half as much enjoyment engaging with my creations as I have had and continue to have creating them. What I have published thus far is just scratching the surface of what I have created and I am doing my best to split my time between fleshing out the world, continuing to develop the [[[[3dX Dice System|3dX]] Dice System]]]]]]]] (currently being overhauled), and enhancing the website. I am very excited to be sharing this with the world and would love to hear from you if something catches your eye (including if something doesn't appear right; I am still learning how to design these pages in a way that ensures everything displays properly for everyone, so please let me know if something doesn't look right so I can fix it!).
+The World of Aroka is the culmination of over twenty years of imagination, storytelling, and creation. What began as a personal creative endeavor has grown into an expansive world of interconnected histories, cultures, characters, and mysteries, and what is published here represents only a fraction of what I have created over the years.
 
-If you have any comments or questions, please do not hesitate to contact me at 3dXDice@gmail.com. Thank you, and I hope you enjoy exploring the World of Aroka!
+I am continuing to expand the world while developing the [[3dX Dice System]]]], which is currently undergoing an overhaul, and improving the website itself. There is still much I hope to share, and I am excited to finally make this world available for others to explore.
+
+I hope you find something here that sparks your curiosity, inspires an adventure, or simply gives you a little of the enjoyment I have experienced bringing Aroka to life.
+
+If you have any questions, suggestions, or notice something on the website that isn't displaying correctly, I would love to hear from you at 3dXDice@gmail.com.
+
+Thank you for visiting, and welcome to the World of Aroka!
 
 ---
 
@@ -45,4 +49,5 @@ If you have any comments or questions, please do not hesitate to contact me at 3
 
 ---
 
-<center> © 2026 Daniel J. Leitch. All rights reserved. The <a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX</a>%20Dice%20System%2F3dX%20Dice%20System"><a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX</a>%20Dice%20System%2F3dX%20Dice%20System"><a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX</a>%20Dice%20System%2F3dX%20Dice%20System"><a href="obsidian://open?vault=Obsidian&file=<a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX</a>%20Dice%20System%2F3dX%20Dice%20System"><a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX</a> Dice System</a></a></a></a> and the World of Aroka are original creations protected under U.S. and international copyright law.
+
+<center> © 2026 Daniel J. Leitch. All rights reserved. The 3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="obsidian://open?vault=Obsidian&file=3dX%20Dice%20System%2F3dX%20Dice%20System">3dX Dice System</a></a> and the World of Aroka are original creations protected under U.S. and international copyright law.

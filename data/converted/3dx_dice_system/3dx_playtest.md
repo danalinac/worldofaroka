@@ -1,4 +1,4 @@
-# <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Playtest v1
+# 3dX Playtest v1
 
 
 ---
@@ -30,7 +30,7 @@ To view these rules and a blank character sheet in print-out format, use the fol
 
 ---
 
-## <a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Rolls
+## 3dX Rolls
 
 ---
 
@@ -230,4 +230,4 @@ This playtest will be limited to Simple NPCs. Future playtests will introduce mo
 
 ---
 
-<center> © 2026 Daniel J. Leitch. All rights reserved. The 3dX%20Dice%20System%2F3dX%20Dice%20System"><a href="/pages/3dx_dice_system/3dx_dice_system/" class="internal-link">3dX</a> Dice System</a> and the <a href="/pages/world_of_aroka/" class="internal-link">World of Aroka</a> are original creations protected under U.S. and international copyright law.
+© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
