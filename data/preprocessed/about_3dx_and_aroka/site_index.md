@@ -99,7 +99,7 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[MOTFW 24. The Final Fork]] | 2026-09-06 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 25. The Lesser Evil]] | 2026-09-06 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 16. Nobody Expects the Inquisition]] | 2026-09-04 | Campaigns, [[Mantle of the Fallen World]] |
-| [[MOTFW 17. The [[Shadowed Sea]]]] | 2026-09-04 | Campaigns, [[Mantle of the Fallen World]] |
+| [[MOTFW 17. The Forgotten Sea]] | 2026-09-04 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 18. The Isle of Lights]] | 2026-09-04 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 19. The Temple of the Dying Light]] | 2026-09-04 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 20. On the Edge of Darkness]] | 2026-09-04 | Campaigns, [[Mantle of the Fallen World]] |
@@ -110,12 +110,12 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 | [[MOTFW 15. The Lex-Gate Caverns]] | 2026-09-03 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 09. The Battle of Blood]] | 2026-08-25 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 10. Lex-Gate Valley]] | 2026-08-25 | Campaigns, [[Mantle of the Fallen World]] |
-| [[MOTFW 04. Befriending the [[Last Hope]]]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
+| [[MOTFW 04. Befriending the Lost]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 05. The Fungal Forest]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 06. Webs and Shadows]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 07. Dark City, Dark magic]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 08. Siege on the Pillar]] | 2026-08-24 | Campaigns, [[Mantle of the Fallen World]] |
-| [[MOTFW 02. Into the [[Lost Mountains]]]] | 2026-08-23 | Campaigns, [[Mantle of the Fallen World]] |
+| [[MOTFW 02. Into the Mountains]] | 2026-08-23 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 03. The Crumbling Labyrinth]] | 2026-08-23 | Campaigns, [[Mantle of the Fallen World]] |
 | [[MOTFW 01. Welcome to the Wharf]] | 2026-08-22 | Campaigns, [[Mantle of the Fallen World]] |
 | [[Mantle of the Fallen World]] | 2026-08-21 | Campaigns, [[Mantle of the Fallen World]] |
@@ -140,4 +140,4 @@ Of note, I will sometimes make minor changes to pages that have already been pub
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
+© 2026-2027 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.

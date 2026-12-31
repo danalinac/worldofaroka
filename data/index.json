@@ -112,12 +112,12 @@
       "isFolder": false,
       "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf/"
     },
-    "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains": {
-      "title": "MOTFW 02. Into the Lost Mountains",
-      "slug": "motfw_02_into_the_lost_mountains",
+    "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains": {
+      "title": "MOTFW 02. Into the Mountains",
+      "slug": "motfw_02_into_the_mountains",
       "folderPath": "campaigns/mantle_of_the_fallen_world",
       "isFolder": false,
-      "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains/"
+      "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains/"
     },
     "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth": {
       "title": "MOTFW 03. The Crumbling Labyrinth",
@@ -126,12 +126,12 @@
       "isFolder": false,
       "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth/"
     },
-    "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope": {
-      "title": "MOTFW 04. Befriending the Last Hope",
-      "slug": "motfw_04_befriending_the_last_hope",
+    "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost": {
+      "title": "MOTFW 04. Befriending the Lost",
+      "slug": "motfw_04_befriending_the_lost",
       "folderPath": "campaigns/mantle_of_the_fallen_world",
       "isFolder": false,
-      "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope/"
+      "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost/"
     },
     "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest": {
       "title": "MOTFW 05. The Fungal Forest",
@@ -217,12 +217,12 @@
       "isFolder": false,
       "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition/"
     },
-    "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea": {
-      "title": "MOTFW 17. The Shadowed Sea",
-      "slug": "motfw_17_the_shadowed_sea",
+    "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea": {
+      "title": "MOTFW 17. The Forgotten Sea",
+      "slug": "motfw_17_the_forgotten_sea",
       "folderPath": "campaigns/mantle_of_the_fallen_world",
       "isFolder": false,
-      "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea/"
+      "url": "/pages/campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea/"
     },
     "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights": {
       "title": "MOTFW 18. The Isle of Lights",
@@ -935,9 +935,9 @@
       "children": [
         "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
         "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-        "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+        "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
         "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-        "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+        "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
         "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
         "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
         "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -950,7 +950,7 @@
         "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
         "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
         "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-        "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+        "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
         "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
         "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
         "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",

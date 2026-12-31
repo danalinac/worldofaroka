@@ -44,9 +44,9 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -59,7 +59,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -318,9 +318,9 @@
     "out": [
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -333,7 +333,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -368,9 +368,9 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -383,7 +383,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -430,7 +430,6 @@
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
       "characters/jack",
       "characters/perry",
       "characters/serqet",
@@ -447,10 +446,10 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains"
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains"
     ]
   },
-  "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains": {
+  "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
@@ -465,16 +464,12 @@
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
-      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth"
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
       "characters/jack",
       "characters/perry",
       "characters/serqet",
@@ -488,12 +483,12 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns"
     ]
   },
-  "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope": {
+  "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
@@ -511,15 +506,12 @@
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
-      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest"
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "characters/ahgythah",
       "characters/jack",
@@ -533,7 +525,7 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows"
     ]
   },
@@ -766,7 +758,6 @@
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
       "characters/ahgythah",
       "characters/athyna",
       "characters/jack",
@@ -783,10 +774,10 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea"
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea"
     ]
   },
-  "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea": {
+  "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
@@ -809,15 +800,12 @@
     ],
     "in": [
       "about_3dx_and_aroka/site_index",
-      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights"
+      "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world"
     ]
   },
   "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights": {
     "out": [
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "characters/ahgythah",
       "characters/athyna",
@@ -833,7 +821,7 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light"
     ]
   },
@@ -1047,7 +1035,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -1094,7 +1082,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -1201,9 +1189,9 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -1216,7 +1204,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -1302,9 +1290,9 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -1317,7 +1305,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -1358,9 +1346,9 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
@@ -1395,7 +1383,7 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -1547,9 +1535,9 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -1562,7 +1550,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -1686,9 +1674,9 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -1701,7 +1689,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -1820,12 +1808,12 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
       "campaigns/mantle_of_the_fallen_world/motfw_21_the_whispering_caverns",
@@ -1860,7 +1848,7 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_18_the_isle_of_lights",
       "campaigns/mantle_of_the_fallen_world/motfw_19_the_temple_of_the_dying_light",
       "campaigns/mantle_of_the_fallen_world/motfw_20_on_the_edge_of_darkness",
@@ -1977,7 +1965,7 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/remnants_of_hope/remnants_of_hope",
       "nature/fauna/sapients/altyrs",
       "nature/fauna/sapients/dryn",
@@ -1994,14 +1982,14 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/echoes_of_the_empire/eote_01_short_beginnings",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_08_siege_on_the_pillar",
       "campaigns/mantle_of_the_fallen_world/motfw_10_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_11_return_to_the_labyrinth",
       "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_15_the_lex_gate_caverns",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
       "characters/athyna",
@@ -2051,7 +2039,7 @@
     "in": [
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_24_the_final_fork",
       "campaigns/mantle_of_the_fallen_world/motfw_25_the_lesser_evil",
       "campaigns/remnants_of_hope/remnants_of_hope",
@@ -2096,7 +2084,7 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "characters/ahgythah",
       "characters/tyche",
       "culture/common_tongue",
@@ -2141,7 +2129,7 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/echoes_of_the_empire/eote_02_survival_101",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_12_beneath_the_pillar",
       "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
@@ -2376,7 +2364,7 @@
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "characters/ahgythah",
       "characters/athyna",
       "characters/jack",
@@ -2402,7 +2390,7 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world",
       "campaigns/mantle_of_the_fallen_world/motfw_03_the_crumbling_labyrinth",
-      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope",
+      "campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_lost",
       "campaigns/mantle_of_the_fallen_world/motfw_05_the_fungal_forest",
       "campaigns/mantle_of_the_fallen_world/motfw_06_webs_and_shadows",
       "campaigns/mantle_of_the_fallen_world/motfw_07_dark_city_dark_magic",
@@ -2414,7 +2402,7 @@
       "campaigns/mantle_of_the_fallen_world/motfw_13_from_the_depths",
       "campaigns/mantle_of_the_fallen_world/motfw_14_return_to_lex_gate_valley",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "characters/ahgythah",
       "characters/athyna",
       "characters/jack",
@@ -2541,9 +2529,9 @@
       "about_3dx_and_aroka/site_index",
       "campaigns/mantle_of_the_fallen_world/motfw_00_race_for_the_lost_city",
       "campaigns/mantle_of_the_fallen_world/motfw_01_welcome_to_the_wharf",
-      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains",
+      "campaigns/mantle_of_the_fallen_world/motfw_02_into_the_mountains",
       "campaigns/mantle_of_the_fallen_world/motfw_16_nobody_expects_the_inquisition",
-      "campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea",
+      "campaigns/mantle_of_the_fallen_world/motfw_17_the_forgotten_sea",
       "characters/jack",
       "characters/perry",
       "characters/serqet"

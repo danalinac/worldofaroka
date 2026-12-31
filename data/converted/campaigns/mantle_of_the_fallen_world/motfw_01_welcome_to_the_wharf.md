@@ -60,8 +60,8 @@ The following morning, they returned to the Wharf, deciding that the mysteries o
 
 ---
 
-#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_02_into_the_lost_mountains/" class="internal-link">MOTFW  02. Into the <a href="obsidian://open?vault=Obsidian&file=Locations%2FMountains%2FLost%20Mountains">Lost Mountains</a></a>
+#### Next Session: MOTFW  02. Into the <a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a>
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
+© 2026-2027 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.

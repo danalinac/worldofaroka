@@ -16,7 +16,7 @@
   </div>
   <div class=infobox-section>
     <h6>Participants</h6>
-    <div class=infobox-row><span class=label>Factions:</span><span class=value>The <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a>, <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link"><a href="obsidian://open?vault=Obsidian&file=Nature%2FFauna%2FCreatures%2FWeavers">Weavers</a></a></span></div>
+    <div class=infobox-row><span class=label>Factions:</span><span class=value>The <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a>, <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link">Weavers</a></span></div>
     <div class=infobox-row><span class=label>NPCs:</span><span class=value>Arxst, Ton</span></div>
     <div class=infobox-row><span class=label>PCs:</span><span class=value><a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah</a>, <a href="/pages/characters/jack/" class="internal-link">Jack</a>, <a href="/pages/characters/perry/" class="internal-link">Perry</a></span></div>
   </div>
@@ -25,7 +25,7 @@
     <div class=infobox-row><span class=label>Continents & Seas:</span><span class=value>Sona</span></div>
     <div class=infobox-row><span class=label>Region:</span><span class=value><a href="/pages/locations/mountains/lost_mountains/" class="internal-link">Lost Mountains</a></span></div>
     <div class=infobox-row><span class=label>Territory:</span><span class=value>Crumbling Labyrinth</span></div>
-    <div class=infobox-row><span class=label>Areas:</span><span class=value>Beetle-Kind Fortress, Sanctum, <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link">Weaver</a> Nest</span></div>
+    <div class=infobox-row><span class=label>Areas:</span><span class=value>Beetle-Kind Fortress, Sanctum, Weaver Nest</span></div>
   </div>
 </div>
 
@@ -41,7 +41,7 @@ Once recovered, the party set out with Arxst, Ton, and fifteen warriors of Sanct
 
 However, the passage seemed to empty. There were no signs of the Beetle-Kind. Uneasy, they continued into the darkness. After coming to a three-way work in the passage, the party cautiously split to explore the first Section of each path to determine which one to take. Almost immediately, they encountered walls of thick webbing. Before they could fall back and regroup, a colony of Weaversmbushed them from the shadows. The vast majority of them are too small to do much damage or even pierce their armor, but the bigger ones pose a real threat as their fangs inject a sedating venom with each bite. Many warriors fall still from the venom as the rest retreat back to the entrance of the tunnel to use it as a bottleneck. 
 
-Just as the [[[[[[Weavers]]' numbers seemed to be thinning, a colossal <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link">Weavers</a>]] emerged from tunnel, taking up the entirety of the space and delivering powerful strikes with its legs as well as it massive fangs. With their wounds accumulating rapidly, the party had to choose between cutting their losses or fighting to the end. They chose the latter and barely managed to bring down the colossal <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link">Weavers</a>]]. Thanks to <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah's</a> quick actions and centuries or healing experience, she was able to revive all but three of the warriors from Sanctum, though the remainder would not even be ready for the walk back to Sanctum for quite some time. Pushing forward, they found the fort at the other end of the passage empty, so they sent for reinforcements from Sanctum to secure the passage between the two major Sections of the Labyrinth.
+Just as the <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link">Weavers</a>' numbers seemed to be thinning, a colossal <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link">Weavers</a> emerged from tunnel, taking up the entirety of the space and delivering powerful strikes with its legs as well as it massive fangs. With their wounds accumulating rapidly, the party had to choose between cutting their losses or fighting to the end. They chose the latter and barely managed to bring down the colossal <a href="/pages/nature/fauna/creatures/weavers/" class="internal-link">Weavers</a>. Thanks to <a href="/pages/characters/ahgythah/" class="internal-link">Ahgythah's</a> quick actions and centuries or healing experience, she was able to revive all but three of the warriors from Sanctum, though the remainder would not even be ready for the walk back to Sanctum for quite some time. Pushing forward, they found the fort at the other end of the passage empty, so they sent for reinforcements from Sanctum to secure the passage between the two major Sections of the Labyrinth.
 
 ---
 
@@ -50,4 +50,4 @@ Just as the [[[[[[Weavers]]' numbers seemed to be thinning, a colossal <a href="
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
+© 2026-2027 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.

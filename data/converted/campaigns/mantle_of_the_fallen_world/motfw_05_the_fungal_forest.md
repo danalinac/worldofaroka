@@ -3,7 +3,7 @@
 
 ---
 
-#### Previous Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_04_befriending_the_last_hope/" class="internal-link">MOTFW 04. Befriending the <a href="obsidian://open?vault=Obsidian&file=Organizations%2FLast%20Hope">Last Hope</a></a>
+#### Previous Session: MOTFW 04. Befriending the <a href="/pages/organizations/last_hope/" class="internal-link">Last Hope</a>
 
 
 ---
@@ -60,4 +60,4 @@ When the party emerged from the forest, fatigued and frightened, they realized t
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
+© 2026-2027 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.

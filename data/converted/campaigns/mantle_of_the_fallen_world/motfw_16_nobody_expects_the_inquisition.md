@@ -48,9 +48,9 @@ The battle that followed was challenging as the party's opponents were well-equi
 
 ---
 
-#### Next Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea/" class="internal-link">MOTFW  17. The <a href="obsidian://open?vault=Obsidian&file=Locations%2FWater%20Features%2FShadowed%20Sea">Shadowed Sea</a></a>
+#### Next Session: MOTFW  17. The <a href="/pages/locations/water_features/shadowed_sea/" class="internal-link">Shadowed Sea</a>
 
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
+© 2026-2027 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.

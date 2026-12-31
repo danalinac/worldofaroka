@@ -52,7 +52,7 @@ As factions clashed and long‑dormant powers awakened, the group faced choices 
 | [[MOTFW 20. On the Edge of Darkness]] | AOR 542-4-63 | Edge of Light, Temple of the Dying Lights | Church of the Dying Light, Lightguard |
 | [[MOTFW 19. The Temple of the Dying Light]] | AOR 542-4-61 | Isle of Lights, Temple of the Dying Lights | Church of the Dying Light, Fortune Pursuit |
 | [[MOTFW 18. The Isle of Lights]] | AOR 542-4-59 | Isle of Lights, Shadowed Shores | Fortune Pursuit, Gruffwind Raiders |
-| [[MOTFW 17. The [[Shadowed Sea]]]] | AOR 542-4-53 | Shadowed Shores | The Children of Lex, the [[Last Hope]] |
+| [[MOTFW 17. The Forgotten Sea]] | AOR 542-4-53 | Shadowed Shores | The Children of Lex, the [[Last Hope]] |
 | [[MOTFW 16. Nobody Expects the Inquisition]] | AOR 542-4-46 | Lex-Gate Valley Gate | The Children of Lex, the [[Knights of the Scroll]] Inquisitors, the [[Last Hope]], Mercenaries |
 | [[MOTFW 15. The Lex-Gate Caverns]] | AOR 542-4-42 | [[Scourge]] Camp | The Children of Lex |
 | [[MOTFW 14. Return to Lex-Gate Valley]] | AOR 542-4-34 | The Pillar | The Children of Lex, the [[Last Hope]] |
@@ -65,9 +65,9 @@ As factions clashed and long‑dormant powers awakened, the group faced choices 
 | [[MOTFW 07. Dark City, Dark magic]] | AOR 542-4-09 | The Last Gate | The [[Last Hope]], Suckers |
 | [[MOTFW 06. Webs and Shadows]] | AOR 542-4-06 | Beetle-Kind Fortress, Sanctum, Weaver Nest | The [[Last Hope]], [[Weavers]] |
 | [[MOTFW 05. The Fungal Forest]] | AOR 542-3-98 | The Fungal Forest, Sanctum, Scorpion-Kind Fortress | Fungal-Folk, The [[Last Hope]], Scorpion-Kind |
-| [[MOTFW 04. Befriending the [[Last Hope]]]] | AOR 542-3-95 | Beetle-Kind Fortress, the Crumbling Well, Sanctum | Beetle-Kind, The [[Last Hope]] |
+| [[MOTFW 04. Befriending the Lost]] | AOR 542-3-95 | Beetle-Kind Fortress, the Crumbling Well, Sanctum | Beetle-Kind, The [[Last Hope]] |
 | [[MOTFW 03. The Crumbling Labyrinth]] | AOR 542-3-94 | Ruined Village, Underground Ruins | Labyrinth Bandits |
-| [[MOTFW 02. Into the [[Lost Mountains]]]] | AOR 542-3-88 | Destroyed Village, Frozen Cliffs, Kendathyl Wharf | Crevasse Merchants, Refugees |
+| [[MOTFW 02. Into the Mountains]] | AOR 542-3-88 | Destroyed Village, Frozen Cliffs, Kendathyl Wharf | Crevasse Merchants, Refugees |
 | [[MOTFW 01. Welcome to the Wharf]] | AOR 542-3-84 | Kendathyl Wharf, the Lower Swamps | Kendathyl Guards, Kendathyl Nobles, [[Knights of the Scroll]] |
 | [[MOTFW 00. Race for the Lost City]] | Prior | Amyhra, Gravestone, Kendathyl Wharf, Restrock Keep, Westguard | [[Gaunt]] |
 <!-- END STATIC TABLE:MOTFW-Sessions -->
@@ -75,4 +75,4 @@ As factions clashed and long‑dormant powers awakened, the group faced choices 
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
+© 2026-2027 D027 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.

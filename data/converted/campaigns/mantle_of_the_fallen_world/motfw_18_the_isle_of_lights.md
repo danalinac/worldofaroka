@@ -2,7 +2,7 @@
 ### <a href="/pages/campaigns/mantle_of_the_fallen_world/mantle_of_the_fallen_world/" class="internal-link">Mantle of the Fallen World</a> Session 18
 ---
 
-#### Previous Session: <a href="/pages/campaigns/mantle_of_the_fallen_world/motfw_17_the_shadowed_sea/" class="internal-link">MOTFW 17. The <a href="obsidian://open?vault=Obsidian&file=Locations%2FWater%20Features%2FShadowed%20Sea">Shadowed Sea</a></a>
+#### Previous Session: MOTFW 17. The <a href="/pages/locations/water_features/shadowed_sea/" class="internal-link">Shadowed Sea</a>
 
 
 ---
@@ -59,4 +59,4 @@ During the night, <a href="/pages/characters/ahgythah/" class="internal-link">Ah
 
 ---
 
-© 2026 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
+© 2026-2027 Daniel J. Leitch. All rights reserved. The 3dX Dice System and the World of Aroka are original creations protected under U.S. and international copyright law.
