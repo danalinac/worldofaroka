@@ -7,7 +7,7 @@
 
 ### Links & Printouts
 
-To view these rules and a blank character sheet in print-out format, use the following link to navigate to the Google Drive: https://drive.google.com/drive/folders/1zMKTFlZVzfrkDRGpK3C5CH2kazAzW6Cy?usp=sharing. Feel free to leave comments and ask questions. Sample characters will be added to the folder soon.
+To view these rules, three pre-made Level 3 characters, and a blank character sheet in print-out format, use the following link to navigate to the Google Drive: https://drive.google.com/drive/folders/1zMKTFlZVzfrkDRGpK3C5CH2kazAzW6Cy?usp=sharing. Feel free to leave comments and ask questions. Sample characters will be added to the folder soon.
 
 ## Key Terms
 
@@ -72,7 +72,7 @@ Compare the used value to a TN or opposing value. Equal or higher succeeds. The 
 
 ---
 
-Use the pre-created characters (coming soon) for the playtest). Each character has two Aspects. Each Aspect has two Attributes, & each Attribute has five Abilities.
+Use the pre-created characters (on the Google Drive) for the playtest). Each character has two Aspects. Each Aspect has two Attributes, & each Attribute has five Abilities.
 
 |**Aspect**|**Attribute**|**Abilities**|
 |---|---|---|
